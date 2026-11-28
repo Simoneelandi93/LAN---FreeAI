@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "3bd66960fc0550cf",
+    "type": "new_model",
+    "model_id": "doubao-seed-translation-250915",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-11-28T18:04:02.374680+00:00",
+    "details": "$0.17989 in / $0.53966 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "6cb4e94c924cbfcb",
     "type": "new_model",
     "model_id": "antdigital/Ling-3.1-flash",
