@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "4eeda9645ca7c5b0",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.2",
+    "provider": "Ambient, CrossModel, Crusoe, Impossibl, IteraCompute, Kilo Gateway, LLM Gateway, Merge Gateway, Mistral, NanoGPT, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, Standard Compute, TensorX, TokenGo, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-11-28T18:32:45.700044+00:00",
+    "details": "Input: $0.53 -> $0.007; output: $1.72 -> $1.72",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": true
+  },
+  {
+    "event_id": "4f9cce3030763dc7",
+    "type": "price_change",
+    "model_id": "phi-4",
+    "provider": "Azure, Azure Cognitive Services, Eden AI",
+    "detected_at": "2026-11-28T18:32:45.700044+00:00",
+    "details": "Input: $0.125 -> $0.07; output: $0.5 -> $0.14",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "5d86afb487f00c20",
     "type": "price_change",
     "model_id": "xiaomimimo/mimo-v2.5",
