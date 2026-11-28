@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1b922b627f48a347",
+    "type": "new_model",
+    "model_id": "glm-5.3-cyber-abliterated",
+    "provider": "AbliteratedLLM",
+    "detected_at": "2026-11-28T23:32:23.351126+00:00",
+    "details": "$0.9 in / $1.8 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "6a23c1cef36910eb",
     "type": "new_model",
     "model_id": "qwen2.5-72b-instruct",
