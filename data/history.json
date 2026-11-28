@@ -1,5 +1,221 @@
 [
   {
+    "event_id": "93d24f9976922b47",
+    "type": "new_model",
+    "model_id": "claude-opus-4-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$5.5 in / $27.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "140ca38fcc6f7b1f",
+    "type": "new_model",
+    "model_id": "gpt-6-luna@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$0.1 in / $0.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "4ee9a9461295a222",
+    "type": "new_model",
+    "model_id": "gpt-6.2-astra@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "018dede8561244cc",
+    "type": "new_model",
+    "model_id": "claude-opus-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$5.5 in / $27.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "b7a258df9c30c0dc",
+    "type": "new_model",
+    "model_id": "gpt-5.6-sol@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "ee1845a1ce779e9a",
+    "type": "new_model",
+    "model_id": "claude-sonnet-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "2c0f5d5403572e41",
+    "type": "new_model",
+    "model_id": "gpt-6-astra@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$10 in / $50 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "5c8d667432d6d972",
+    "type": "new_model",
+    "model_id": "claude-sonnet-4-6@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$3.3 in / $16.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "3c3511660f4ed4fe",
+    "type": "new_model",
+    "model_id": "gpt-6.1-sol@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "27f82f1fd7d9a972",
+    "type": "new_model",
+    "model_id": "gpt-5.4@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2.5 in / $15 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "0a00508fd58a7a12",
+    "type": "new_model",
+    "model_id": "claude-haiku-4-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$1.1 in / $5.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "ec2608e874479ab6",
+    "type": "new_model",
+    "model_id": "gpt-6.2-sol@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "db3a1ec4d891f0b3",
+    "type": "new_model",
+    "model_id": "gpt-5.6-luna@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$0.2 in / $1.2 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "166bb927770c2d7c",
+    "type": "new_model",
+    "model_id": "claude-haiku-5-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$0.11 in / $0.55 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "844b1022b269a9b2",
+    "type": "new_model",
+    "model_id": "kimi-k3@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$3.3 in / $16.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "dab0fff014f80093",
+    "type": "new_model",
+    "model_id": "gpt-5.6-terra@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2 in / $12 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "7372c8f29821edb1",
+    "type": "new_model",
+    "model_id": "claude-sonnet-5-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "4a8f4319d5da483e",
+    "type": "new_model",
+    "model_id": "claude-opus-5-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$4.4 in / $22 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "605e0fb0d87f1150",
+    "type": "new_model",
+    "model_id": "glm-5.3@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "7d6d35a7827af270",
+    "type": "new_model",
+    "model_id": "claude-sonnet-4-5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$3.3 in / $16.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "42c986b66dcbe452",
+    "type": "new_model",
+    "model_id": "gpt-6.1-terra@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$1 in / $5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "a1f92c8773146245",
+    "type": "new_model",
+    "model_id": "kimi-k3.1-pro-highspeed@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$4.4 in / $22 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "01c144466165d965",
+    "type": "new_model",
+    "model_id": "gpt-6-sol@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "f43d6096e1695401",
+    "type": "new_model",
+    "model_id": "gpt-5.5@us",
+    "provider": "Requesty",
+    "detected_at": "2026-11-28T15:32:50.294469+00:00",
+    "details": "$5 in / $30 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "a2bc7a1584b4a2df",
     "type": "new_model",
     "model_id": "canopywave/deepseek-v4-pro-0813",
