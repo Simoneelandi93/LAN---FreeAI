@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "5d86afb487f00c20",
+    "type": "price_change",
+    "model_id": "xiaomimimo/mimo-v2.5",
+    "provider": "Novita AI",
+    "detected_at": "2026-11-28T17:32:20.816930+00:00",
+    "details": "Input: $0.14 -> $0.168; output: $0.28 -> $0.336",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "7c0b631da028dc14",
+    "type": "price_change",
+    "model_id": "aisingapore/gemma-sea-lion-v4-27b-it",
+    "provider": "NanoGPT",
+    "detected_at": "2026-11-28T17:32:20.816930+00:00",
+    "details": "Input: $0.2 -> $0.24; output: $0.4 -> $0.48",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "5614787d2eb31892",
     "type": "price_change",
     "model_id": "qwen/qwen3.5-9b",

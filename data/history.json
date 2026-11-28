@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "6cb4e94c924cbfcb",
+    "type": "new_model",
+    "model_id": "antdigital/Ling-3.1-flash",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-11-28T17:32:20.816930+00:00",
+    "details": "$0.299808 in / $0.899425 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "93d24f9976922b47",
     "type": "new_model",
     "model_id": "claude-opus-4-5@us",
