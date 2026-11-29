@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "8a404445b57067ca",
+    "type": "price_change",
+    "model_id": "muse-glimmer-30b",
+    "provider": "DevPass (LLM Gateway), Eden AI, EmpirioLabs AI, Vultr",
+    "detected_at": "2026-11-29T04:32:26.857125+00:00",
+    "details": "Input: $0 -> $0.2; output: $0 -> $0.8",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "cb5dad7d54ffebc1",
+    "type": "price_change",
+    "model_id": "gemini-3.1-flash-image",
+    "provider": "AIHubMix, Abacus, Eden AI, Google, Requesty, Vertex",
+    "detected_at": "2026-11-29T04:32:26.857125+00:00",
+    "details": "Input: $0.5 -> $0.5; output: $2 -> $3",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "0d78432242cdf459",
+    "type": "price_change",
+    "model_id": "seed-2-0-mini",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-11-29T04:32:26.857125+00:00",
+    "details": "Input: $0.1 -> $0.12; output: $0.4 -> $0.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "306bd73af249710a",
     "type": "price_change",
     "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
