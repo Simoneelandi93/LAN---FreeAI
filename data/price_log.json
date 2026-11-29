@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "3588a3123c674bba",
+    "type": "price_change",
+    "model_id": "voxtral-small-latest",
+    "provider": "Eden AI, Mistral",
+    "detected_at": "2026-11-29T17:32:26.257869+00:00",
+    "details": "Input: $0.1 -> $0.1; output: $0.4 -> $0.3",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "eb938a36a34f4f51",
+    "type": "price_change",
+    "model_id": "voxtral-small-2507",
+    "provider": "Cortecs, Mistral",
+    "detected_at": "2026-11-29T17:32:26.257869+00:00",
+    "details": "Input: $0.1 -> $0.1; output: $0.368 -> $0.3",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "04a846f5495a505f",
     "type": "price_change",
     "model_id": "zai-org/glm-5.2",
