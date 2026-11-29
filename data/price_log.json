@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "04a846f5495a505f",
+    "type": "price_change",
+    "model_id": "zai-org/glm-5.2",
+    "provider": "Abacus, Arcee, Baseten, Berget.AI, CommandCode, CoreWeave, Deep Infra, Friendli, HPC-AI, Hugging Face, Keln, Nebius Token Factory, Novita AI, Pioneer, SiliconFlow, SiliconFlow (China), Together AI, TrustedTokens, Venice AI, evroc",
+    "detected_at": "2026-11-29T15:03:38.042150+00:00",
+    "details": "Input: $0.5625 -> $0.0069; output: $1.8 -> $2.4",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "5f55397df85659da",
     "type": "price_change",
     "model_id": "qwen/qwen3.5-9b",
