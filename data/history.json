@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "f469f3c6a31507af",
+    "type": "new_model",
+    "model_id": "infer/gemini-3.1-pro-preview:official",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "$2.5 in / $15 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "371ff1c669a44be0",
+    "type": "model_became_free",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "provider": "Baseten, Berget.AI, Cloudflare AI Gateway, CommandCode, Deep Infra, Doubleword, Hugging Face, Keln, Kilo Gateway, Logits, Lyceum, Modal, NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Nvidia, Ofox, OpenRouter, Prime Inference, Together AI, Vercel AI Gateway, Wallaby, ai&",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "Was $0.2403/6.2 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "8875c7599a381da3",
+    "type": "model_became_free",
+    "model_id": "mistralai/mistral-large-4-1t-a52b",
+    "provider": "Hugging Face, Nvidia",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "Was $0.7/2.1 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "99f75e714a22ca18",
+    "type": "new_model",
+    "model_id": "oathbreaker-deepseek-v4.1-flash-fast",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "$0.5 in / $1.5 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "caf2b8a748e5e2b3",
+    "type": "new_model",
+    "model_id": "oathbreaker-deepseek-v4.1-flash",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "$0.4 in / $1.2 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "a09fd83831b5107b",
+    "type": "new_model",
+    "model_id": "oathbreaker-kimi-k3.1-pro",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-11-29T00:10:37.099851+00:00",
+    "details": "$4.5 in / $9 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "1b922b627f48a347",
     "type": "new_model",
     "model_id": "glm-5.3-cyber-abliterated",
