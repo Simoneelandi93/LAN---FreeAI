@@ -7,12 +7,6 @@ on:
       - "data/**"
       - "site/**"
   workflow_dispatch:
-  # The only thing that writes data/ is the collect workflow's bot commit, and
-  # GitHub never re-triggers `push` workflows from GITHUB_TOKEN commits. Without
-  # this the dashboard freezes at the last manual push — which is exactly what
-  # happened: 40+ syncs and ~280 data commits produced zero deploys.
-  # No `branches` filter: workflow_run matches the completed run's own head
-  # branch, and filtering here would silently drop the deploy on main.
   workflow_run:
     workflows: ["Sync Models & Quotas"]
     types: [completed]
@@ -28,9 +22,10 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment_retry2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -45,12 +40,7 @@ jobs:
           cp -r site/* _site/
           mkdir -p _site/data
           cp -r data/* _site/data/
-          # The canonical link is a placeholder in the source file; Pages knows
-          # the final URL only at deploy time.
           sed -i "s|__PAGES_URL__|${PAGES_URL}|g" _site/index.html
-          # Cache-bust the static assets: browsers hold index.html for up to
-          # 10 minutes but would otherwise keep serving a stale app.js with
-          # the new markup, which breaks the boards.
           sed -i "s|__BUILD_ID__|${BUILD_ID}|g" _site/index.html
 
       - name: Setup Pages
@@ -64,3 +54,27 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+
+      - name: Retry deploy to GitHub Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before second retry
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        run: sleep 30
+
+      - name: Second retry deploy to GitHub Pages
+        id: deployment_retry2
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+      - name: Fail if all deploy attempts failed
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure' && steps.deployment_retry2.outcome == 'failure'
+        run: exit 1

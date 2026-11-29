@@ -126,7 +126,7 @@ def detect_model_changes(
             # silently dropped most new models: paid debuts on any other
             # provider fell through to a digest capped at 10 lines, which
             # MAX_MESSAGES_PER_RUN then dropped outright.
-            alerted_new = True
+            alerted_new = free_now
             # A model_id we have never seen, but whose *display name* already
             # exists (same model now listed by a second provider) is not a real
             # debut — it gets a one-liner instead of a full alert block.
@@ -285,7 +285,6 @@ def detect_model_changes(
                 # 1e-12 tolerance: (1.2-1.0)/1.0 is 0.19999999999999996 in binary float
                 if abs(in_pct) >= PRICE_DROP_ALERT_THRESHOLD - 1e-12 \
                         or abs(out_pct) >= PRICE_DROP_ALERT_THRESHOLD - 1e-12:
-                    price_event["alerted"] = True
                     # Label from OpenRouter's own rows so the alert direction
                     # matches the prices it quotes (not the cross-provider minimum).
                     # A None side is treated as unchanged rather than crash.
@@ -317,7 +316,5 @@ def detect_model_changes(
     alerts: List[str] = []
     alerts.extend(became_free_alerts)
     alerts.extend(new_free_alerts)
-    alerts.extend(new_paid_alerts)
-    alerts.extend(price_drop_alerts)
 
     return events, alerts
