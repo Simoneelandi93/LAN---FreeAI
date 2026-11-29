@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "306bd73af249710a",
+    "type": "price_change",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+    "provider": "Hugging Face, Thinking Machines",
+    "detected_at": "2026-11-29T01:04:48.680756+00:00",
+    "details": "Input: $0.1 -> $0.07; output: $0.4 -> $0.37",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "85315fda8e83d3e4",
     "type": "price_change",
     "model_id": "infer/gpt-5.6-sol:official",
