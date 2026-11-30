@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "e9dd4dd2393a30e5",
+    "type": "new_model",
+    "model_id": "kimi/kimi-k3.1-pro-highspeed",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-11-30T14:32:34.325453+00:00",
+    "details": "$3.895136 in / $20.374556 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a416b9d58f4044fa",
+    "type": "new_model",
+    "model_id": "ZHIPU/GLM-5.3-Flash",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-11-30T14:32:34.325453+00:00",
+    "details": "$0.11985 in / $0.419476 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "869d1652471a5873",
     "type": "new_model",
     "model_id": "glm-5.3@apac",
