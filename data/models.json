@@ -460385,7 +460385,9 @@
       "supports_response_schema": null,
       "mode": "audio_transcription",
       "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
-      "supported_endpoints": []
+      "supported_endpoints": [
+        "/v1/realtime"
+      ]
     }
   },
   {
