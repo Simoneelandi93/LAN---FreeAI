@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "28a7ef351bbb4f23",
+    "type": "new_model",
+    "model_id": "stepfun/step-5",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-11-30T18:35:28.972776+00:00",
+    "details": "$1 in / $2.7 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d025cad8371279f0",
+    "type": "new_model",
+    "model_id": "hemmingway/hemmingway-1",
+    "provider": "NanoGPT",
+    "detected_at": "2026-11-30T18:35:28.972776+00:00",
+    "details": "$0.72 in / $2.7 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d76a3b0a268b5a0d",
+    "type": "new_model",
+    "model_id": "hemmingway/hemmingway-1.5",
+    "provider": "NanoGPT",
+    "detected_at": "2026-11-30T18:35:28.972776+00:00",
+    "details": "$0.72 in / $2.7 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "b9136516b47034d8",
     "type": "new_model",
     "model_id": "qwen-mt-flash",
