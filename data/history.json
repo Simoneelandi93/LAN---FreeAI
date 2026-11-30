@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "49a00f7d7d72344c",
+    "type": "new_model",
+    "model_id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-11-30T17:03:43.715165+00:00",
+    "details": "$0.25 in / $1.07 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "7f1115ce0e0a39bf",
+    "type": "new_model",
+    "model_id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-11-30T17:03:43.715165+00:00",
+    "details": "$0.12 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c85d0df5dd8d8cdc",
+    "type": "new_model",
+    "model_id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-11-30T17:03:43.715165+00:00",
+    "details": "$0.039 in / $1.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c43d066f59e1ffe3",
+    "type": "new_model",
+    "model_id": "coder3101/gemma-4-31B-it-heretic-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-11-30T17:03:43.715165+00:00",
+    "details": "$0.12 in / $0.37 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d5a221ae06564c44",
+    "type": "new_model",
+    "model_id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-11-30T17:03:43.715165+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "5f7fb82928972cc1",
     "type": "new_model",
     "model_id": "deepseek-4-1-flash-1017",
