@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "bba8d33e0fe33b9a",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-11-30T07:07:10.332669+00:00",
+    "details": "Input: $0.036 -> $0.037; output: $0.053 -> $0.054",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "60bc1b710c9c4b80",
+    "type": "price_change",
+    "model_id": "deepseek-ai/deepseek-v4-pro",
+    "provider": "Abacus, Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China), ai&",
+    "detected_at": "2026-11-30T07:07:10.332669+00:00",
+    "details": "Input: $0.881228 -> $0.888188; output: $1.5069 -> $1.5069",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "37d9298f0ecc4e4e",
+    "type": "price_change",
+    "model_id": "canopywave/kimi-k2.7-code",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-11-30T07:07:10.332669+00:00",
+    "details": "Input: $0.95 -> $0.8075; output: $4 -> $3.4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "d5aa6824383933db",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.3",
