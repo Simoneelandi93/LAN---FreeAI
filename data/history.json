@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "5f7fb82928972cc1",
+    "type": "new_model",
+    "model_id": "deepseek-4-1-flash-1017",
+    "provider": "Verda",
+    "detected_at": "2026-11-30T16:32:43.578636+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "75c232cc3ed77fef",
     "type": "new_model",
     "model_id": "step-5",
