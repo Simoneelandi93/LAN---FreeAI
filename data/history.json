@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "5b74bbea1fe5e269",
+    "type": "new_free_model",
+    "model_id": "nvidia/ising-calibration-1.5-31b",
+    "provider": "Nvidia",
+    "detected_at": "2026-12-01T21:05:00.154026+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "503a9e1be73fb233",
+    "type": "new_free_model",
+    "model_id": "nvidia/nemotron-3.5-bolt-e4b",
+    "provider": "Nvidia",
+    "detected_at": "2026-12-01T21:05:00.154026+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "cac56e9478e3a932",
+    "type": "new_free_model",
+    "model_id": "nvidia/riva-translate-4b-instruct-v2",
+    "provider": "Nvidia",
+    "detected_at": "2026-12-01T21:05:00.154026+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "324d5fd9dec098fc",
     "type": "new_model",
     "model_id": "beam-contributor",
