@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "021fd0fd16faa41d",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-01T04:40:54.300663+00:00",
+    "details": "$0.25 in / $1.07 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "28a7ef351bbb4f23",
     "type": "new_model",
     "model_id": "stepfun/step-5",
