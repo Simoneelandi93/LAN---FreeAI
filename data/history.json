@@ -1,5 +1,113 @@
 [
   {
+    "event_id": "366f2dcda2e05878",
+    "type": "model_became_free",
+    "model_id": "moonshotai/kimi-k3",
+    "provider": "Abacus, Arcee, Baseten, Cloudflare AI Gateway, CommandCode, Deep Infra, Doubleword, Hugging Face, Impossibl, IteraCompute, Kilo Gateway, Modal, NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Ofox, OpenRouter, Phala, Prime Inference, SandBase, SiliconFlow, Standard Compute, TensorX, Together AI, TokenGo, Vercel AI Gateway, Wallaby, ZenMux, ai&",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.192/9.6 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "e72f89d76018565a",
+    "type": "model_became_free",
+    "model_id": "openai/gpt-oss-120b",
+    "provider": "AI/ML API, Abacus, Amazon Bedrock, Baseten, CloudFerro Sherlock, CoreWeave, Crusoe, Deep Infra, DigitalOcean, FastRouter, Groq, Hugging Face, IO.NET, Inference APIs, Keln, Kilo Gateway, Klavo AI, Merge Gateway, NanoGPT, Nebius Token Factory, OCI Generative AI, OpenReason, OpenRouter, Phala, Prime Inference, Runcrate, SOKKAN Router, STACKIT, SiliconFlow, Thinking Machines, Together AI, TrustedTokens, Venice AI, Vercel AI Gateway, ai&, evroc, stepping stone AG, submodel, watsonx.ai",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.03/0.15 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "a9678eaa7ae35f90",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/deepseek-v4-flash-0731",
+    "provider": "Baseten, Confidential AI, CoreWeave, Deep Infra, Doubleword, Hugging Face, Inceptron, JoinGonka, OpenReason, RunInfra, SAGG, SiliconFlow, stepping stone AG",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.006171/0.018513 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "3125c014d8833fa7",
+    "type": "model_became_free",
+    "model_id": "zai-org/GLM-5.3",
+    "provider": "Arcee, Baseten, Chutes, CloudFerro Sherlock, CommandCode, CoreWeave, Crusoe, Deep Infra, Doubleword, Entrim, Friendli, Hetzner, Hugging Face, Inceptron, Inference APIs, Keln, Modal, Modular, Nebius Token Factory, Novita AI, RunInfra, Runcrate, SiliconFlow, SiliconFlow (China), Tenstorrent, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.0698/1.32 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "27bc6de387ad0949",
+    "type": "model_became_free",
+    "model_id": "zai-org/GLM-5.3-Flash",
+    "provider": "Arcee, Baseten, Berget.AI, CoreWeave, Deep Infra, Doubleword, Entrim, Friendli, Hetzner, Hugging Face, Inceptron, Inference APIs, JoinGonka, Keln, Modal, Munito AI, Munito AI (EU), Nebius Token Factory, Novita AI, RunInfra, Runcrate, SiliconFlow, SiliconFlow (China), Tenstorrent, Together AI, TrustedTokens, ai&, stepping stone AG",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.006171/0.018513 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "f8cd6542f5c90636",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "provider": "Baseten, CoreWeave, Crusoe, Deep Infra, Doubleword, Hugging Face, Inference APIs, Keln, LithosAI, Modal, Runcrate, SiliconFlow (China), Together AI",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.13/0.42 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "e8294d784b758431",
+    "type": "model_became_free",
+    "model_id": "zai-org/GLM-5.2",
+    "provider": "Arcee, Baseten, CommandCode, CoreWeave, Deep Infra, Friendli, HPC-AI, Hugging Face, Keln, Nebius Token Factory, Novita AI, SiliconFlow, SiliconFlow (China), Together AI, TrustedTokens, Venice AI, evroc",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.5625/1.8 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "b333f73378128bbd",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "provider": "Baseten, Chutes, CoreWeave, Deep Infra, Doubleword, Hugging Face, Keln, Nebius Token Factory, RunInfra, SiliconFlow, Together AI, ai&",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.6/1.9 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "95e31512a02d6b1f",
+    "type": "model_became_free",
+    "model_id": "reflection/beam-1.0",
+    "provider": "Baseten, NanoGPT",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.4/1.2 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "9e3ab2ba526ddb50",
+    "type": "model_became_free",
+    "model_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "provider": "Baseten, CoreWeave, Deep Infra",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.5/2.15 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "d65709a4d1849496",
+    "type": "model_became_free",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "provider": "Baseten, CoreWeave, TrustedTokens",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $0.15/0.47 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "403837b6469af707",
+    "type": "model_became_free",
+    "model_id": "zai-org/GLM-5.2-Fast",
+    "provider": "Baseten, Chutes, CommandCode",
+    "detected_at": "2026-12-01T12:45:15.345444+00:00",
+    "details": "Was $2.1/6.6 per 1M, now free",
+    "alerted": true
+  },
+  {
     "event_id": "048d3c469bf21961",
     "type": "new_model",
     "model_id": "~moonshotai/kimi-pro-latest",
