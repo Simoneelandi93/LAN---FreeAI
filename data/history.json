@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "7b19fcf6a942a77f",
+    "type": "new_model",
+    "model_id": "amazon/ergo-1.0",
+    "provider": "Kilo Gateway, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-01T19:04:40.772365+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "46ff60ef1a1aba0d",
+    "type": "new_free_model",
+    "model_id": "scaledown/toolcall",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-01T19:04:40.772365+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "6dcb62f1e506a776",
+    "type": "new_free_model",
+    "model_id": "scaledown/toolcall:free",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-01T19:04:40.772365+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "31411b185a4aee9a",
     "type": "new_model",
     "model_id": "qwen3.5-omni-flash",
