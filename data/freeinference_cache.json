@@ -1,10 +1,10 @@
 {
-  "etag": "W/\"da8ab42cac5ba093bcf88cd67e09fefc\"",
-  "fetched_at": "2026-11-30T15:04:03.565000+00:00",
+  "etag": "W/\"4089ce21085153221711e99d8fdf0cd2\"",
+  "fetched_at": "2026-12-01T22:34:20.276104+00:00",
   "payload": {
     "title": "Free Inference",
     "tagline": "Free AI & LLM inference you can build with: an API key, a CLI login, or inference bundled inside a coding tool or builder. Speech-to-text, voice synthesis, code, vision, and reasoning. The test is whether you can ship an artifact you keep — code, an app, an audio file, a site, a design, an agent, a skill. Chat-only free tiers are excluded on purpose.",
-    "verified": "2026-11-30",
+    "verified": "2026-12-01",
     "website": "https://freeinference.dev",
     "repo": "https://github.com/surendranb/free-inference",
     "columns": [
@@ -26,7 +26,7 @@
         "free_type": "Rate-limited free",
         "notes": "Synap provides a no-card free tier for qwen3-coder-30b through an OpenAI-compatible API. Google or email sign-in grants 100,000 tokens and 50 requests per day, with a 10 requests/minute per-key limit.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "qwen3-coder-30b",
@@ -38,7 +38,7 @@
             "tpm": "Not published",
             "rpd": "50",
             "tpd": "100,000",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -55,9 +55,9 @@
         "name": "OpenCode Zen",
         "url": "https://opencode.ai/v2/docs/console/models/",
         "free_type": "Promo free (limited time)",
-        "notes": "OpenCode Zen provides a zero-cost promotional tier covering experimental open models across text and vision modalities.",
+        "notes": "OpenCode Zen offers a zero-cost promotional tier covering experimental open models across text and vision modalities.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Big Pickle",
@@ -69,7 +69,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Tidepool Alpha Free",
@@ -81,7 +81,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Seaglass Alpha Free",
@@ -93,7 +93,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Iceman Free",
@@ -105,7 +105,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4.1 Flash Free",
@@ -117,19 +117,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "Beam Free",
-            "cost": "$0",
-            "context": "Unknown",
-            "context_tokens": null,
-            "modality": "chat",
-            "rpm": "Unknown",
-            "tpm": "Unknown",
-            "rpd": "Unknown",
-            "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Flint 40B Free",
@@ -141,7 +129,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Hy4 flash Free",
@@ -153,7 +141,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiMo-V2.6-Flash Free",
@@ -165,7 +153,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Nemotron 3.5 Lightning Free",
@@ -177,7 +165,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Nemotron 3.5 Super VL Free",
@@ -189,7 +177,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Jev 1.13 Free",
@@ -201,7 +189,7 @@
             "tpm": "Unknown",
             "rpd": "Unknown",
             "tpd": "Unknown",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -220,8 +208,20 @@
         "free_type": "Rate-limited free",
         "notes": "OpenRouter offers permanently free models with flexible context windows, translating to 50 requests/day (1,000 requests/day with + purchased credits). No credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
+          {
+            "name": "scaledown/toolcall:free",
+            "cost": "$0",
+            "context": "1.0M",
+            "context_tokens": 1048576,
+            "modality": "chat",
+            "rpm": "20",
+            "tpm": "Provider-dependent",
+            "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
+            "tpd": "Not published",
+            "verified": "2026-12-01"
+          },
           {
             "name": "baidu/ernie-5.5-flash-preview:free",
             "cost": "$0",
@@ -232,7 +232,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "liquid/lfm-3-1.7b:free",
@@ -244,19 +244,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "particle-ai/particle-1:free",
-            "cost": "$0",
-            "context": "1M",
-            "context_tokens": 1048576,
-            "modality": "chat",
-            "rpm": "20",
-            "tpm": "Provider-dependent",
-            "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "recursive/flint-v1.0:free",
@@ -268,7 +256,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-super-vl:free",
@@ -280,7 +268,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-lightning:free",
@@ -292,7 +280,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -304,7 +292,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -316,7 +304,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/gemma-4-26b-a4b-it:free",
@@ -328,7 +316,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/gemma-4-31b-it:free",
@@ -340,7 +328,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/lyria-3-pro-preview",
@@ -352,7 +340,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/lyria-3-clip-preview",
@@ -364,7 +352,7 @@
             "tpm": "Provider-dependent",
             "rpd": "50 (below $10 credits) / 1,000 ($10+ credits)",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -382,7 +370,7 @@
         "free_type": "Rate-limited free",
         "notes": "Google AI Studio offers free model access with up to 1M context. Premium models like Gemini 4 Argon, Carbon, and Neon are excluded from the free tier. No credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "gemini-3.5-flash-lite",
@@ -394,7 +382,7 @@
             "tpm": "250K",
             "rpd": "500",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.1-flash-lite",
@@ -406,7 +394,7 @@
             "tpm": "250K",
             "rpd": "500",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemma-4-26b-a4b-it",
@@ -418,7 +406,7 @@
             "tpm": "16K",
             "rpd": "14.4K",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemma-4-31b-it",
@@ -430,7 +418,7 @@
             "tpm": "16K",
             "rpd": "14.4K",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-4-hydrogen",
@@ -442,7 +430,7 @@
             "tpm": "Varies by account",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.5-flash",
@@ -454,7 +442,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3-flash-preview",
@@ -466,7 +454,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.1-flash-lite-preview",
@@ -478,7 +466,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.6-flash",
@@ -490,7 +478,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.7-flash",
@@ -502,7 +490,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.8-flash",
@@ -514,7 +502,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-flash-latest",
@@ -526,7 +514,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-flash-lite-latest",
@@ -538,7 +526,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-2.5-flash",
@@ -550,7 +538,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-2.5-flash-lite",
@@ -562,7 +550,7 @@
             "tpm": "Varies by account",
             "rpd": "Varies by account",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -578,9 +566,9 @@
         "name": "Groq",
         "url": "https://console.groq.com/docs/rate-limits",
         "free_type": "Rate-limited free",
-        "notes": "Groq offers free models (LLMs, Whisper STT, Orpheus TTS), translating to up to 14,400 text requests/day and 2,000 audio transcriptions/day. No credit card required. Limits are pooled at organization level.",
+        "notes": "Groq offers free models (LLMs, Whisper STT, Orpheus TTS) without requiring a credit card for the free tier.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "llama-3.3-70b-versatile",
@@ -592,7 +580,7 @@
             "tpm": "12K",
             "rpd": "1,000",
             "tpd": "100K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "llama-3.1-8b-instant",
@@ -604,7 +592,7 @@
             "tpm": "6K",
             "rpd": "14,400",
             "tpd": "500K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "openai/gpt-oss-120b",
@@ -616,7 +604,7 @@
             "tpm": "8K",
             "rpd": "1,000",
             "tpd": "200K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "openai/gpt-oss-20b",
@@ -628,7 +616,7 @@
             "tpm": "8K",
             "rpd": "1,000",
             "tpd": "200K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "openai/gpt-oss-safeguard-20b",
@@ -640,7 +628,7 @@
             "tpm": "2K",
             "rpd": "1,000",
             "tpd": "200K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen/qwen3.8-27b",
@@ -652,7 +640,7 @@
             "tpm": "8K",
             "rpd": "1,000",
             "tpd": "2M tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "meta-llama/llama-prompt-guard-2-22m",
@@ -664,7 +652,7 @@
             "tpm": "15K",
             "rpd": "14,400",
             "tpd": "500K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "meta-llama/llama-prompt-guard-2-86m",
@@ -676,7 +664,7 @@
             "tpm": "15K",
             "rpd": "14,400",
             "tpd": "500K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "whisper-large-v3-turbo",
@@ -688,7 +676,7 @@
             "tpm": "7.2K ASH",
             "rpd": "2,000",
             "tpd": "28.8K ASD",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "whisper-large-v3",
@@ -700,7 +688,7 @@
             "tpm": "7.2K ASH",
             "rpd": "2,000",
             "tpd": "28.8K ASD",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "canopylabs/orpheus-v1-english",
@@ -712,7 +700,7 @@
             "tpm": "1.2K",
             "rpd": "100",
             "tpd": "3.6K ASD",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "canopylabs/orpheus-arabic-saudi",
@@ -724,7 +712,7 @@
             "tpm": "1.2K",
             "rpd": "100",
             "tpd": "3.6K ASD",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "ALLaM-2-7b",
@@ -736,7 +724,7 @@
             "tpm": "12K",
             "rpd": "1,000",
             "tpd": "100K tokens/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -755,7 +743,7 @@
         "free_type": "Trial credits",
         "notes": "Cerebras offers $5 trial credit across 2 models (gpt-oss-120b, qwen-3.8-27b). Credit card required. Trial credits expire in 30 days.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "gpt-oss-120b",
@@ -767,7 +755,7 @@
             "tpm": "30K (Uncached), 90K (Total), 1M TPH, 1M TPD via Free Trial limits table; context cap updated to 65k on free tier per documentation updates over prior 8k assumption_tokens: 65000, modality: chat, rpm: 5, tpm: 30K (Uncached), 90K (Total), 1M TPH, 1M TPD via Free Trial limits table; context cap updated to 65k on free tier over prior 8k assumption, rpd: Not published, tpd: 1M tokens/day (per model)",
             "rpd": "Not published",
             "tpd": "1M tokens/day (per model)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen-3.8-27b",
@@ -779,7 +767,7 @@
             "tpm": "150K (Uncached), 750K (Total) via Free Trial limits table; context cap updated to 64k on free tier_tokens: 65536, modality: chat, rpm: 300, tpm: 150K (Uncached), 750K (Total) via Free Trial limits table; context cap updated to 64k on free tier, rpd: Not published, tpd: 1M tokens/day (per model)",
             "rpd": "Not published",
             "tpd": "1M tokens/day (per model)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -796,9 +784,9 @@
         "name": "Cloudflare Workers AI",
         "url": "https://developers.cloudflare.com/workers-ai/platform/limits",
         "free_type": "Rate-limited free",
-        "notes": "Cloudflare Workers AI is Generally Available with ~80 free models. No credit card required.",
+        "notes": "Cloudflare Workers AI continues to offer a generous selection of free models with default rate limits and no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
@@ -810,7 +798,7 @@
             "tpm": "Model-dependent",
             "rpd": "Not published",
             "tpd": "10,000 neurons/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
@@ -822,7 +810,7 @@
             "tpm": "Model-dependent",
             "rpd": "Not published",
             "tpd": "10,000 neurons/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "@cf/qwen/qwen2.5-72b-instruct",
@@ -834,7 +822,7 @@
             "tpm": "Model-dependent",
             "rpd": "Not published",
             "tpd": "10,000 neurons/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "@cf/meta/llama-3.1-8b-instruct",
@@ -846,7 +834,7 @@
             "tpm": "Model-dependent",
             "rpd": "Not published",
             "tpd": "10,000 neurons/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "@cf/openai/whisper",
@@ -854,11 +842,11 @@
             "context": "25MB audio",
             "context_tokens": null,
             "modality": "stt",
-            "rpm": "300",
+            "rpm": "720",
             "tpm": "Model-dependent",
             "rpd": "Not published",
             "tpd": "10,000 neurons/day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -877,7 +865,7 @@
         "free_type": "Rate-limited free",
         "notes": "Mistral provides a rate-limited free tier on La Plateforme for developers evaluating frontier and open models. Access is available via direct API key upon account registration.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "mistral-small-latest",
@@ -889,7 +877,7 @@
             "tpm": "500K",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "codestral-latest",
@@ -901,7 +889,7 @@
             "tpm": "300K",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "open-mistral-nemo",
@@ -913,7 +901,7 @@
             "tpm": "500K",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -932,7 +920,7 @@
         "free_type": "Rate-limited free",
         "notes": "SambaNova Cloud provides a free developer tier when no payment method is linked, offering access to preview models like gemma-4-31B-it and gpt-oss-120b.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "gemma-4-31B-it",
@@ -944,7 +932,7 @@
             "tpm": "unknown",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-oss-120b",
@@ -956,7 +944,7 @@
             "tpm": "unknown",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -974,7 +962,7 @@
         "free_type": "Trial credits",
         "notes": "NVIDIA NIM offers free trial credits across catalog models with no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "bigcode/starcoder2-15b",
@@ -986,7 +974,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "fastino/gliner2-pii",
@@ -998,7 +986,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/gemma-3-12b-it",
@@ -1010,7 +998,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/gemma-3-4b-it",
@@ -1022,7 +1010,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "minimaxai/minimax-m3.1-flash",
@@ -1034,7 +1022,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "mistralai/mistral-large-4-1t-a52b",
@@ -1046,7 +1034,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "moonshotai/kimi-k3.1-pro",
@@ -1058,7 +1046,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/ai-synthetic-video-detector",
@@ -1070,7 +1058,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/cosmos-reason2-8b",
@@ -1082,7 +1070,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/embed-qa-4",
@@ -1094,7 +1082,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/ising-calibration-1.5-31b",
@@ -1106,7 +1094,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-3.1-nemoguard-8b-topic-control",
@@ -1118,7 +1106,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
@@ -1130,7 +1118,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
@@ -1142,7 +1130,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-3.2-nv-embedqa-1b-v1",
@@ -1154,7 +1142,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -1166,7 +1154,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -1178,7 +1166,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-bolt-e4b",
@@ -1190,7 +1178,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-content-safety",
@@ -1202,7 +1190,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-embed-1b",
@@ -1214,7 +1202,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-embed-8b",
@@ -1226,7 +1214,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -1238,7 +1226,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -1250,7 +1238,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nv-embedqa-mistral-7b-v2",
@@ -1262,7 +1250,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nvclip",
@@ -1274,7 +1262,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/riva-translate-4b-instruct-v2",
@@ -1286,7 +1274,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "poolside/laguna-xs-2.1",
@@ -1298,7 +1286,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "snowflake/arctic-embed-l",
@@ -1310,7 +1298,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun-ai/step-5-preview",
@@ -1322,7 +1310,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "z-ai/glm-5.3-flash",
@@ -1334,187 +1322,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "~1,000 credits at signup (up to ~5,000)",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/active-speaker-detection",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "vision",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/studiovoice",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "tts",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/sparsedrive",
-            "cost": "$0",
-            "context": "125K",
-            "context_tokens": 125000,
-            "modality": "vision",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/synthetic-video-detector",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "moderation",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/bevformer",
-            "cost": "$0",
-            "context": "125K",
-            "context_tokens": 125000,
-            "modality": "vision",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/streampetr",
-            "cost": "$0",
-            "context": "125K",
-            "context_tokens": 125000,
-            "modality": "vision",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "nvidia/magpie-tts-zeroshot",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "tts",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "openai/whisper-large-v3",
-            "cost": "$0",
-            "context": "448",
-            "context_tokens": 448,
-            "modality": "stt",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "black-forest-labs/flux_2-klein-4b",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "black-forest-labs/flux_1-schnell",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "black-forest-labs/flux.1-dev",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "black-forest-labs/flux_1-kontext-dev",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "qwen/qwen-image-edit",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "qwen/qwen-image",
-            "cost": "$0",
-            "context": "Model-dependent",
-            "context_tokens": null,
-            "modality": "image",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "google/google-paligemma",
-            "cost": "$0",
-            "context": "125K",
-            "context_tokens": 125000,
-            "modality": "vision",
-            "rpm": "~40",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -1533,7 +1341,7 @@
         "free_type": "Rate-limited free",
         "notes": "Z.AI offers free API access to GLM-4.7-Flash, GLM-4.5-Flash, and GLM-4.6V-Flash. No credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "GLM-4.7-Flash",
@@ -1545,7 +1353,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-4.5-Flash",
@@ -1557,7 +1365,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-4.6V-Flash",
@@ -1569,7 +1377,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1587,7 +1395,7 @@
         "free_type": "Trial credits",
         "notes": "DeepInfra offers $5 signup trial credit across available models with no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "deepseek-ai/DeepSeek-V3.1",
@@ -1599,7 +1407,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "$5 signup credits",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3-32B",
@@ -1611,7 +1419,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "$5 signup credits",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen2.5-72B-Instruct",
@@ -1623,7 +1431,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "$5 signup credits",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "zai-org/GLM-4.7",
@@ -1635,7 +1443,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "$5 signup credits",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -1652,9 +1460,9 @@
         "name": "GitHub Copilot (Free)",
         "url": "https://github.com/features/copilot",
         "free_type": "Rate-limited free",
-        "notes": "GitHub provides Copilot Free with limited features for individual developers, including inline suggestions limited to 2000 completions per month and Copilot Chat on GitHub.com and mobile.",
+        "notes": "Copilot Free is limited to 2000 completions per month and does not include Copilot Chat skills in IDEs. Access is restricted to individual developers without organizational or enterprise access.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Auto-selected (GPT-5 mini, Claude Haiku/Sonnet, Gemini Flash line)",
@@ -1666,7 +1474,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1684,7 +1492,7 @@
         "free_type": "Rate-limited free",
         "notes": "Free tier users are limited to specific models (Auto, Claude Sonnet 4.5/4.0, DeepSeek 3.2, MiniMax M2.5/M2.1, GLM-5, Qwen3 Coder Next).",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Claude Sonnet 4.5",
@@ -1696,7 +1504,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Claude Sonnet 4.0",
@@ -1708,7 +1516,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Auto",
@@ -1720,7 +1528,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek 3.2",
@@ -1732,7 +1540,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniMax M2.5",
@@ -1744,7 +1552,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-5",
@@ -1756,7 +1564,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniMax M2.1",
@@ -1768,7 +1576,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3 Coder Next",
@@ -1780,7 +1588,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1798,11 +1606,11 @@
         "free_type": "Trial credits",
         "notes": "Trae offers a $0 free plan with limited auto-mode usage, 5,000 monthly autocompletions, and 2 concurrent cloud tasks. Free users receive a one-time allowance that does not reset monthly, and no credit card is required.",
         "timeout": "Not published",
-        "verified": "2026-11-29",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Frontier models (bundled, auto-selected)",
-            "cost": "$0 (limited allowance)",
+            "cost": "$0 (limited one-time allowance, 5,000 autocompletions/month)",
             "context": "Not published",
             "context_tokens": null,
             "modality": "code",
@@ -1810,7 +1618,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1828,7 +1636,7 @@
         "free_type": "Rate-limited free",
         "notes": "Free tier includes up to 1,000,000 tokens per month with a 300,000 daily token cap, plus free hosting up to 10 GB bandwidth and 333,333 requests. No credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Frontier models (bundled, auto-selected)",
@@ -1840,7 +1648,7 @@
             "tpm": "Unspecified",
             "rpd": "Unspecified",
             "tpd": "300,000 tokens/day (1,000,000 tokens/month)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1858,7 +1666,7 @@
         "free_type": "Rate-limited free",
         "notes": "Lovable provides a rate-limited free plan for developers building full-stack web applications with daily build credits, daily chat allowances, and monthly Cloud/AI grants without upfront subscription cost.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Fable 5.1 (Frontier model)",
@@ -1870,7 +1678,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "5 daily build credits (capped at 30/month on Free plan)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1888,7 +1696,7 @@
         "free_type": "Rate-limited free",
         "notes": "v0 offers a free plan granting 7 messages per day with bundled frontier models, plus a one-time $5 credit bonus for new accounts. No credit card required to sign up.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "GPT-6 Luna",
@@ -1900,7 +1708,7 @@
             "tpm": "Not published",
             "rpd": "7 requests/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GPT-6.1 Sol",
@@ -1912,7 +1720,7 @@
             "tpm": "Not published",
             "rpd": "7 requests/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GPT-6 Astra",
@@ -1924,7 +1732,7 @@
             "tpm": "Not published",
             "rpd": "7 requests/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1942,7 +1750,7 @@
         "free_type": "Rate-limited free",
         "notes": "Phone verification is required to unlock accelerators and internet access; no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Open-weight models you load (GPU runtime)",
@@ -1954,7 +1762,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "30 GPU hours/week (resets weekly)",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -1972,7 +1780,7 @@
         "free_type": "Rate-limited free",
         "notes": "Hugging Face Spaces provides free hosting for up to 2 Gradio Spaces with ZeroGPU compute access for personal accounts in good standing.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Any Hugging Face model you load (ZeroGPU)",
@@ -1984,7 +1792,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "5 minutes GPU time / day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-4.7-Flash",
@@ -1996,7 +1804,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "5 minutes GPU time / day",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2014,7 +1822,7 @@
         "free_type": "Rate-limited free",
         "notes": "Cursor provides a complimentary Free tier for developers, subject to monthly request allowances and rate limits. Third-party models are unavailable on Free and Plus tiers.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Cursor Free Models (Agent/Chat)",
@@ -2026,7 +1834,7 @@
             "tpm": "Rate-limited",
             "rpd": "Rate-limited",
             "tpd": "Rate-limited",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2044,11 +1852,11 @@
         "free_type": "Rate-limited free",
         "notes": "Quota-based system providing daily and weekly usage allowances with specific promotional free periods for SWE model variants.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "SWE-2 Flash Medium",
-            "cost": "$0",
+            "cost": "$0 (Free until December 4, 2026)",
             "context": "Standard",
             "context_tokens": null,
             "modality": "code",
@@ -2056,7 +1864,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "Not specified",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "SWE-2",
@@ -2068,7 +1876,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "Not specified",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "SWE-2.1",
@@ -2080,7 +1888,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "Not specified",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2098,7 +1906,7 @@
         "free_type": "Rate-limited free",
         "notes": "Devin offers a Free plan with a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. Account login required, no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "SWE-2 (Free)",
@@ -2110,7 +1918,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Limited models (auto-selected)",
@@ -2122,7 +1930,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2140,7 +1948,7 @@
         "free_type": "Rate-limited free",
         "notes": "Account login required, no credit card required. 14-day Pro trial available for new users with 300 credits. Unlimited usage requires bringing your own API keys.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Basic models",
@@ -2152,7 +1960,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2170,7 +1978,7 @@
         "free_type": "Rate-limited free",
         "notes": "Free access remains available via Google account authentication without a payment instrument, though model availability has been restricted to specific Gemini versions.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Gemini 4 Hydrogen",
@@ -2182,19 +1990,7 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "Gemini 3.8 Flash",
-            "cost": "$0",
-            "context": "Standard",
-            "context_tokens": null,
-            "modality": "chat",
-            "rpm": "N/A",
-            "tpm": "N/A",
-            "rpd": "N/A",
-            "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2290,7 +2086,7 @@
         "free_type": "Rate-limited free",
         "notes": "Figma Starter offers free AI generation credits capped at 150/day and 500/month with no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Figma Make",
@@ -2302,7 +2098,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "The Figma agent",
@@ -2314,7 +2110,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GPT Image 2.5 Sunburst",
@@ -2326,7 +2122,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Nano Banana 2 Lite",
@@ -2338,7 +2134,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Nano Banana 2",
@@ -2350,7 +2146,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Nano Banana 2.1",
@@ -2362,7 +2158,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GPT 2.6 Flare",
@@ -2374,7 +2170,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GPT 2.6 Image Sunburst",
@@ -2386,7 +2182,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2402,9 +2198,9 @@
         "name": "Canva (Free)",
         "url": "https://www.canva.com/en/pricing/",
         "free_type": "Rate-limited free",
-        "notes": "Canva provides free users with a recurring monthly allowance across standard and premium AI tools directly in the design canvas. Free usage excludes Ultra AI tools.",
+        "notes": "Canva Free users receive a recurring monthly shared AI allowance across standard and premium tools, excluding Ultra AI tools.",
         "timeout": "Not published",
-        "verified": "2026-11-29",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Canva AI",
@@ -2416,7 +2212,7 @@
             "tpm": "unknown",
             "rpd": "20 uses (monthly shared limit)",
             "tpd": "unknown",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Magic Media",
@@ -2428,7 +2224,19 @@
             "tpm": "unknown",
             "rpd": "20 uses (monthly shared limit)",
             "tpd": "unknown",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
+          },
+          {
+            "name": "craft_v1_2k",
+            "cost": "$0",
+            "context": "unknown",
+            "context_tokens": null,
+            "modality": "image",
+            "rpm": "unknown",
+            "tpm": "unknown",
+            "rpd": "Not published",
+            "tpd": "Not published",
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2446,7 +2254,7 @@
         "free_type": "Rate-limited free",
         "notes": "The 500 AI credits are provided on a monthly basis for workspaces without active subscriptions. No credit card is required to sign up.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Framer Agents",
@@ -2458,7 +2266,7 @@
             "tpm": "Not specified",
             "rpd": "Not specified",
             "tpd": "500 credits",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2474,9 +2282,9 @@
         "name": "Replit (Starter)",
         "url": "https://docs.replit.com/help/pricing-and-plans",
         "free_type": "Rate-limited free",
-        "notes": "Starter plan is deprecated for new signups, but existing Starter users retain limited Free Mode allowances and cloud credits. New builders are directed to a 3-day free trial of Core.",
+        "notes": "Starter plan is deprecated for new signups. Free Mode is available on Core/Pro plans and for existing Starter users. A payment method is required to initiate the 3-day Core trial.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Frontier models (bundled, auto-selected)",
@@ -2488,7 +2296,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -2496,7 +2304,7 @@
         "access_method": "bundled",
         "artifact": "app/website",
         "channel": "web",
-        "card_required": false,
+        "card_required": true,
         "status": "active",
         "failure_streak": 0
       },
@@ -2506,11 +2314,23 @@
         "free_type": "Rate-limited free",
         "notes": "Kilo Gateway offers free models with standard rate limits. No credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "verified_method": "live-probe",
         "access_method": "api_key",
         "artifact": "code",
         "models": [
+          {
+            "name": "scaledown/toolcall:free",
+            "cost": "$0",
+            "context": "1.0M",
+            "context_tokens": 1048576,
+            "modality": "chat",
+            "rpm": "20",
+            "tpm": "Provider-dependent",
+            "rpd": "200/day",
+            "tpd": "Not published",
+            "verified": "2026-12-01"
+          },
           {
             "name": "baidu/ernie-5.5-flash-preview:free",
             "cost": "$0",
@@ -2521,7 +2341,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "liquid/lfm-3-1.7b:free",
@@ -2533,19 +2353,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "particle-ai/particle-1:free",
-            "cost": "$0",
-            "context": "1M",
-            "context_tokens": 1048576,
-            "modality": "chat",
-            "rpm": "20",
-            "tpm": "Provider-dependent",
-            "rpd": "200/day",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "recursive/flint-v1.0:free",
@@ -2557,7 +2365,7 @@
             "tpm": "Provider-dependent",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-super-vl:free",
@@ -2569,7 +2377,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3.5-lightning:free",
@@ -2581,7 +2389,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -2593,7 +2401,7 @@
             "tpm": "Provider-dependent",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -2605,7 +2413,7 @@
             "tpm": "Provider-dependent",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/lyria-3-pro-preview",
@@ -2617,7 +2425,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/lyria-3-clip-preview",
@@ -2629,7 +2437,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "reflection/beam-free",
@@ -2641,7 +2449,7 @@
             "tpm": "Provider-dependent",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stealth/glyph-cluster",
@@ -2653,7 +2461,7 @@
             "tpm": "Provider-dependent",
             "rpd": "200/day",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "base_url": "https://api.kilo.ai/v1",
@@ -2668,7 +2476,7 @@
         "free_type": "Rate-limited free",
         "notes": "Nous Portal offers 3 free models with 50 requests/minute and 500,000 tokens/minute. Free account registration required, no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "verified_method": "live-probe",
         "access_method": "api_key",
         "artifact": "code",
@@ -2683,19 +2491,7 @@
             "tpm": "500K",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
-          },
-          {
-            "name": "tencent/hy4-flash:free",
-            "cost": "$0",
-            "context": "1M",
-            "context_tokens": 1048576,
-            "modality": "chat",
-            "rpm": "50",
-            "tpm": "500K",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun/step-3.7-flash:free",
@@ -2707,7 +2503,7 @@
             "tpm": "500K",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "base_url": "https://inference-api.nousresearch.com/v1",
@@ -2722,7 +2518,7 @@
         "free_type": "Rate-limited free",
         "notes": "Trial keys are available without a credit card. Usage is limited to 1,000 API calls per month across trial keys and newer chat model variants.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "verified_method": "docs",
         "access_method": "api_key",
         "artifact": "code",
@@ -2737,7 +2533,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command A Reasoning",
@@ -2749,7 +2545,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command A Translate",
@@ -2761,7 +2557,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command A Vision",
@@ -2773,7 +2569,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command A",
@@ -2785,7 +2581,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command R+",
@@ -2797,7 +2593,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command R",
@@ -2809,7 +2605,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Command R7B",
@@ -2821,7 +2617,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "North Mini Code",
@@ -2833,7 +2629,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "North Small Translate",
@@ -2845,7 +2641,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "base_url": "https://api.cohere.com/v1",
@@ -2860,7 +2656,7 @@
         "free_type": "Rate-limited free",
         "notes": "Requesty offers free models with 200 requests/day per account. Email registration required, no credit card required.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "verified_method": "live-probe",
         "access_method": "api_key",
         "artifact": "code",
@@ -2875,7 +2671,7 @@
             "tpm": "Not published",
             "rpd": "200/day shared",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -2887,7 +2683,7 @@
             "tpm": "Not published",
             "rpd": "200/day shared",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -2899,7 +2695,7 @@
             "tpm": "Not published",
             "rpd": "200/day shared",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "google/gemma-4-31b-it",
@@ -2911,7 +2707,7 @@
             "tpm": "Not published",
             "rpd": "200/day shared",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "base_url": "https://router.requesty.ai/v1",
@@ -2926,7 +2722,7 @@
         "free_type": "Rate-limited free",
         "notes": "OVHcloud offers free playground testing and open-source models with keyless access, rate-limited to 2 requests per minute per IP.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "verified_method": "live-probe",
         "access_method": "api_key",
         "artifact": "code",
@@ -2941,7 +2737,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen-guard-gen-8b",
@@ -2953,7 +2749,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen-guard-gen-06b",
@@ -2965,7 +2761,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "olala-v1-0-translate",
@@ -2977,7 +2773,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "bge-m3",
@@ -2989,7 +2785,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "whisper-large-v3",
@@ -3001,7 +2797,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "whisper-large-v3-turbo",
@@ -3013,7 +2809,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen3-embedding-8b",
@@ -3025,7 +2821,31 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
+          },
+          {
+            "name": "Qwen3Guard-Gen-8B",
+            "cost": "$0",
+            "context": "32K",
+            "context_tokens": 32768,
+            "modality": "moderation",
+            "rpm": "2/min per IP",
+            "tpm": "Not published",
+            "rpd": "Not published",
+            "tpd": "Not published",
+            "verified": "2026-12-01"
+          },
+          {
+            "name": "Qwen3Guard-Gen-0.6B",
+            "cost": "$0",
+            "context": "32K",
+            "context_tokens": 32768,
+            "modality": "moderation",
+            "rpm": "2/min per IP",
+            "tpm": "Not published",
+            "rpd": "Not published",
+            "tpd": "Not published",
+            "verified": "2026-12-01"
           }
         ],
         "base_url": "https://endpoints.ai.cloud.ovh.net/v1",
@@ -3040,7 +2860,7 @@
         "free_type": "Trial credits",
         "notes": "SiliconFlow provides $200 in free trial credits upon developer account registration. Credits can be applied across speech, text, and multimodal open-source models through an OpenAI-compatible API. Users create an account to generate API keys with no credit card required, with credits remaining valid for 90 days.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "deepseek-ai/DeepSeek-R1",
@@ -3052,7 +2872,7 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/DeepSeek-V3",
@@ -3064,7 +2884,7 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/deepseek-vl2",
@@ -3076,7 +2896,7 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen2.5-Coder-32B-Instruct",
@@ -3088,7 +2908,7 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/QVQ-72B-Preview",
@@ -3100,19 +2920,19 @@
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stabilityai/stable-diffusion-xl-base-1.0",
             "cost": "$0 (trial credits)",
             "context": "N/A",
             "context_tokens": null,
-            "modality": "chat",
+            "modality": "image",
             "rpm": "N/A",
             "tpm": "N/A",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -3166,9 +2986,9 @@
         "channel": "web",
         "card_required": true,
         "status": "deprecated",
-        "failure_streak": 2,
+        "failure_streak": 3,
         "dead": true,
-        "status_reason": "The legacy deepseek-chat and deepseek-reasoner models have been discontinued, and the platform operates strictly as a prepaid pay-as-you-go API service without a published permanent free tier."
+        "status_reason": "DeepSeek has transitioned away from the initial free token grant toward a strict prepaid/pay-as-you-go billing model, introducing new model IDs such as deepseek-flash and deepseek-v4-pro while retiring legacy names."
       },
       {
         "name": "Braintrust",
@@ -3176,7 +2996,7 @@
         "free_type": "Trial credits",
         "notes": "Braintrust offers $10/month recurring model credit on Starter across built-in models. Work email required, no credit card required. Model credit resets monthly with no rollover.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "deepseek-v4.1-flash",
@@ -3186,7 +3006,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3198,7 +3018,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3210,7 +3030,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3222,7 +3042,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3234,7 +3054,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3246,7 +3066,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 262144
           },
@@ -3258,7 +3078,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3270,7 +3090,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3282,7 +3102,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3294,7 +3114,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3306,7 +3126,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3318,7 +3138,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           },
@@ -3330,7 +3150,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
+            "verified": "2026-12-01",
             "modality": "chat",
             "context_tokens": 131072
           }
@@ -3351,7 +3171,7 @@
         "free_type": "Trial credits",
         "notes": "Deepgram provides free trial credits upon registration, unlocking public speech-to-text and text-to-speech models with no credit card required upfront.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "nova-3",
@@ -3363,7 +3183,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nova-2",
@@ -3375,7 +3195,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "flux",
@@ -3387,7 +3207,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "aura",
@@ -3399,7 +3219,7 @@
             "tpm": "N/A",
             "rpd": "N/A",
             "tpd": "N/A",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -3418,7 +3238,7 @@
         "free_type": "Trial credits",
         "notes": "New accounts receive $50 in free credits for Pre-recorded STT, Real-time STT, and Speech Understanding. No credit card is required to start.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "AssemblyAI-TTS-1",
@@ -3430,7 +3250,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "AssemblyAI-STT-3.7",
@@ -3442,7 +3262,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "43000 minutes",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Universal-2",
@@ -3454,7 +3274,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "AssemblyAI-STT-3.7-Realtime-Agent",
@@ -3466,7 +3286,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "AssemblyAI-STT-3.7-Realtime",
@@ -3478,7 +3298,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Universal-3.6 Pro Realtime",
@@ -3490,7 +3310,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Dictation API",
@@ -3502,7 +3322,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -3551,7 +3371,7 @@
         "free_type": "Trial credits",
         "notes": "Liquid AI provides promotional developer API credits upon registration in the Liquid developer console without upfront card requirements.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "channel": "web",
         "verified_method": "docs",
         "access_method": "api_key",
@@ -3568,7 +3388,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "lfm3-vl-2b",
@@ -3580,7 +3400,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "lfm3-audio-2b",
@@ -3592,7 +3412,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "lfm3-omni-2b",
@@ -3604,7 +3424,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "lfm2.5-24b-a2b",
@@ -3616,7 +3436,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "d1.2-ultra",
@@ -3628,7 +3448,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "d1.2",
@@ -3640,7 +3460,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "card_required": false,
@@ -3653,7 +3473,7 @@
         "free_type": "Trial credits",
         "notes": "Speka provides a $1 lifetime usage credit upon signup with a rate limit of 2 RPM without requiring a credit card.",
         "timeout": "Not published",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "channel": "web",
         "verified_method": "docs",
         "access_method": "api_key",
@@ -3664,325 +3484,325 @@
             "name": "deepseek-ai/deepseek-v4-flash",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/deepseek-v4-pro",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-super-120b-a12b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-nano-30b-a3b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nvidia-nemotron-nano-9b-v2",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "reasoning",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-ultra-550b-a55b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "meta/llama-3.3-70b-instruct",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "meta/llama-3.1-8b-instruct",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "meta/llama-3.2-3b-instruct",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "mistralai/mistral-nemotron",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "mistralai/mistral-medium-3.5-128b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "z-ai/glm-5.2",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "minimaxai/minimax-m3",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun-ai/step-3.7-flash",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "chat",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "openai/gpt-oss-120b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "code",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "openai/gpt-oss-20b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "code",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "poolside/laguna-xs-2.1",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "code",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "code",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "meta/llama-3.2-90b-vision-instruct",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "vision",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "vision",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-nano-12b-v2-vl",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "vision",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "vision",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "meta/llama-3.2-11b-vision-instruct",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "vision",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "vision",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nv-embedqa-e5-v5",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "embedding",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/llama-nemotron-embed-1b-v2",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "embedding",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "embedding",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nemotron-3-embed-1b",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "embedding",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "embedding",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "nvidia/nv-embed-v1",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "embedding",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "embedding",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "black-forest-labs/flux.1-dev",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "image",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "image",
-            "context_tokens": null
+            "verified": "2026-12-01"
           },
           {
             "name": "black-forest-labs/flux.1-schnell",
             "cost": "$0 (lifetime credit allowance)",
             "context": "Model-dependent",
+            "context_tokens": null,
+            "modality": "image",
             "rpm": "2",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "image",
-            "context_tokens": null
+            "verified": "2026-12-01"
           }
         ],
         "card_required": false,
@@ -3995,7 +3815,7 @@
         "free_type": "Trial credits",
         "notes": "Alibaba Cloud Model Studio (Bailian/DashScope) provides free token allotments upon account activation across its Qwen and DeepSeek model fleet.",
         "timeout": "300s",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "Qwen3.7 Plus",
@@ -4007,7 +3827,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4.1 Flash 1017",
@@ -4019,7 +3839,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-5.3",
@@ -4031,7 +3851,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.6 Plus",
@@ -4043,7 +3863,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Wan2.7 Image",
@@ -4055,7 +3875,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "HappyHorse 1.1 Reference-to-Video",
@@ -4067,7 +3887,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.6 Flash",
@@ -4079,7 +3899,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.7 Max",
@@ -4091,7 +3911,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4 Pro",
@@ -4103,7 +3923,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniMax-M2.5",
@@ -4115,7 +3935,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Kimi K2.6",
@@ -4127,7 +3947,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Kimi K2.5",
@@ -4139,7 +3959,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Kimi K2.7 Code",
@@ -4151,7 +3971,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "HappyHorse 1.1 Text-to-Video",
@@ -4163,7 +3983,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen Image 2.0",
@@ -4175,7 +3995,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Wan2.7 Image Pro",
@@ -4187,7 +4007,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "HappyHorse 1.1 Image-to-Video",
@@ -4199,7 +4019,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4 Pro 0813",
@@ -4211,7 +4031,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.8 Flash",
@@ -4223,7 +4043,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.8 Max",
@@ -4235,7 +4055,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen Image 2.0 Pro",
@@ -4247,7 +4067,7 @@
             "tpm": "Not published",
             "rpd": "Free tier token grant",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -4264,9 +4084,9 @@
         "name": "ModelScope",
         "url": "https://modelscope.cn/docs/api-inference",
         "free_type": "Rate-limited free",
-        "notes": "ModelScope (Alibaba's open-source model community) offers free hosted inference for community and Qwen open-weights models. Users query standard OpenAI-compatible completion endpoints with context windows up to 262K tokens. Access is activated by creating a ModelScope account to retrieve an API access token, subject to fair-share community queuing and rate limits.",
+        "notes": "ModelScope offers free hosted inference for community models via OpenAI-compatible endpoints, subject to standard rate limits.",
         "timeout": "180s",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "deepseek-ai/DeepSeek-V4-Flash-0731",
@@ -4278,7 +4098,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/DeepSeek-V4-Pro",
@@ -4290,7 +4110,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/DeepSeek-V4-Pro-0813",
@@ -4302,7 +4122,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/DeepSeek-V4.1-Flash",
@@ -4314,7 +4134,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -4326,7 +4146,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "early-access/EA-29B-A4B",
@@ -4338,7 +4158,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MedAIBase/AntAngelMed",
@@ -4350,7 +4170,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "meituan-longcat/LongCat-Flash-Lite",
@@ -4362,7 +4182,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniMax/MiniMax-M1-80k",
@@ -4374,7 +4194,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniMax/MiniMax-M3",
@@ -4386,7 +4206,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "mistralai/Mistral-Large-Instruct-2407",
@@ -4398,7 +4218,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "moonshotai/Kimi-K3.1-Pro",
@@ -4410,7 +4230,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MusePublic/Qwen-Image-Edit",
@@ -4422,7 +4242,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nex-agi/Nex-N2.5-mini",
@@ -4434,7 +4254,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "nex-agi/Nex-N2.5-Pro",
@@ -4446,7 +4266,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "opencompass/CompassJudger-1-32B-Instruct",
@@ -4458,7 +4278,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "OpenGVLab/InternVL3_5-241B-A28B",
@@ -4470,7 +4290,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "PaddlePaddle/ERNIE-4.5-0.3B-PT",
@@ -4482,7 +4302,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "PaddlePaddle/ERNIE-4.5-21B-A3B-PT",
@@ -4494,7 +4314,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "PaddlePaddle/ERNIE-4.5-300B-A47B-PT",
@@ -4506,7 +4326,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT",
@@ -4518,7 +4338,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.5-122B-A10B",
@@ -4530,7 +4350,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.5-27B",
@@ -4542,7 +4362,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.5-35B-A3B",
@@ -4554,7 +4374,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.5-397B-A17B",
@@ -4566,7 +4386,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.8-27B",
@@ -4578,7 +4398,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen/Qwen3.8-Flash-Next",
@@ -4590,7 +4410,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Shanghai_AI_Laboratory/Intern-S1",
@@ -4602,7 +4422,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Shanghai_AI_Laboratory/Intern-S1-mini",
@@ -4614,7 +4434,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Shanghai_AI_Laboratory/Intern-S2-Preview",
@@ -4626,7 +4446,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun-ai/Step-3.5-Flash",
@@ -4638,7 +4458,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun-ai/Step-3.7-Flash",
@@ -4650,7 +4470,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "stepfun-ai/Step-5-Preview",
@@ -4662,7 +4482,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "XGenerationLab/XiYanSQL-QwenCoder-32B-2412",
@@ -4674,7 +4494,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "XGenerationLab/XiYanSQL-QwenCoder-32B-2504",
@@ -4686,7 +4506,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "XingChen-AGI/Xing4.1-Preview",
@@ -4698,7 +4518,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "ZhipuAI/GLM-4.7-Flash",
@@ -4710,7 +4530,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "ZhipuAI/GLM-5.2",
@@ -4722,7 +4542,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -4741,7 +4561,7 @@
         "free_type": "Trial credits",
         "notes": "AMD Token Lab provides a 10-point complimentary budget per API key valid for 30 days, serving open frontier models with rate limits of 20 RPM.",
         "timeout": "120s",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "MiniCPM5-2B",
@@ -4753,7 +4573,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.8 Flash Next",
@@ -4765,7 +4585,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4 Flash 0731",
@@ -4777,7 +4597,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniCPM-V 4.7 1B",
@@ -4789,7 +4609,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiniCPM-V 4.7 35B-A3B",
@@ -4801,7 +4621,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.8 27B",
@@ -4813,7 +4633,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "MiMo-V2.6-Flash",
@@ -4825,7 +4645,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "DeepSeek V4.1 Flash",
@@ -4837,7 +4657,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "Gemma 4 31B IT",
@@ -4849,7 +4669,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "GLM-5.3-Flash",
@@ -4861,7 +4681,7 @@
             "tpm": "Not published",
             "rpd": "1,000",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -4880,7 +4700,7 @@
         "free_type": "Rate-limited free",
         "notes": "InferX provides zero-cost inference endpoints for open models with instant sign-in key provisioning.",
         "timeout": "120s",
-        "verified": "2026-11-29",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "deepseek-v4-flash-0731",
@@ -4892,7 +4712,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-v4.1-flash",
@@ -4904,7 +4724,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "deepseek-v4.1-flash-1017",
@@ -4916,7 +4736,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "glm-5.3",
@@ -4928,7 +4748,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "glm-5.3-flash",
@@ -4940,7 +4760,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Agents-A1",
@@ -4952,7 +4772,7 @@
             "tpm": "Not published",
             "rpd": "2,000",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Devstral-2-123B-Instruct-2512-int4-AutoRound",
@@ -4964,7 +4784,7 @@
             "tpm": "Not published",
             "rpd": "2,000",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemma-4-31B-it-fp8",
@@ -4976,7 +4796,7 @@
             "tpm": "Not published",
             "rpd": "2,000",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-oss-20b",
@@ -4988,7 +4808,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3-Coder-Next-FP8",
@@ -5000,7 +4820,7 @@
             "tpm": "Not published",
             "rpd": "2,000",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.6-35B-A3B-FP8",
@@ -5012,7 +4832,7 @@
             "tpm": "Not published",
             "rpd": "2,000",
             "tpd": "Not published",
-            "verified": "2026-11-29"
+            "verified": "2026-12-01"
           },
           {
             "name": "Qwen3.8-27B-FP8",
@@ -5024,91 +4844,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-29"
-          },
-          {
-            "name": "Ornith-1.0-35B-FP8",
-            "cost": "$0",
-            "context": "255.9K",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": 255900
-          },
-          {
-            "name": "mimo-v25",
-            "cost": "$0",
-            "context": "1.0M",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "code",
-            "context_tokens": 1048576
-          },
-          {
-            "name": "Qwen3-Embedding-8B",
-            "cost": "$0",
-            "context": "32K",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "embedding",
-            "context_tokens": 32768
-          },
-          {
-            "name": "Qwen3.6 27B FP8",
-            "cost": "$0",
-            "context": "256K",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": 262144
-          },
-          {
-            "name": "Qwen3.6-35B-A3B-fp8-no-thinking",
-            "cost": "$0",
-            "context": "255.9K",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": 255900
-          },
-          {
-            "name": "Qwen3-Coder-Next-FP8-no-thinking",
-            "cost": "$0",
-            "context": "253.9K",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "code",
-            "context_tokens": 253900
-          },
-          {
-            "name": "deepseek-v4-flash",
-            "cost": "$0",
-            "context": "1.0M",
-            "rpm": "60",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-11-30",
-            "modality": "chat",
-            "context_tokens": 1048576
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "docs",
@@ -5381,9 +5117,9 @@
         "name": "AIHubMix",
         "url": "https://aihubmix.com",
         "free_type": "Promo free (limited time)",
-        "notes": "AIHubMix provides a suite of zero-cost promotional models including GLM-4.7 Flash, Nemotron 3 Ultra, and Qwen 3.8 Max. Developers query OpenAI-compatible completion endpoints with long context support up to 1M tokens. Free API credentials are generated upon account signup without credit cards, subject to promotional token availability and rate limits.",
+        "notes": "AIHubMix provides promotional zero-cost endpoints accessible via self-service sign-up without credit cards, subject to global limits.",
         "timeout": "120s",
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "models": [
           {
             "name": "coding-glm-5-turbo-free",
@@ -5395,7 +5131,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "coding-glm-5.3-flash-free",
@@ -5407,7 +5143,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "coding-glm-5.3-free",
@@ -5419,7 +5155,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "coding-glm-5.4-free",
@@ -5431,7 +5167,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3-flash-preview-free",
@@ -5443,7 +5179,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gemini-3.1-flash-image-preview-free",
@@ -5455,7 +5191,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-4.1-free",
@@ -5467,7 +5203,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-4.1-mini-free",
@@ -5479,7 +5215,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-4.1-nano-free",
@@ -5491,7 +5227,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "gpt-4o-free",
@@ -5503,7 +5239,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "k2.6-code-preview-free",
@@ -5515,7 +5251,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "qwen3.6-plus-preview-free",
@@ -5527,7 +5263,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "step-3.7-flash-free",
@@ -5539,7 +5275,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "wan3.0-video-free",
@@ -5551,7 +5287,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           },
           {
             "name": "wan3.0-video-prime-free",
@@ -5563,7 +5299,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-11-30"
+            "verified": "2026-12-01"
           }
         ],
         "verified_method": "live-probe",
@@ -5578,6 +5314,6 @@
       }
     ],
     "ga_measurement_id": "G-CFXWNKBD7G",
-    "data_version": "984859b5fd3f"
+    "data_version": "4d697442e163"
   }
 }
