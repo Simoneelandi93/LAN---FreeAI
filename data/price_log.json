@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "fce8694626b48ced",
+    "type": "price_change",
+    "model_id": "qwen/qwen3-max-preview",
+    "provider": "Merge Gateway",
+    "detected_at": "2026-12-01T05:05:40.170447+00:00",
+    "details": "Input: $0.861 -> $1.08; output: $3.441 -> $4.8",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "05db9ad44c15581f",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
