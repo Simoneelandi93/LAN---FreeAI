@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "acefc30ee44cc17a",
+    "type": "price_change",
+    "model_id": "gemini-2.5-pro",
+    "provider": "302.AI, AIHubMix, Abacus, Auriko, Cortecs, FrogBot, Google, Helicone, Modelis",
+    "detected_at": "2026-12-01T16:05:36.675760+00:00",
+    "details": "Input: $1.25 -> $0.75; output: $9.964 -> $3.75",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "737ed5c5c3d37a9d",
+    "type": "price_change",
+    "model_id": "gpt-daybreak-blue-latest",
+    "provider": "OpenAI",
+    "detected_at": "2026-12-01T16:05:36.675760+00:00",
+    "details": "Input: $4 -> $5; output: $20 -> $30",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "269c455b11f6f610",
     "type": "price_change",
     "model_id": "qwen/qwen3.5-9b",
