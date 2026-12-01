@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "663a91af74dfb388",
+    "type": "price_change",
+    "model_id": "google/gemma-3-12b-it",
+    "provider": "AI/ML API, Amazon Bedrock, AnonRouter, Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Novita AI, OpenRouter",
+    "detected_at": "2026-12-01T17:37:05.183886+00:00",
+    "details": "Input: $0 -> $0.04; output: $0 -> $0.1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "2a125e0ef3826232",
+    "type": "price_change",
+    "model_id": "google/gemma-3-4b-it",
+    "provider": "AI/ML API, Amazon Bedrock, Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, OpenRouter",
+    "detected_at": "2026-12-01T17:37:05.183886+00:00",
+    "details": "Input: $0 -> $0.04; output: $0 -> $0.05",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "f9983e6c281c865a",
     "type": "price_change",
     "model_id": "system.ai.gemini-4-carbon",

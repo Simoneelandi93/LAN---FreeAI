@@ -1961,7 +1961,7 @@
     "agent_rank": null,
     "agent_score": null,
     "license": "proprietary",
-    "speed": null,
+    "speed": 85.0,
     "benchmarks": {
       "GPQA": 83.0,
       "AIME 2025": 83.0,
@@ -3120,7 +3120,7 @@
     "agent_rank": null,
     "agent_score": null,
     "license": "proprietary",
-    "speed": 90.0,
+    "speed": 100.0,
     "benchmarks": {
       "GPQA": 30.8,
       "MMMU": 0.0
@@ -3345,7 +3345,7 @@
     "agent_rank": null,
     "agent_score": null,
     "license": "proprietary",
-    "speed": 100.0,
+    "speed": 97.0,
     "benchmarks": {
       "GPQA": 48.0
     },
