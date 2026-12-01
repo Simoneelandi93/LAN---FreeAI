@@ -1,13 +1,13 @@
 {
-  "etag": "W/\"941d918744222f32cbd458e3d8724252\"",
-  "fetched_at": "2026-12-01T19:04:40.719858+00:00",
+  "etag": "W/\"eef3686ba86ab4248cd92edb776c86e6\"",
+  "fetched_at": "2026-12-01T19:35:02.527409+00:00",
   "events": [
     {
       "id": "openrouter:amazon/ergo-1.0:listing",
       "modelKey": "amazon:ergo10",
       "modelId": "ergo-1.0",
-      "name": "Ergo",
-      "provider": "Amazon",
+      "name": "Amazon Ergo",
+      "provider": "Amazon Ergo",
       "type": "listing",
       "releasedAt": null,
       "listedAt": "2026-12-01",
@@ -18,8 +18,8 @@
       "evidence": "OpenRouter model ID: amazon/ergo-1.0",
       "firstSeenAt": "2026-12-01T18:09:00.846Z",
       "publishedAt": "2026-12-01T18:09:00.846Z",
-      "updatedAt": "2026-12-01T18:54:00.868Z",
-      "revision": 2,
+      "updatedAt": "2026-12-01T19:09:00.663Z",
+      "revision": 3,
       "baseline": false
     },
     {

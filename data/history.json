@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "324d5fd9dec098fc",
+    "type": "new_model",
+    "model_id": "beam-contributor",
+    "provider": "OpenCode Go",
+    "detected_at": "2026-12-01T19:35:02.576554+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "7b19fcf6a942a77f",
     "type": "new_model",
     "model_id": "amazon/ergo-1.0",
