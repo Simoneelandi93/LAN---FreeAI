@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "269c455b11f6f610",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $0.03 -> $0.0425; output: $0.044 -> $0.0625",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "ed8fa6a54392052b",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-v4-flash-latest",
+    "provider": "Arcee, Kilo Gateway, NanoGPT, OpenRouter",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $0.0456 -> $0.04532; output: $0.27 -> $0.13596",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "8537bd9e4c00228c",
+    "type": "price_change",
+    "model_id": "google-ai-studio/gemini-4-argon",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $2 -> $4; output: $10 -> $20",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "152f1f2adb5dd2d3",
+    "type": "price_change",
+    "model_id": "google-ai-studio/gemini-4-carbon",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $2 -> $4; output: $10 -> $20",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "4d8c6a006f7f9433",
+    "type": "price_change",
+    "model_id": "google-vertex/gemini-4-argon",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $2 -> $4; output: $10 -> $20",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "73bec977b0d76a1f",
+    "type": "price_change",
+    "model_id": "google-vertex/gemini-4-carbon",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-01T13:06:44.777134+00:00",
+    "details": "Input: $2 -> $4; output: $10 -> $20",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "b9323343e72777d1",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.2",
