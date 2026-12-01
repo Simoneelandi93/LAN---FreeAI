@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "f9983e6c281c865a",
+    "type": "price_change",
+    "model_id": "system.ai.gemini-4-carbon",
+    "provider": "Databricks",
+    "detected_at": "2026-12-01T17:05:16.858438+00:00",
+    "details": "Input: $2.5 -> $5; output: $12.5 -> $25",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "c5d9b06f02cdbe27",
+    "type": "price_change",
+    "model_id": "databricks-gpt-5-6-sol",
+    "provider": "Databricks",
+    "detected_at": "2026-12-01T17:05:16.858438+00:00",
+    "details": "Input: $4 -> $5; output: $20 -> $30",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "8c18b05e3452d9ad",
+    "type": "price_change",
+    "model_id": "databricks-gemini-4-argon",
+    "provider": "Databricks",
+    "detected_at": "2026-12-01T17:05:16.858438+00:00",
+    "details": "Input: $2.5 -> $5; output: $12.5 -> $25",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "acefc30ee44cc17a",
     "type": "price_change",
     "model_id": "gemini-2.5-pro",
