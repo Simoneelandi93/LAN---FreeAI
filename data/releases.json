@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-02T17:06:08.966509+00:00",
+  "generated_at": "2026-12-02T17:35:20.876691+00:00",
   "source": "https://www.aidatahub.io/models/latest",
   "releases": {
+    "gemini4live": {
+      "id": "google:gemini4live:release",
+      "name": "Gemini 4 Live",
+      "provider": "Google",
+      "model_id": "gemini-4-live",
+      "released_at": "2026-12-02",
+      "availability": "see-source",
+      "source_url": "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "source_id": "google",
+      "summary": "Google announced Gemini 4 Live in an official release source. Check the source for access and rollout details.",
+      "first_seen_at": "2026-12-02T17:09:00.856Z"
+    },
+    "gemini4livetranslate": {
+      "id": "google:gemini4livetranslate:release",
+      "name": "Gemini 4 Live Translate",
+      "provider": "Google",
+      "model_id": "gemini-4-live-translate",
+      "released_at": "2026-12-02",
+      "availability": "see-source",
+      "source_url": "https://aistudio.google.com/docs/changelog#12-02-2026",
+      "source_id": "google",
+      "summary": "Google announced Gemini 4 Live Translate in an official release source. Check the source for access and rollout details.",
+      "first_seen_at": "2026-12-02T17:09:00.856Z"
+    },
     "genie4": {
       "id": "google:genie4:release",
       "name": "Genie 4",
