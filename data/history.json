@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "a06dd2fe0b6dc9c4",
+    "type": "new_model",
+    "model_id": "system.ai.gemini-4-neon",
+    "provider": "Databricks",
+    "detected_at": "2026-12-02T18:06:02.310613+00:00",
+    "details": "$3.75 in / $18.75 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "7a66c7893ac1a4d7",
     "type": "new_model",
     "model_id": "Amazon-FMR/Ergo-TEE",
