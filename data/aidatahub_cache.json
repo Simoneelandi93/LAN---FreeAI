@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"7b278f6e3298fc41cc4ea513567d21c0\"",
-  "fetched_at": "2026-12-02T05:39:02.268250+00:00",
+  "etag": "W/\"3315a46a8cf6ad24d98a9171918c66f8\"",
+  "fetched_at": "2026-12-02T06:08:06.484363+00:00",
   "events": [
     {
       "id": "openrouter:z-ai/glm-5.4:listing",
@@ -595,11 +595,11 @@
       "summary": "Anthropic announced Claude Fable 5.2 in an official release source. Check the source for access and rollout details.",
       "sourceId": "anthropic",
       "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
-      "evidence": "We’ve launched Claude Fable 5.2 (claude-fable-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 (claude-mythos-5-2) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both models have a 1M token context window, 128k max output tokens, and always-on adaptive thinking. They cost $8 USD per MTok",
+      "evidence": "We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the Cyber Verification Program. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amaz",
       "firstSeenAt": "2026-11-09T19:09:00.918Z",
       "publishedAt": "2026-11-09T19:09:00.918Z",
-      "updatedAt": "2026-11-09T19:09:00.918Z",
-      "revision": 1,
+      "updatedAt": "2026-12-02T05:54:00.796Z",
+      "revision": 2,
       "baseline": false
     },
     {
