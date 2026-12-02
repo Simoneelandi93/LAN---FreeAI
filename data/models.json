@@ -12801,8 +12801,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -12810,7 +12810,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     },
     "offer": {
@@ -31500,7 +31500,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "zhipuai/glm-4.5",
@@ -39506,7 +39506,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "baseten/zai-org/GLM-5.3-Flash",
@@ -40589,7 +40589,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway/"
+    "source_url": "https://models.dev/providers/llmgateway/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "llmgateway/qwen3.8-max",
@@ -41172,7 +41173,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "llmgateway/gpt-4o-transcribe",
@@ -49552,8 +49553,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -49561,7 +49562,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -54225,8 +54226,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -54234,7 +54235,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -58617,7 +58618,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "llmgateway-providers/zai/glm-4.5-x",
@@ -60789,7 +60790,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "llmgateway-providers/scx-ai-gp/deepseek-v4.1-flash-latest",
@@ -62039,8 +62040,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -62048,7 +62049,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -65912,7 +65913,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "llmgateway-providers/baidu/deepseek-v4.1-flash-latest",
@@ -71728,8 +71729,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -71737,7 +71738,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -75412,7 +75413,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway-providers/"
+    "source_url": "https://models.dev/providers/llmgateway-providers/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "llmgateway-providers/aws-bedrock/llama-3.1-70b-instruct",
@@ -80405,8 +80407,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -80414,7 +80416,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -105197,7 +105199,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "friendli/zai-org/GLM-5.3-Flash",
@@ -105396,7 +105398,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "tencent-token-plan/hy3",
@@ -106051,8 +106053,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -106060,7 +106062,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -106831,8 +106833,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -106840,7 +106842,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -111279,8 +111281,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -111288,7 +111290,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -112313,7 +112315,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "concentrate/nova-micro",
@@ -118165,8 +118167,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -118174,7 +118176,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -121943,8 +121945,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -121952,7 +121954,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -128804,7 +128806,8 @@
       "mode": "chat",
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "amazon-bedrock/au.anthropic.claude-haiku-4-5-20251001-v1:0",
@@ -137978,7 +137981,8 @@
       "mode": "chat",
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "amazon-bedrock/global.openai.gpt-5.6-terra",
@@ -139632,8 +139636,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -139641,7 +139645,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -153013,7 +153017,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/morph/"
+    "source_url": "https://models.dev/providers/morph/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "morph/morph-dsv41flash",
@@ -155396,8 +155401,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -155405,7 +155410,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -156008,7 +156013,7 @@
       "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/models/elorian-glimpse",
       "supported_endpoints": []
     }
   },
@@ -167288,8 +167293,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -167297,7 +167302,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -168126,7 +168131,25 @@
     "output_price_per_m": 4.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/mistral/",
-    "llm_stats_id": "glm-4.5"
+    "litellm": {
+      "litellm_key": "mistral/zai-glm-5-4",
+      "litellm_provider": "mistral",
+      "model_name": "zai-glm-5-4",
+      "max_input_tokens": 1000000,
+      "max_output_tokens": 128000,
+      "input_cost_per_token": 1.4e-06,
+      "output_cost_per_token": 4.4e-06,
+      "supports_reasoning": true,
+      "supports_vision": null,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/zai-glm-5-4",
+      "supported_endpoints": []
+    },
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "mistral/voxtral-small-2507",
@@ -169112,7 +169135,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "zai/glm-4.5",
@@ -174112,8 +174135,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -174121,7 +174144,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -177151,7 +177174,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "vercel/zai/glm-4.5",
@@ -178115,7 +178138,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "vercel/amazon/nova-pro",
@@ -207704,8 +207728,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -207713,7 +207737,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -207949,7 +207973,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/orcarouter/"
+    "source_url": "https://models.dev/providers/orcarouter/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "orcarouter/orcarouter/fusion",
@@ -210510,7 +210535,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "orcarouter/z-ai/glm-4.5",
@@ -216022,7 +216047,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/venice/"
+    "source_url": "https://models.dev/providers/venice/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "venice/openai-gpt-55-pro",
@@ -217108,8 +217134,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -217117,7 +217143,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -219606,7 +219632,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "tencent-token-plan-intl/hy4-flash",
@@ -220001,8 +220027,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -220010,7 +220036,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -230711,8 +230737,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -230720,7 +230746,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -249196,8 +249222,8 @@
       "model_name": "accounts/fireworks/routers/kimi-k3-spot",
       "max_input_tokens": 1048576,
       "max_output_tokens": 131072,
-      "input_cost_per_token": 2.1e-06,
-      "output_cost_per_token": 1.05e-05,
+      "input_cost_per_token": 1.5e-06,
+      "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -249205,7 +249231,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.fireworks.ai/v1/serverless/models",
+      "source": "https://docs.fireworks.ai/serverless/pricing",
       "supported_endpoints": []
     }
   },
@@ -253635,7 +253661,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "prime/z-ai/glm-5.3",
@@ -280307,7 +280333,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "zhipuai-coding-plan/glm-5.3-flash",
@@ -282313,8 +282339,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -282322,7 +282348,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     },
     "offer": {
@@ -282783,6 +282809,7 @@
     "output_price_per_m": 2.7,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "ergo-1.0",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -294291,7 +294318,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "merge-gateway/zai/glm-4.5",
@@ -303470,7 +303497,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "kenari/grok-imagine-image",
@@ -304545,8 +304572,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -304554,7 +304581,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -312541,7 +312568,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "vivgrid/gemini-3.8-flash",
@@ -346197,7 +346224,8 @@
     "input_price_per_m": 0.65,
     "output_price_per_m": 1.95,
     "is_free": false,
-    "source_url": "https://models.dev/providers/engy/"
+    "source_url": "https://models.dev/providers/engy/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "engy/qwen3.6-35b-a3b",
@@ -353199,7 +353227,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "volcengine-coding-plan/kimi-k2.8-preview",
@@ -374620,8 +374648,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -374629,7 +374657,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     },
     "offer": {
@@ -378475,6 +378503,7 @@
     "output_price_per_m": 2.7,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "ergo-1.0",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -389776,7 +389805,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5",
+    "llm_stats_id": "glm-5.4",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -404324,7 +404353,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "edenai/qwen3-235b-a22b-instruct-2507",
@@ -414443,8 +414472,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -414452,7 +414481,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -420617,7 +420646,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "nebius/zai-org/GLM-5.3-Flash",
@@ -421700,7 +421729,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "zai-coding-plan/glm-4.7",
@@ -434747,7 +434776,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/aiand/"
+    "source_url": "https://models.dev/providers/aiand/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "aiand/moonshotai/kimi-k3.1-pro",
@@ -441234,8 +441264,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -441243,7 +441273,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
@@ -443548,7 +443578,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "ergo-1.0"
   },
   {
     "id": "openrouter/amazon/nova-pro-v1",
@@ -450126,7 +450157,7 @@
       "source": "https://inference.baseten.co/v1/models",
       "supported_endpoints": []
     },
-    "llm_stats_id": "glm-4.5"
+    "llm_stats_id": "glm-5.4"
   },
   {
     "id": "openrouter/z-ai/glm-5.3-prime",
@@ -455248,8 +455279,8 @@
       "model_name": "tencent/Hy4",
       "max_input_tokens": 1048576,
       "max_output_tokens": 1048576,
-      "input_cost_per_token": 8.34e-07,
-      "output_cost_per_token": 2.501e-06,
+      "input_cost_per_token": 8.3e-07,
+      "output_cost_per_token": 2.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -455257,7 +455288,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://api.together.ai/v1/models",
+      "source": "https://www.together.ai/pricing",
       "supported_endpoints": []
     }
   },
