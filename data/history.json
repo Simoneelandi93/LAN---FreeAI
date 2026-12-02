@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "e4b273df800f25fa",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/kimi-k3-spot",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-02T19:35:50.420001+00:00",
+    "details": "$2.1 in / $10.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "50e3722ece8c5977",
+    "type": "new_model",
+    "model_id": "TEE/qwen3.8-27b-uncensored-fp8",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-02T19:35:50.420001+00:00",
+    "details": "$0.039 in / $1.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e4dedd1957729507",
+    "type": "new_model",
+    "model_id": "TEE/inkling-2-mini-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-02T19:35:50.420001+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "523a2fa6e3cecf3a",
+    "type": "new_model",
+    "model_id": "TEE/gemma4-31b-heretic",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-02T19:35:50.420001+00:00",
+    "details": "$0.12 in / $0.37 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9210be95ea011603",
     "type": "new_model",
     "model_id": "subquadratic/subq-savant-1.4",
