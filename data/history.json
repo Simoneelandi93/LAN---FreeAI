@@ -1,5 +1,131 @@
 [
   {
+    "event_id": "64acc05f16ab5d71",
+    "type": "new_model",
+    "model_id": "muse-spark-open-fp4",
+    "provider": "Kimchi Inference",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$1.25 in / $4.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "daec2f5ca7e86aa8",
+    "type": "new_model",
+    "model_id": "gpt-6.1-sol-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "70e8ac834fdd2445",
+    "type": "new_model",
+    "model_id": "gpt-5.6-sol-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "729b0c6c72f998a2",
+    "type": "new_model",
+    "model_id": "claude-fable-5.2-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$16 in / $80 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "26d8e770c0b0bdc0",
+    "type": "new_model",
+    "model_id": "ling-3.1-flash-1019",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1bddb0084e79b097",
+    "type": "new_model",
+    "model_id": "gpt-5.6-luna-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$0.4 in / $2.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3728b3fc3bb3d0c2",
+    "type": "new_model",
+    "model_id": "gpt-6-luna-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$0.2 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a275f29531238da3",
+    "type": "new_model",
+    "model_id": "gpt-6.2-sol-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "29ba85ebfd0c98ad",
+    "type": "new_model",
+    "model_id": "gpt-5.6-terra-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$4 in / $24 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "21b52dbe68ed86ac",
+    "type": "new_model",
+    "model_id": "gpt-6.2-astra-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$16 in / $80 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1df40a873bdd8e70",
+    "type": "new_model",
+    "model_id": "gpt-6.1-terra-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d88aa626e78ea52b",
+    "type": "new_model",
+    "model_id": "gpt-6-astra-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$20 in / $100 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5d3d8f3648300a18",
+    "type": "new_model",
+    "model_id": "gemini-4-neon-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$5.4 in / $27 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "939d360101d4bb27",
+    "type": "new_model",
+    "model_id": "gpt-6-sol-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2d08a060de9c0938",
     "type": "new_model",
     "model_id": "global.amazon.ergo-1.0",

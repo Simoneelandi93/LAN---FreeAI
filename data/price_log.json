@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "1c3647e05cdc9528",
+    "type": "price_change",
+    "model_id": "meituan-longcat/LongCat-2.0",
+    "provider": "SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-02T01:00:54.659387+00:00",
+    "details": "Input: $0.75 -> $0.74967397; output: $2.95 -> $2.95",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "7bee1cb849e74393",
     "type": "price_change",
     "model_id": "openai/gpt-oss-120b",
