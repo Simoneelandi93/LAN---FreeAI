@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "b05aac8ffabf0f82",
+    "type": "price_change",
+    "model_id": "ergo-1.0",
+    "provider": "DevPass (LLM Gateway), engy",
+    "detected_at": "2026-12-02T15:37:07.773013+00:00",
+    "details": "Input: $1 -> $0.65; output: $3 -> $1.95",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "3ff1380bae9ab99d",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.4",
+    "provider": "Kilo Gateway, LLM Gateway, Merge Gateway, OpenRouter, OrcaRouter, Prime Inference, Vercel AI Gateway",
+    "detected_at": "2026-12-02T15:37:07.773013+00:00",
+    "details": "Input: $1.4 -> $0.4; output: $4.4 -> $2.464",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "a8f60484c779b67a",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Flash",
