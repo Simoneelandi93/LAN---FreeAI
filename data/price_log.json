@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "f538d5f0d163f6c5",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "provider": "Baseten, CoreWeave, Crusoe, Deep Infra, Doubleword, Hugging Face, Inference APIs, Keln, LithosAI, Modal, Runcrate, SiliconFlow (China), Together AI",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "Input: $0.13 -> $0.051; output: $0.42 -> $0.42",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "a4dd990274c135c6",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "Input: $0.032 -> $0.041; output: $0.047 -> $0.061",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "7554d1785c41f1f1",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "Input: $0.888188 -> $0.80458; output: $1.5082 -> $1.5581",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "a744bc1325f62fce",
+    "type": "price_change",
+    "model_id": "ministral-3-14b-instruct-2512",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "Input: $0.32721 -> $0.32568; output: $0.43628 -> $0.43424",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "b05aac8ffabf0f82",
     "type": "price_change",
     "model_id": "ergo-1.0",

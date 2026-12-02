@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "7a66c7893ac1a4d7",
+    "type": "new_model",
+    "model_id": "Amazon-FMR/Ergo-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "$0.95 in / $2.95 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c9a715ce93f91ec8",
+    "type": "new_model",
+    "model_id": "baidu/glm-5.4",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-02T16:39:49.134625+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "01f2e7c552a154be",
     "type": "new_model",
     "model_id": "zai-org/GLM-5.4",
