@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "112e3bc05c326d2f",
+    "type": "new_model",
+    "model_id": "Amazon-FMR/Ergo",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-02T04:40:12.155901+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f5f4e003cbdd08eb",
     "type": "new_free_model",
     "model_id": "reflection/beam-contributor",

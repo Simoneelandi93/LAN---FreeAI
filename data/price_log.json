@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "fb220fc98b7ca32d",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "provider": "AI/ML API, Arcee, CommandCode, CrossModel, IteraCompute, Kilo Gateway, Klavo AI, Logits, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Pareto Inference, SparrowCodes, Standard Compute, TensorX, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-02T04:40:12.155901+00:00",
+    "details": "Input: $0.0387 -> $0.0387; output: $0.3 -> $0.27",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "e87a8357a7fa0679",
+    "type": "price_change",
+    "model_id": "unbiased/pareto",
+    "provider": "AI/ML API",
+    "detected_at": "2026-12-02T04:40:12.155901+00:00",
+    "details": "Input: $2.5 -> $2.645; output: $7.5 -> $7.935",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "ac2ae7452fd5f850",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",
