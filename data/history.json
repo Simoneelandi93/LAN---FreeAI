@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "d556fb3b4e95e554",
+    "type": "new_model",
+    "model_id": "scx-ai-gp/glm-5.4",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-02T12:45:40.176002+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "19a7d1ac5a99f967",
     "type": "new_model",
     "model_id": "z-ai/glm-5.4",
