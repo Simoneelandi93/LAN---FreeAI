@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"11ccb37bcce01e9a7ac449e881ab25cb\"",
-  "fetched_at": "2026-12-02T03:05:53.591970+00:00",
+  "etag": "W/\"0788e943624a2100f45105036488a0dc\"",
+  "fetched_at": "2026-12-02T03:41:02.776774+00:00",
   "events": [
     {
       "id": "openrouter:amazon/ergo-1.0:listing",
@@ -86,7 +86,7 @@
       "id": "openrouter:upstage/solar-mini-4-5:listing",
       "modelKey": "upstage:solarmini45",
       "modelId": "solar-mini-4-5",
-      "name": "Solar Mini 4.5 (Preview)",
+      "name": "Solar Mini 4.5",
       "provider": "Upstage",
       "type": "listing",
       "releasedAt": null,
@@ -98,8 +98,8 @@
       "evidence": "OpenRouter model ID: upstage/solar-mini-4-5",
       "firstSeenAt": "2026-11-25T00:24:00.747Z",
       "publishedAt": "2026-11-25T00:24:00.747Z",
-      "updatedAt": "2026-11-25T00:39:00.754Z",
-      "revision": 2,
+      "updatedAt": "2026-12-02T03:39:00.775Z",
+      "revision": 3,
       "baseline": false
     },
     {
