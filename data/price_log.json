@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "5740d4952be79f5c",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-02T07:11:14.951028+00:00",
+    "details": "Input: $0.038 -> $0.0425; output: $0.056 -> $0.0625",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "82e81944dc3fd8f3",
+    "type": "price_change",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "provider": "Alibaba (China), CommandCode, Infersia, Kilo Gateway, Klavo AI, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Obscurify.ai, OpenRouter, OrcaRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-02T07:11:14.951028+00:00",
+    "details": "Input: $0.075 -> $0.11; output: $0.3 -> $0.44",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "03c70ca6b0ef4f10",
+    "type": "price_change",
+    "model_id": "~z-ai/glm-latest",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter",
+    "detected_at": "2026-12-02T07:11:14.951028+00:00",
+    "details": "Input: $0.0698 -> $0.4; output: $1.1 -> $1.1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "8355bb3ab9f87a5e",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-02T07:11:14.951028+00:00",
+    "details": "Input: $0.75386 -> $0.888188; output: $1.5099 -> $1.5082",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "893e7d31fea9044f",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Flash",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, Munito AI, Munito AI (EU), SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-02T07:11:14.951028+00:00",
+    "details": "Input: $0.09 -> $0.025; output: $0.18 -> $0.18",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "fb220fc98b7ca32d",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash",
