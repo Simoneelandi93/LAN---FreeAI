@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "ac2ae7452fd5f850",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "Input: $0.85697 -> $0.75386; output: $1.5228 -> $1.5099",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "479d9439d084f920",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "Input: $0.0425 -> $0.038; output: $0.0625 -> $0.056",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "43d19b478a178a6d",
+    "type": "price_change",
+    "model_id": "meta/muse-glimmer-30b",
+    "provider": "AI/ML API, Kilo Gateway, NanoGPT, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "Input: $0.3 -> $0.25; output: $1.2 -> $1.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "69ce7796951be08d",
+    "type": "price_change",
+    "model_id": "reflection/beam",
+    "provider": "DigitalOcean, Nebius Token Factory, Vercel AI Gateway",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "Input: $0 -> $0.125; output: $0 -> $0.4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "e2c1d7eb117de839",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "Input: $2.4 -> $1.2; output: $9.6 -> $4.8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "1c3647e05cdc9528",
     "type": "price_change",
     "model_id": "meituan-longcat/LongCat-2.0",

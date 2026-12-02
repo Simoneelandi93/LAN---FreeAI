@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "f5f4e003cbdd08eb",
+    "type": "new_free_model",
+    "model_id": "reflection/beam-contributor",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "419cb779314d5f85",
+    "type": "new_model",
+    "model_id": "morph-ergo",
+    "provider": "Morph",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "71d3634c6f6f8165",
+    "type": "new_model",
+    "model_id": "ergo-1.0",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9069d4c94d69ec9d",
+    "type": "new_model",
+    "model_id": "aws-bedrock/ergo-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-02T01:43:11.513080+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "64acc05f16ab5d71",
     "type": "new_model",
     "model_id": "muse-spark-open-fp4",
