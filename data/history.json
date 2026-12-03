@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "488414f496b98b35",
+    "type": "new_model",
+    "model_id": "minimax-m4",
+    "provider": "OpenCode Go",
+    "detected_at": "2026-12-03T16:05:24.210559+00:00",
+    "details": "$0.8 in / $3.1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "327ad0f377a1be40",
     "type": "new_model",
     "model_id": "fireworks/deepseek-v4.1-flash-1017-ultrafast",
