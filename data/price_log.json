@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "af7c77850b051595",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $0.036 -> $0.0425; output: $0.053 -> $0.0625",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "e3e23ab8bd59f083",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro-0813",
+    "provider": "AI/ML API, Arcee, IteraCompute, Kilo Gateway, Kitani, Merge Gateway, NanoGPT, Novita AI, Obscurify.ai, Ofox, OpenRouter, OrcaRouter, Standard Compute, TensorX, Vercel AI Gateway",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $0.275 -> $0.2475; output: $1.79 -> $1.79",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "8729a70b20c1cfe5",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-pro-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $0.2131 -> $0.2131; output: $4.3 -> $4.4",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9b3b72323de6e7f1",
+    "type": "price_change",
+    "model_id": "yetalabs/kimi-k3.1-pro-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $1.54 -> $1.4; output: $3.08 -> $2.8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "737b3cdf69965b09",
+    "type": "price_change",
+    "model_id": "TEE/qwen3.6-27b",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $0.32 -> $0.25; output: $3.25 -> $2",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "0a0ea4a57ae44775",
+    "type": "price_change",
+    "model_id": "fireworks/deepseek-v4.1-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "Input: $0.22 -> $0.3; output: $0.66 -> $1.2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "d6e0a65ec81fdd16",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.2",

@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "327ad0f377a1be40",
+    "type": "new_model",
+    "model_id": "fireworks/deepseek-v4.1-flash-1017-ultrafast",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "$1.2 in / $4.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3743c0e64d6e2ba6",
+    "type": "new_free_model",
+    "model_id": "particle-ai/particle-1:free",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T06:52:47.397522+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "dc740c5a4ac82f03",
     "type": "new_free_model",
     "model_id": "recursive/flint-v1.1",
