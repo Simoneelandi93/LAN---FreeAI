@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"32440fb1f6b17c107047253131e6f7b2\"",
-  "fetched_at": "2026-12-03T05:05:07.314983+00:00",
+  "etag": "W/\"e36b8ddf12da5485b68aff77ce1c78b6\"",
+  "fetched_at": "2026-12-03T05:40:01.285020+00:00",
   "events": [
     {
       "id": "google:gemini4live:release",
@@ -146,7 +146,7 @@
       "id": "openrouter:upstage/solar-mini-4-5:listing",
       "modelKey": "upstage:solarmini45",
       "modelId": "solar-mini-4-5",
-      "name": "Solar Mini 4.5 (Preview)",
+      "name": "Solar Mini 4.5",
       "provider": "Upstage",
       "type": "listing",
       "releasedAt": null,
@@ -158,8 +158,8 @@
       "evidence": "OpenRouter model ID: upstage/solar-mini-4-5",
       "firstSeenAt": "2026-11-25T00:24:00.747Z",
       "publishedAt": "2026-11-25T00:24:00.747Z",
-      "updatedAt": "2026-12-02T18:09:00.778Z",
-      "revision": 4,
+      "updatedAt": "2026-12-03T05:24:00.831Z",
+      "revision": 5,
       "baseline": false
     },
     {
