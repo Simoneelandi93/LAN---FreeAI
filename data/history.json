@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "dc740c5a4ac82f03",
+    "type": "new_free_model",
+    "model_id": "recursive/flint-v1.1",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "669f7cea84f0addd",
+    "type": "new_model",
+    "model_id": "~deepseek/deepseek-flash-latest:tee",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5297cb1cade1f857",
+    "type": "new_model",
+    "model_id": "z-ai/glm-5.3-flash:tee",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0.08 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "618dc83e3dab5739",
+    "type": "new_model",
+    "model_id": "~z-ai/glm-flash-latest:tee",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "75888df60e292f5f",
+    "type": "new_free_model",
+    "model_id": "recursive/flint-v1.1:free",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "ee9138fdc93222aa",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-03T01:46:22.403996+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "e4b273df800f25fa",
     "type": "new_model",
     "model_id": "accounts/fireworks/routers/kimi-k3-spot",
