@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "859840ad079ed032",
+    "type": "price_change",
+    "model_id": "step-5",
+    "provider": "Eden AI, EmpirioLabs AI, OpenCode Go, StepFun (China), StepFun (Global), StepFun Step Plan (China), StepFun Step Plan (Global), Tencent TokenHub",
+    "detected_at": "2026-12-03T21:05:15.852865+00:00",
+    "details": "Input: $1 -> $0.98883; output: $2.7 -> $2.66985",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "d7e8f7cbf46a8767",
+    "type": "price_change",
+    "model_id": "minimax-m4",
+    "provider": "EmpirioLabs AI, MiniMax (minimax.cn), MiniMax (minimax.io), MiniMax Token Plan (minimax.cn), MiniMax Token Plan (minimax.io), OpenCode Go, Tencent TokenHub",
+    "detected_at": "2026-12-03T21:05:15.852865+00:00",
+    "details": "Input: $0.6 -> $0; output: $2.325 -> $0",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "6fea3aa22853e9fe",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",
