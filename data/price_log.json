@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "7be16000c140e6f2",
+    "type": "price_change",
+    "model_id": "ministral-3-14b-instruct-2512",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-03T18:41:42.058507+00:00",
+    "details": "Input: $0.32568 -> $0.32481; output: $0.43424 -> $0.43308",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "129311e94fae0fc0",
     "type": "price_change",
     "model_id": "us.openai.gpt-5.6-sol",
