@@ -14832,8 +14832,8 @@
       "model_name": "openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4.4e-06,
-      "output_cost_per_token": 2.2e-05,
+      "input_cost_per_token": 5.5e-06,
+      "output_cost_per_token": 3.3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -14841,7 +14841,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "responses",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -373000,8 +373000,8 @@
       "model_name": "openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4.4e-06,
-      "output_cost_per_token": 2.2e-05,
+      "input_cost_per_token": 5.5e-06,
+      "output_cost_per_token": 3.3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -373009,7 +373009,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "responses",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -376451,8 +376451,8 @@
       "model_name": "openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4.4e-06,
-      "output_cost_per_token": 2.2e-05,
+      "input_cost_per_token": 5.5e-06,
+      "output_cost_per_token": 3.3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -376460,7 +376460,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "responses",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -430157,8 +430157,8 @@
       "model_name": "us.openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4.4e-06,
-      "output_cost_per_token": 2.2e-05,
+      "input_cost_per_token": 5.5e-06,
+      "output_cost_per_token": 3.3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -430166,7 +430166,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -430366,8 +430366,8 @@
       "model_name": "openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4.4e-06,
-      "output_cost_per_token": 2.2e-05,
+      "input_cost_per_token": 5.5e-06,
+      "output_cost_per_token": 3.3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -430375,7 +430375,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "responses",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -431079,8 +431079,8 @@
       "model_name": "global.openai.gpt-5.6-sol",
       "max_input_tokens": 922000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4e-06,
-      "output_cost_per_token": 2e-05,
+      "input_cost_per_token": 5e-06,
+      "output_cost_per_token": 3e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -431088,7 +431088,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-56-sol.html",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
