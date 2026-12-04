@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "fb7549b228ccf400",
+    "type": "price_change",
+    "model_id": "Qwen/Qwen4-35B-A3B",
+    "provider": "Hugging Face, Kilo Gateway, NanoGPT",
+    "detected_at": "2026-12-04T18:04:47.896338+00:00",
+    "details": "Input: $0.045 -> $0.04; output: $0.3 -> $0.3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "11b44c9332992511",
     "type": "price_change",
     "model_id": "step-5",
