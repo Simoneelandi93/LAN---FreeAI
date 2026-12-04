@@ -99940,7 +99940,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/minimax-cn-coding-plan/"
+    "source_url": "https://models.dev/providers/minimax-cn-coding-plan/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "minimax-cn-coding-plan/MiniMax-M2.7",
@@ -127428,7 +127429,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/opencode-go/"
+    "source_url": "https://models.dev/providers/opencode-go/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "opencode-go/longcat-2.5-free",
@@ -132687,7 +132689,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/minimax/"
+    "source_url": "https://models.dev/providers/minimax/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "minimax/MiniMax-M2.7",
@@ -136834,7 +136837,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 3.875,
     "is_free": false,
-    "source_url": "https://models.dev/providers/venice/"
+    "source_url": "https://models.dev/providers/venice/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "venice/claude-sonnet-5-5",
@@ -147605,7 +147609,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/edenai/"
+    "source_url": "https://models.dev/providers/edenai/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "edenai/~grok-latest",
@@ -180144,7 +180149,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/tencent-tokenhub/"
+    "source_url": "https://models.dev/providers/tencent-tokenhub/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "tencent-tokenhub/minimax-m3",
@@ -196007,7 +196013,8 @@
     "input_price_per_m": 0.7491,
     "output_price_per_m": 2.9963,
     "is_free": false,
-    "source_url": "https://models.dev/providers/minimax-cn/"
+    "source_url": "https://models.dev/providers/minimax-cn/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "minimax-cn/MiniMax-M2.7",
@@ -215900,7 +215907,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "vercel/minimax/minimax-m3",
@@ -239884,7 +239892,8 @@
     "input_price_per_m": 0.6,
     "output_price_per_m": 2.325,
     "is_free": false,
-    "source_url": "https://models.dev/providers/empiriolabs/"
+    "source_url": "https://models.dev/providers/empiriolabs/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "empiriolabs/minimax-m3",
@@ -263645,6 +263654,7 @@
     "output_price_per_m": 3.1,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "minimax-m4",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -340889,7 +340899,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "openrouter/minimax/minimax-m3",
@@ -393420,7 +393431,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/concentrate/"
+    "source_url": "https://models.dev/providers/concentrate/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "concentrate/claude-sonnet-5-5",
@@ -443862,7 +443874,8 @@
     "input_price_per_m": 0.9143,
     "output_price_per_m": 3.43,
     "is_free": false,
-    "source_url": "https://models.dev/providers/kenari/"
+    "source_url": "https://models.dev/providers/kenari/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "kenari/claude-sonnet-5-5",
@@ -454890,7 +454903,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/minimax-coding-plan/"
+    "source_url": "https://models.dev/providers/minimax-coding-plan/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "minimax-coding-plan/MiniMax-M2.7",
@@ -463727,7 +463741,8 @@
     "input_price_per_m": 0.8,
     "output_price_per_m": 3.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/merge-gateway/"
+    "source_url": "https://models.dev/providers/merge-gateway/",
+    "llm_stats_id": "minimax-m4"
   },
   {
     "id": "merge-gateway/minimax/minimax-m3",
