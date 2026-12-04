@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "26f1482acb20028c",
+    "type": "new_model",
+    "model_id": "morph-qwen4-35b-a3b",
+    "provider": "Morph",
+    "detected_at": "2026-12-04T16:04:11.133642+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "46778486a1da7077",
     "type": "new_model",
     "model_id": "ambient/small",
