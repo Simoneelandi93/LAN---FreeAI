@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "11b44c9332992511",
+    "type": "price_change",
+    "model_id": "step-5",
+    "provider": "DevPass (LLM Gateway), Eden AI, EmpirioLabs AI, OpenCode Go, StepFun (China), StepFun (Global), StepFun Step Plan (China), StepFun Step Plan (Global), Tencent Token Plan, Tencent TokenHub",
+    "detected_at": "2026-12-04T17:32:40.103551+00:00",
+    "details": "Input: $0.98883 -> $1; output: $2.66985 -> $2.7",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "4fc34dc6e565a840",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-flash-0731",
