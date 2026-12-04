@@ -134675,7 +134675,7 @@
       "model_name": "gemini-3.5-transcribe",
       "max_input_tokens": 0,
       "max_output_tokens": 0,
-      "input_cost_per_token": null,
+      "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1.2e-05,
       "supports_reasoning": null,
       "supports_vision": null,
