@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "5b50bd3c1eaa3cdc",
+    "type": "new_model",
+    "model_id": "ergo",
+    "provider": "Ollama Cloud",
+    "detected_at": "2026-12-04T08:04:59.429325+00:00",
+    "details": "$1.1 in / $3.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e07addb15b230ef9",
+    "type": "new_model",
+    "model_id": "stepfun-ai/Step-5",
+    "provider": "Together AI",
+    "detected_at": "2026-12-04T08:04:59.429325+00:00",
+    "details": "$1 in / $2.7 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "71b1eb21d7430ec1",
     "type": "new_model",
     "model_id": "alibaba/qwen4-35b-a3b",
