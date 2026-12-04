@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "f3ee5c00636269a1",
+    "type": "new_free_model",
+    "model_id": "subq-savant-1.4-free",
+    "provider": "OpenCode",
+    "detected_at": "2026-12-04T20:32:44.053049+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "cffbce64629e0cfb",
     "type": "new_free_model",
     "model_id": "arnict/sillying-beta:thinking",
