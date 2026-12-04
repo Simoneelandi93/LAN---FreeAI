@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "cffbce64629e0cfb",
+    "type": "new_free_model",
+    "model_id": "arnict/sillying-beta:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-04T19:03:33.664631+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "2e46134dc7089a0d",
+    "type": "new_free_model",
+    "model_id": "arnict/sillying-beta",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-04T19:03:33.664631+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "eab855e86836f4b6",
+    "type": "new_model",
+    "model_id": "TEE/ergo-1.0",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-04T19:03:33.664631+00:00",
+    "details": "$0.85 in / $2.65 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "689d19ed71869380",
+    "type": "new_model",
+    "model_id": "TEE/deepseek-v4.1-flash-1017",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-04T19:03:33.664631+00:00",
+    "details": "$0.25 in / $1.07 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f56f619055307ea8",
     "type": "new_model",
     "model_id": "qwen4-35b-a3b",
