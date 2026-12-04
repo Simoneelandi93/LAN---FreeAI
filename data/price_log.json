@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "da323f700f547bb4",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.3-flashx",
+    "provider": "CommandCode, Kilo Gateway, LLM Gateway, Merge Gateway, Ofox, OpenRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-04T06:40:03.975116+00:00",
+    "details": "Input: $0.15 -> $0.37; output: $0.5 -> $1.25",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "57681984192e63a0",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.2-TEE-H200",
+    "provider": "Chutes",
+    "detected_at": "2026-12-04T06:40:03.975116+00:00",
+    "details": "Input: $1.25 -> $1.05; output: $3.95 -> $3.35",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "a3e25d99e0677d55",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-04T06:40:03.975116+00:00",
+    "details": "Input: $0.0625 -> $0.14; output: $0.2 -> $0.28",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "e505a7a875057f09",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-04T06:40:03.975116+00:00",
+    "details": "Input: $0.07 -> $0.055; output: $0.24 -> $0.197",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "0ae4b6fd5ff490e0",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",
