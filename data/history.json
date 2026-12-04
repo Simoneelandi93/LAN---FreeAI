@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "71b1eb21d7430ec1",
+    "type": "new_model",
+    "model_id": "alibaba/qwen4-35b-a3b",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-12-04T07:03:57.769636+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9a851c07c04ae091",
     "type": "new_model",
     "model_id": "qwen/qwen4-35b-a3b",
