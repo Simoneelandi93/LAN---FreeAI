@@ -1,5 +1,95 @@
 [
   {
+    "event_id": "07f49175dd1c5a16",
+    "type": "new_model",
+    "model_id": "morph/glm-5.3",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$1.68 in / $5.28 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "045314992d572799",
+    "type": "new_model",
+    "model_id": "morph/kimi-k3.1-pro",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$2.5 in / $14 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9405a7d03964f3e1",
+    "type": "new_model",
+    "model_id": "morph/ergo-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "48583f8f1c1eb344",
+    "type": "new_model",
+    "model_id": "morph/deepseek-v4.1-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$0.12 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "093d8bbcee5dfa08",
+    "type": "new_model",
+    "model_id": "morph/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$0.12 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3f64f67b559d30a0",
+    "type": "new_model",
+    "model_id": "morph/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$0.12 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c84402e49546832c",
+    "type": "new_model",
+    "model_id": "morph/deepseek-v4-flash-0731",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$0.141953 in / $0.399625 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5e87b60d2110ff13",
+    "type": "new_model",
+    "model_id": "morph/glm-5.2",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$1.68 in / $5.28 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b6d18f9f360ad4ab",
+    "type": "new_model",
+    "model_id": "inference.net/ergo-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$0.9 in / $2.7 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "163a1fe62b627e5d",
+    "type": "new_model",
+    "model_id": "reka-ai/ergo-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-04T04:32:19.124026+00:00",
+    "details": "$1 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "7ce6ceb94f8aeba3",
     "type": "new_model",
     "model_id": "zai-org/GLM-5.2-TEE-H200",
