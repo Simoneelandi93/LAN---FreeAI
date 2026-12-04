@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "7ce6ceb94f8aeba3",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.2-TEE-H200",
+    "provider": "Chutes",
+    "detected_at": "2026-12-04T01:44:52.767687+00:00",
+    "details": "$1.25 in / $3.95 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8835e2568569b0c3",
     "type": "model_became_free",
     "model_id": "thinkingmachines/inkling-2-small",
