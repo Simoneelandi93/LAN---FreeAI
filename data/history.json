@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "0074f5914ad3e817",
+    "type": "new_model",
+    "model_id": "glm-5.4@eu",
+    "provider": "Requesty",
+    "detected_at": "2026-12-04T22:32:03.712748+00:00",
+    "details": "$1.54 in / $4.84 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8baa6669c5c923ab",
+    "type": "new_model",
+    "model_id": "ergo-1.0@us",
+    "provider": "Requesty",
+    "detected_at": "2026-12-04T22:32:03.712748+00:00",
+    "details": "$1.1 in / $3.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "02a2f917306c9d37",
+    "type": "new_model",
+    "model_id": "qwen/qwen4-35b-a3b-fast",
+    "provider": "Prime Inference",
+    "detected_at": "2026-12-04T22:32:03.712748+00:00",
+    "details": "$0.12 in / $0.72 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f3ee5c00636269a1",
     "type": "new_free_model",
     "model_id": "subq-savant-1.4-free",
