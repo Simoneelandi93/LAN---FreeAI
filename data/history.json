@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "24c1f796e26cbb2a",
+    "type": "new_model",
+    "model_id": "subq-savant-1.4",
+    "provider": "SubQ",
+    "detected_at": "2026-12-04T05:04:12.671598+00:00",
+    "details": "$0.1 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "07f49175dd1c5a16",
     "type": "new_model",
     "model_id": "morph/glm-5.3",
