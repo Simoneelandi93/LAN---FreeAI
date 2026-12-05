@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "2e595d07fcb60e19",
+    "type": "new_model",
+    "model_id": "qwen/qwen4-35b-a3b-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T12:33:36.677523+00:00",
+    "details": "$0.2 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c7288877e579997c",
+    "type": "new_model",
+    "model_id": "hetzner/glm-5.3",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-05T12:33:36.677523+00:00",
+    "details": "$0.74 in / $2.97 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "eee34c7506b5da80",
+    "type": "new_model",
+    "model_id": "hetzner/kolibri-1",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-05T12:33:36.677523+00:00",
+    "details": "$0.08 in / $0.33 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "20404714f01284a5",
+    "type": "new_model",
+    "model_id": "hetzner/glm-5.3-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-05T12:33:36.677523+00:00",
+    "details": "$0.12 in / $0.47 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f0732d5a22cb0f88",
     "type": "new_free_model",
     "model_id": "stealth/tinsel-alpha",
