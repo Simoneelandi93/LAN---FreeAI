@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "a48b45650e03ce8e",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.28068 -> $0.89; output: $1.5497 -> $1.5069",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "57a1fb60676e871b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "provider": "AI/ML API, AnyAPI, Arcee, Cloudflare AI Gateway, CommandCode, CrossModel, FastRouter, HPC-AI, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, Novita AI, OpenRouter, OrcaRouter, Prime Inference, SandBase, Standard Compute, Tencent Token Plan, Tencent Token Plan (International), Tencent TokenHub, TensorX, TokenGo, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.27054 -> $0.435; output: $0.87 -> $0.87",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "2a850b2fb7a5a213",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.8-27b",
+    "provider": "Ambient, CommandCode, CoreWeave, Deep Infra, Entrim, Fortytwo, Groq, Hugging Face, Keln, Kilo Gateway, Klavo AI, Kosmik Compute, Lyceum, Merge Gateway, Modular, Munito AI, Munito AI (EU), NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Obscurify.ai, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, RunInfra, SOKKAN Router, SiliconFlow (China), Standard Compute, TensorX, Tenstorrent, Thinking Machines, TokenWatt, TrustedTokens, ai&, evroc, stepping stone AG",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.035 -> $0.0234; output: $0.4 -> $0.4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "1ed9e4034f4a6103",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.04 -> $0.034; output: $0.059 -> $0.05",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "ea40721a940aba7b",
+    "type": "price_change",
+    "model_id": "amazon/ergo-1.0",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter, OrcaRouter, Venice AI, Vercel AI Gateway",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.8 -> $0.85; output: $2.5 -> $2.65",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "0e8ebf27408b5d87",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.8-27b:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "Input: $0.15 -> $0.0234; output: $0.7 -> $0.75",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "1a7ade04c5f7967e",
     "type": "price_change",
     "model_id": "kimi/kimi-k3.1-pro",

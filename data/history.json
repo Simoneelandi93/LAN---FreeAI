@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "cbd3a4ad7d34769d",
+    "type": "new_model",
+    "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-05T18:32:13.736454+00:00",
+    "details": "$0.25 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "684fccffe5d18b20",
     "type": "new_model",
     "model_id": "ZHIPU/GLM-5.3-FlashX",
