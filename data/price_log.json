@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "f131f728ad51f6ed",
+    "type": "price_change",
+    "model_id": "sonar-pro",
+    "provider": "Eden AI, Helicone, Opper, Perplexity, SAP AI Core",
+    "detected_at": "2026-12-05T06:38:15.189412+00:00",
+    "details": "Input: $3 -> $0.25; output: $15 -> $2.5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "d2ffded6a5866d3a",
+    "type": "price_change",
+    "model_id": "sonar-reasoning-pro",
+    "provider": "Eden AI, Helicone, Opper, Perplexity",
+    "detected_at": "2026-12-05T06:38:15.189412+00:00",
+    "details": "Input: $2 -> $0.25; output: $8 -> $2.5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "b95e854203dff055",
+    "type": "price_change",
+    "model_id": "sonar-deep-research",
+    "provider": "Eden AI, Helicone, Perplexity, SAP AI Core",
+    "detected_at": "2026-12-05T06:38:15.189412+00:00",
+    "details": "Input: $2 -> $0.25; output: $8 -> $2.5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "8aa76e491958f22f",
+    "type": "price_change",
+    "model_id": "ministral-3-14b-instruct-2512",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-05T06:38:15.189412+00:00",
+    "details": "Input: $0.32481 -> $0.32403; output: $0.43308 -> $0.43204",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "47301ede4839274a",
     "type": "price_change",
     "model_id": "qwen4-35b-a3b",
