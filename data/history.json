@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "684fccffe5d18b20",
+    "type": "new_model",
+    "model_id": "ZHIPU/GLM-5.3-FlashX",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-12-05T18:04:00.698955+00:00",
+    "details": "$0.299373 in / $1.047805 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "d3963c91a41ff8e7",
     "type": "new_model",
     "model_id": "qwen4-35b-a3b-uncensored",

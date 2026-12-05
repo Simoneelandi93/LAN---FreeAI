@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "1a7ade04c5f7967e",
+    "type": "price_change",
+    "model_id": "kimi/kimi-k3.1-pro",
+    "provider": "Alibaba (China), OrcaRouter",
+    "detected_at": "2026-12-05T18:04:00.698955+00:00",
+    "details": "Input: $2 -> $1.945924; output: $10 -> $10",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "d0d42ebc36e58424",
+    "type": "price_change",
+    "model_id": "kimi/kimi-k3",
+    "provider": "Alibaba, Alibaba (China), OrcaRouter",
+    "detected_at": "2026-12-05T18:04:00.698955+00:00",
+    "details": "Input: $3 -> $2.99373; output: $15 -> $14.968648",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "c629551ae72f88f8",
+    "type": "price_change",
+    "model_id": "minimax/minimax-m4",
+    "provider": "Alibaba (China), Kilo Gateway, Merge Gateway, NanoGPT, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-05T18:04:00.698955+00:00",
+    "details": "Input: $0.8 -> $0.748432; output: $3.1 -> $2.99373",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "e74be8541fbe554c",
+    "type": "price_change",
+    "model_id": "ZHIPU/GLM-5.3",
+    "provider": "AI/ML API, Alibaba, Alibaba (China)",
+    "detected_at": "2026-12-05T18:04:00.698955+00:00",
+    "details": "Input: $1.4 -> $1.197492; output: $4.4 -> $4.191221",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "910a3a62ccfd02c4",
     "type": "price_change",
     "model_id": "deepseek-ai/deepseek-v4.1-flash-1017",
