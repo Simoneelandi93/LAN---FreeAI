@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "701eb3aa25262703",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "Input: $0.7674 -> $0.6153; output: $1.571 -> $1.5075",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "ad5c1f7a7e57ab42",
+    "type": "price_change",
+    "model_id": "TEE/gemma4-31b:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "Input: $0.12 -> $0.4; output: $0.37 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "3a00bf8e8cfe0456",
+    "type": "price_change",
+    "model_id": "TEE/gemma4-31b",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "Input: $0.12 -> $0.4; output: $0.37 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "2486f5a2c2d6bf5c",
+    "type": "price_change",
+    "model_id": "TEE/glm-5.3",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "Input: $1.4 -> $1.8; output: $4.4 -> $5.75",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "e5ced0fb0983a395",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-pro-0813",

@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "5e14f6698a9f954d",
+    "type": "new_model",
+    "model_id": "TEE/deepseek-v4.1-flash-1017-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "$0.25 in / $1.07 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "913761987d1809b9",
+    "type": "new_model",
+    "model_id": "lyber/ling-3.1-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "$0.29 in / $0.99 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "74ae8f693a7755ef",
+    "type": "new_model",
+    "model_id": "anthropic/claude-mythos-5.1",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "$10 in / $50 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e7d4bcda1e431791",
+    "type": "new_model",
+    "model_id": "anthropic/claude-mythos-5",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "$10 in / $50 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e2c2a8d46992eafc",
+    "type": "new_model",
+    "model_id": "anthropic/claude-mythos-5.2",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-05T01:04:02.900413+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "45526c105a5bc715",
     "type": "new_free_model",
     "model_id": "tinsel-alpha-free",
