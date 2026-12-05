@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "f0732d5a22cb0f88",
+    "type": "new_free_model",
+    "model_id": "stealth/tinsel-alpha",
+    "provider": "Kilo Gateway, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-05T07:03:43.723037+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "5af7645fb805e928",
+    "type": "new_model",
+    "model_id": "astorias/kimi-k3.1-pro-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-05T07:03:43.723037+00:00",
+    "details": "$2.6 in / $12.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c379a86c8f74b786",
+    "type": "new_model",
+    "model_id": "atlascloud/grok-4-5",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-05T07:03:43.723037+00:00",
+    "details": "$2 in / $6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "5870b2746331e12f",
     "type": "new_model",
     "model_id": "orion-plus",
