@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "47301ede4839274a",
+    "type": "price_change",
+    "model_id": "qwen4-35b-a3b",
+    "provider": "Alibaba, Alibaba (China), Charm Hyper, Eden AI, EmpirioLabs AI, Venice AI, engy",
+    "detected_at": "2026-12-05T04:32:11.287892+00:00",
+    "details": "Input: $0.04 -> $0.04; output: $0.3 -> $0.252",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "701eb3aa25262703",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",

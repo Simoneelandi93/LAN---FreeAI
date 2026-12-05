@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "5870b2746331e12f",
+    "type": "new_model",
+    "model_id": "orion-plus",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-05T04:32:11.287892+00:00",
+    "details": "$0.104 in / $0.613 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9a1d797c825f86f2",
+    "type": "new_model",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-05T04:32:11.287892+00:00",
+    "details": "$0.147 in / $1.532 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c36fd40d8c13e369",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.2-W4AFP8-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-05T04:32:11.287892+00:00",
+    "details": "$1.05 in / $3.35 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "5e14f6698a9f954d",
     "type": "new_model",
     "model_id": "TEE/deepseek-v4.1-flash-1017-uncensored",
