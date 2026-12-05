@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "d3963c91a41ff8e7",
+    "type": "new_model",
+    "model_id": "qwen4-35b-a3b-uncensored",
+    "provider": "Kenari",
+    "detected_at": "2026-12-05T15:32:25.417085+00:00",
+    "details": "$0.1886 in / $0.9714 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2e595d07fcb60e19",
     "type": "new_model",
     "model_id": "qwen/qwen4-35b-a3b-abliterated",
