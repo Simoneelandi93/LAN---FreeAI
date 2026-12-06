@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "4013f69b4f0e56a5",
+    "type": "new_model",
+    "model_id": "ergo-1.0-abliterated",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-06T01:03:41.796580+00:00",
+    "details": "$2 in / $6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2b8d3473a0a89700",
+    "type": "new_model",
+    "model_id": "kimi-k3.1-pro-abliterated",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-06T01:03:41.796580+00:00",
+    "details": "$5 in / $28 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f047bd0d3c9d0351",
+    "type": "new_model",
+    "model_id": "morph/deepseek-v4.1-flash-abliterated",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-06T01:03:41.796580+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9f010ea6c3d020e4",
+    "type": "new_model",
+    "model_id": "morph/ergo-1.0-abliterated",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-06T01:03:41.796580+00:00",
+    "details": "$2 in / $6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "94058319cfb3f87f",
+    "type": "new_model",
+    "model_id": "morph/kimi-k3.1-pro-abliterated",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-06T01:03:41.796580+00:00",
+    "details": "$5 in / $28 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "cbd3a4ad7d34769d",
     "type": "new_model",
     "model_id": "xiaomi/mimo-v2.6-flash-mopd",
