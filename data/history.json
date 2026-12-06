@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1214f43a0dfa43d2",
+    "type": "new_model",
+    "model_id": "LiquidAI/LFM3-1.7B",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-06T17:32:17.502386+00:00",
+    "details": "$0.08 in / $0.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4db4fc8c3bba1392",
     "type": "new_model",
     "model_id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
