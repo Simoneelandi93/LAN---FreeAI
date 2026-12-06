@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "3c6eabb260a47814",
+    "type": "new_model",
+    "model_id": "thinkingmachines/Inkling-2-Mini-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-06T04:32:17.111037+00:00",
+    "details": "$0.035 in / $0.14 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2bef6935137ce4f0",
+    "type": "new_model",
+    "model_id": "Qwen/Qwen4-35B-A3B-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-06T04:32:17.111037+00:00",
+    "details": "$0.04 in / $0.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "24a62309258ca45d",
+    "type": "new_model",
+    "model_id": "google/gemma-4-26B-A4B-it-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-06T04:32:17.111037+00:00",
+    "details": "$0.04 in / $0.15 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4013f69b4f0e56a5",
     "type": "new_model",
     "model_id": "ergo-1.0-abliterated",
