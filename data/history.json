@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "4db4fc8c3bba1392",
+    "type": "new_model",
+    "model_id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-06T12:33:44.792871+00:00",
+    "details": "$1.8 in / $12 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "96933e6741f3733e",
     "type": "new_model",
     "model_id": "orca/orcacyber-ergo-1.0",

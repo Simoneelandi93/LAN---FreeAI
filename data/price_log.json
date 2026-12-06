@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "37d5e8b2fd037142",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "provider": "Baseten, CoreWeave, Crusoe, Deep Infra, Doubleword, Hugging Face, Inference APIs, Keln, LithosAI, Modal, Runcrate, SiliconFlow (China), Together AI",
+    "detected_at": "2026-12-06T12:33:44.792871+00:00",
+    "details": "Input: $0.0503 -> $0.08; output: $0.42 -> $0.33",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "da1ec107bc1b0b9d",
+    "type": "price_change",
+    "model_id": "thinkingmachines/inkling-2-mini",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, NanoGPT, OpenRouter, OrcaRouter, Thinking Machines, Vercel AI Gateway",
+    "detected_at": "2026-12-06T12:33:44.792871+00:00",
+    "details": "Input: $0.02625 -> $0.025; output: $0.105 -> $0.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "37d2bcd879a45f07",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-06T12:33:44.792871+00:00",
+    "details": "Input: $0.039 -> $0.035; output: $0.057 -> $0.051",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "38e37f5de1636ef4",
+    "type": "price_change",
+    "model_id": "thinkingmachines/Inkling-2-Mini-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-06T12:33:44.792871+00:00",
+    "details": "Input: $0.035 -> $0.025; output: $0.14 -> $0.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "8dd964d681017fb5",
     "type": "price_change",
     "model_id": "qwen/qwen3.5-9b",
