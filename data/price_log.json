@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "9a3ef6efc8e7a0cf",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "provider": "Baseten, CoreWeave, Crusoe, Deep Infra, Doubleword, Hugging Face, Inference APIs, Keln, LithosAI, Modal, Runcrate, SiliconFlow (China), Together AI",
+    "detected_at": "2026-12-06T18:32:26.572153+00:00",
+    "details": "Input: $0.08 -> $0.0503; output: $0.33 -> $0.42",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "dd85e8d5358589cd",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-06T18:32:26.572153+00:00",
+    "details": "Input: $0.035 -> $0.039; output: $0.051 -> $0.057",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "37d5e8b2fd037142",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash",
