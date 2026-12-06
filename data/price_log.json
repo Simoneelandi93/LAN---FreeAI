@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "8dd964d681017fb5",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-06T06:38:16.689292+00:00",
+    "details": "Input: $0.04 -> $0.039; output: $0.059 -> $0.057",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "ac915240c4eddec3",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-flash-0731",
