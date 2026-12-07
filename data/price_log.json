@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "f09772cbf6da2c3c",
+    "type": "price_change",
+    "model_id": "qwen3.5-omni-plus",
+    "provider": "Alibaba, Alibaba (China), EmpirioLabs AI",
+    "detected_at": "2026-12-07T18:04:45.467640+00:00",
+    "details": "Input: $1.4 -> $1.047805; output: $8.3 -> $5.987459",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "62c2359d951b7fa1",
+    "type": "price_change",
+    "model_id": "qwen3.5-omni-flash",
+    "provider": "Alibaba, Alibaba (China), EmpirioLabs AI",
+    "detected_at": "2026-12-07T18:04:45.467640+00:00",
+    "details": "Input: $0.4 -> $0.32931; output: $2.2 -> $1.99083",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "0422484b214b013f",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-flash-0731",
