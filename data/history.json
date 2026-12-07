@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "2a8456e9723f69da",
+    "type": "new_model",
+    "model_id": "consensusprotocol/qwen4-35b-a3b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-07T01:04:47.394613+00:00",
+    "details": "$0.05 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5dd9e715e5081b48",
+    "type": "model_became_free",
+    "model_id": "subquadratic/subq-savant-1.4",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-07T01:04:47.394613+00:00",
+    "details": "Was $0.1/0.5 per 1M, now free",
+    "alerted": true
+  },
+  {
     "event_id": "1214f43a0dfa43d2",
     "type": "new_model",
     "model_id": "LiquidAI/LFM3-1.7B",
