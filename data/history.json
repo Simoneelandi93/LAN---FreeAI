@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "50e4267ffa880765",
+    "type": "new_model",
+    "model_id": "baidu/ernie-5.5-flash-preview",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-07T07:06:27.951506+00:00",
+    "details": "$0.28 in / $1.13 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2a8456e9723f69da",
     "type": "new_model",
     "model_id": "consensusprotocol/qwen4-35b-a3b",

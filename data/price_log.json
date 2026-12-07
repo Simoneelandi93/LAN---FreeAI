@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "6b81f56671dcfcf6",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider": "50X, Baseten, Chutes, Cloudflare AI Gateway, CoreWeave, Deep Infra, Doubleword, Entrim, Hugging Face, Inceptron, Keln, Munito AI, NEAR AI Cloud, Nebius Token Factory, Runcrate, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-07T07:06:27.951506+00:00",
+    "details": "Input: $0.045 -> $0.051; output: $0.24 -> $0.24",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "638bbcc6afa9a7e4",
+    "type": "price_change",
+    "model_id": "meta-llama/llama-3.3-70b-instruct",
+    "provider": "CloudFerro Sherlock, CoreWeave, Crusoe, Hugging Face, IO.NET, Kilo Gateway, Meganova, NanoGPT, Obscurify.ai, OpenRouter, Phala, Prime Inference, watsonx.ai",
+    "detected_at": "2026-12-07T07:06:27.951506+00:00",
+    "details": "Input: $0.05 -> $0.1; output: $0.23 -> $0.3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "30b942527e9d31bf",
     "type": "price_change",
     "model_id": "qwen/qwen3.8-27b",
