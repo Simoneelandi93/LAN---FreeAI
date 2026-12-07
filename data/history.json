@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "e4fc055f7be7a181",
+    "type": "new_model",
+    "model_id": "inclusionai/ling-3.2-flash",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-07T19:03:54.119485+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "435675b31cb20bc9",
     "type": "new_model",
     "model_id": "vanchin/deepseek-v4-pro",
