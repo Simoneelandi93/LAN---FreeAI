@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"c5ba14d3aa72bf91bb72590aabd59533\"",
-  "fetched_at": "2026-12-07T14:32:33.556908+00:00",
+  "etag": "W/\"131aa15aa8578ef1cbf4964fb62d0cd9\"",
+  "fetched_at": "2026-12-07T15:04:04.666141+00:00",
   "events": [
+    {
+      "id": "cohere:coheretranscribe20:release",
+      "modelKey": "cohere:coheretranscribe20",
+      "modelId": "cohere-transcribe-2.0",
+      "name": "Cohere Transcribe 2 and Transcribe 2 Nano",
+      "provider": "Cohere",
+      "type": "release",
+      "releasedAt": "2026-12-07",
+      "listedAt": null,
+      "availability": "see-source",
+      "summary": "Cohere announced Cohere Transcribe 2 and Transcribe 2 Nano in an official release source. Check the source for access and rollout details.",
+      "sourceId": "cohere",
+      "sourceUrl": "https://docs.cohere.com/v2/changelog/transcribe-2",
+      "evidence": "We're pleased to announce the release of Cohere Transcribe 2 and Transcribe 2 Nano, two open-weight automatic speech recognition (ASR) models that set a new standard for transcription accuracy and throughput.",
+      "firstSeenAt": "2026-12-07T14:39:00.837Z",
+      "publishedAt": "2026-12-07T14:39:00.837Z",
+      "updatedAt": "2026-12-07T14:39:00.837Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "openrouter:qwen/qwen4-35b-a3b:listing",
       "modelKey": "qwen:qwen435ba3b",
