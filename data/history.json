@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "5b3e219a97677529",
+    "type": "new_model",
+    "model_id": "evon-v3.5",
+    "provider": "Gnani AI",
+    "detected_at": "2026-12-07T20:03:39.489831+00:00",
+    "details": "$0.15055523 in / $0.59146698 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "e4fc055f7be7a181",
     "type": "new_model",
     "model_id": "inclusionai/ling-3.2-flash",
