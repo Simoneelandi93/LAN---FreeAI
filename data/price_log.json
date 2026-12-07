@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "0422484b214b013f",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "provider": "IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, Standard Compute, TensorX, Vercel AI Gateway",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "Input: $0.05 -> $0.06; output: $0.16 -> $0.18",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "be6eaff97b6e763c",
+    "type": "price_change",
+    "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "Input: $0.25 -> $0.5; output: $0.5 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "2cf46766337d0bc4",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "Input: $0.25 -> $0.5; output: $0.5 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "116819e4affc9a51",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-flash-0731:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "Input: $0.05 -> $0.06; output: $0.16 -> $0.18",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "6b81f56671dcfcf6",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",

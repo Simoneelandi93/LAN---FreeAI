@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "29cda771c763dd77",
+    "type": "new_model",
+    "model_id": "routerhub/gemma-4-26b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.19 in / $0.88 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fceb24d8da723635",
+    "type": "new_model",
+    "model_id": "routerhub/glm-5.3-flash-uncensored-roleplay",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3acbf6377141d28e",
+    "type": "new_model",
+    "model_id": "routerhub/qwen4-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.25 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c19c56a678bdcf52",
+    "type": "new_model",
+    "model_id": "routerhub/qwen4-uncensored-roleplay",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.25 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "12434a04cfa24e58",
+    "type": "new_model",
+    "model_id": "heabsy/qwen4-35b-a3b-unc-fast",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.181 in / $1.0952 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1ef97ab57b82309c",
+    "type": "new_model",
+    "model_id": "TEE/qwen4-35b-a3b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-07T12:37:01.642413+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "a80ae31f002089c9",
     "type": "new_model",
     "model_id": "deepseek-v4.1-flash-ultra-fast",
