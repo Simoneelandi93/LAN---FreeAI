@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "f756bb05abf2596d",
+    "type": "new_model",
+    "model_id": "deepseek-v3.2-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$0.9785 in / $0.9785 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8d9f15c7fdd6259a",
+    "type": "new_model",
+    "model_id": "gemma-4-31b-turbo-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$0.11742 in / $0.362045 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "43c0cf18c58b094e",
+    "type": "new_model",
+    "model_id": "deepseek-v4-flash-0731-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$0.43054 in / $1.29162 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0fd3eca7c8b8c031",
+    "type": "new_model",
+    "model_id": "kimi-k3-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$2.9355 in / $14.6775 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "eca809c5fb886601",
+    "type": "new_model",
+    "model_id": "glm-5.1-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$1.3699 in / $4.3054 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "666e75ef0be77270",
+    "type": "new_model",
+    "model_id": "kimi-k2.6-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$0.48925 in / $2.788725 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b69b0b8d1093e589",
+    "type": "new_model",
+    "model_id": "qwen3.6-27b-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$0.2993592 in / $1.995728 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1851f2ad32205bf3",
+    "type": "new_model",
+    "model_id": "glm-5.2-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-07T22:32:22.618100+00:00",
+    "details": "$1.3699 in / $4.3054 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "5b3e219a97677529",
     "type": "new_model",
     "model_id": "evon-v3.5",
