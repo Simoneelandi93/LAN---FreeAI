@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "1710fbff649f63d7",
+    "type": "new_model",
+    "model_id": "global.zai.glm-5.4",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-07T16:32:30.595630+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "29ce4857c0cc2251",
+    "type": "new_model",
+    "model_id": "us.zai.glm-5.4",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-07T16:32:30.595630+00:00",
+    "details": "$1.54 in / $4.84 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "29cda771c763dd77",
     "type": "new_model",
     "model_id": "routerhub/gemma-4-26b-uncensored",
