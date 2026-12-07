@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "48f5d30e59f05ba6",
+    "type": "new_model",
+    "model_id": "us.openai.gpt-5.4",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-07T17:32:39.652322+00:00",
+    "details": "$2.75 in / $16.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3630e5d773afd9fd",
+    "type": "new_model",
+    "model_id": "us.openai.gpt-5.5",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-07T17:32:39.652322+00:00",
+    "details": "$5.5 in / $33 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "1710fbff649f63d7",
     "type": "new_model",
     "model_id": "global.zai.glm-5.4",
