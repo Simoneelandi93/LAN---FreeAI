@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "a9fc1b29fd6def0a",
+    "type": "price_change",
+    "model_id": "mistralai/mixtral-8x22b-instruct",
+    "provider": "Prime Inference",
+    "detected_at": "2026-12-07T18:34:01.008177+00:00",
+    "details": "Input: $2.116 -> $2.2; output: $6.348 -> $6.6",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "f09772cbf6da2c3c",
     "type": "price_change",
     "model_id": "qwen3.5-omni-plus",
