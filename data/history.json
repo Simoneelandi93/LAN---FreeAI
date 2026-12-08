@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "b690d7cc929a1b56",
+    "type": "new_free_model",
+    "model_id": "solar-mini-4-5:free",
+    "provider": "Kenari",
+    "detected_at": "2026-12-08T15:04:01.492021+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "c700dcc93c4cdbb2",
     "type": "new_model",
     "model_id": "amazon/ergo-1.0:tee",
