@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "c700dcc93c4cdbb2",
+    "type": "new_model",
+    "model_id": "amazon/ergo-1.0:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-08T13:03:46.771781+00:00",
+    "details": "$0.765 in / $2.385 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "60c24b6ade31212b",
+    "type": "new_model",
+    "model_id": "google/gemma-4-31b-it:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-08T13:03:46.771781+00:00",
+    "details": "$0.096 in / $0.296 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "fdbe08bcc4a6b882",
     "type": "new_model",
     "model_id": "solar-mini-4-5",
