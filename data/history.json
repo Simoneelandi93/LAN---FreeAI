@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "cf9a78b8d515fcb7",
+    "type": "new_model",
+    "model_id": "architect.auto",
+    "provider": "Architect Inference",
+    "detected_at": "2026-12-08T05:32:41.995184+00:00",
+    "details": "Pricing unavailable",
+    "alerted": false
+  },
+  {
+    "event_id": "f297dbf6413ddf61",
+    "type": "new_model",
+    "model_id": "jp.anthropic.claude-sonnet-5-5",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-08T05:32:41.995184+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "3c756662511a0915",
     "type": "new_model",
     "model_id": "z-ai/glm-5.1:tee",
