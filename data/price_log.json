@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "c13271cd701f884f",
+    "type": "price_change",
+    "model_id": "anthracite-org/magnum-v4-72b",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-08T17:33:30.002455+00:00",
+    "details": "Input: $2.5 -> $2.65; output: $5 -> $5.3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "5894f2b85723656b",
     "type": "price_change",
     "model_id": "qwen/qwen3.7-plus",
