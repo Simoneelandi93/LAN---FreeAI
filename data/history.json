@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "121ea082f7a6def3",
+    "type": "new_model",
+    "model_id": "glm-5.3-flash-cybersecurity",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "782ae78e436b618d",
+    "type": "new_model",
+    "model_id": "dsv41-flash-1017",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ea681494ca7e0456",
+    "type": "new_model",
+    "model_id": "flexai/qwen4-35b-a3b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0.0582 in / $0.3492 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c435847659dd0f53",
+    "type": "new_model",
+    "model_id": "consensusprotocol/glm-5.3-flash-cybersecurity",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "99b92bc497f76a35",
+    "type": "new_model",
+    "model_id": "consensusprotocol/dsv41-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "45652680f8cb8e13",
+    "type": "new_model",
+    "model_id": "google/gemini-nano-banana-3",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "36ce83ebc451263f",
+    "type": "new_free_model",
+    "model_id": "meta/muse-ember-1.1:free",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "6e106510d0c012b3",
+    "type": "new_free_model",
+    "model_id": "meta/muse-ember-1.1",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-08T19:04:15.545227+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "1228bf66fcb52ddb",
     "type": "new_free_model",
     "model_id": "muse-ember-1.1-free",
