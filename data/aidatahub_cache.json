@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"c546e14c9dd9bc56ad4a1eabcdd37811\"",
-  "fetched_at": "2026-12-08T10:32:24.534412+00:00",
+  "etag": "W/\"f978946d79ae0d3be8e34132fa4e7252\"",
+  "fetched_at": "2026-12-08T11:03:41.391555+00:00",
   "events": [
     {
       "id": "cohere:coheretranscribe20:release",
