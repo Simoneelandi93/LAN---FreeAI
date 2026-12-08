@@ -1846,7 +1846,7 @@
     "id": "qoder",
     "provider": "Qoder",
     "title": "Qoder",
-    "offer_type": "permanent_quota",
+    "offer_type": "developer_trial",
     "models_included": [],
     "requires_card": false,
     "quota_requests_day": null,
@@ -1855,7 +1855,7 @@
     "status": "active",
     "source_url": "https://docs.qoder.com/account/pricing",
     "base_url": "",
-    "notes": "Account login required, no credit card required. 14-day Pro trial available for new users with 300 credits. | access: bundled | verified: docs | quota: not published",
+    "notes": "Account login required, no credit card required. Includes a 14-day Pro trial with 300 credits for new users, followed by ongoing access to basic models with daily and monthly limits. | access: bundled | verified: docs | quota: not published",
     "checked_at": "2026-12-08",
     "data_source": "freeinference"
   },
@@ -1889,7 +1889,7 @@
     "status": "active",
     "source_url": "https://research.google.com/colaboratory/faq.html",
     "base_url": "",
-    "notes": "Google Colab offers free hosted Jupyter notebook runtimes with shared GPUs/TPUs and integrated Gemini AI features. No credit card is required for the free tier, though usage limits apply and select AI features are subject to time-limited availability. | access: login | verified: docs | quota: not published",
+    "notes": "Colab offers free hosted Jupyter notebook runtimes with shared GPUs/TPUs and integrated Gemini AI features. No credit card is required for the free tier, though usage limits apply and select advanced features or unrestricted runtimes require optional paid upgrades. | access: login | verified: docs | quota: not published",
     "checked_at": "2026-12-08",
     "data_source": "freeinference"
   },
@@ -1907,7 +1907,7 @@
     "source_url": "https://www.figma.com/pricing/",
     "base_url": "",
     "notes": "Figma Starter offers free AI generation credits capped at 150/day and 500/month with no credit card required. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-08",
     "data_source": "freeinference"
   },
   {
