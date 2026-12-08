@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-08T16:33:03.907808+00:00",
+  "generated_at": "2026-12-08T17:03:54.479268+00:00",
   "source": "https://www.aidatahub.io/models/latest",
   "releases": {
+    "gemininanobanana3": {
+      "id": "google:gemininanobanana3:release",
+      "name": "Gemini Nano Banana 3",
+      "provider": "Google",
+      "model_id": "gemini-nano-banana-3",
+      "released_at": "2026-12-08",
+      "availability": "see-source",
+      "source_url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "source_id": "google",
+      "summary": "Google announced Gemini Nano Banana 3 in an official release source. Check the source for access and rollout details.",
+      "first_seen_at": "2026-12-08T16:54:00.739Z"
+    },
     "gemini4live": {
       "id": "google:gemini4live:release",
       "name": "Gemini 4 Live",

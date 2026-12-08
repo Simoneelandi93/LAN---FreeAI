@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1228bf66fcb52ddb",
+    "type": "new_free_model",
+    "model_id": "muse-ember-1.1-free",
+    "provider": "OpenCode",
+    "detected_at": "2026-12-08T17:03:54.512576+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "b690d7cc929a1b56",
     "type": "new_free_model",
     "model_id": "solar-mini-4-5:free",

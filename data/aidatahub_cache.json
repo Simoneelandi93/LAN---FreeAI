@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"cc43845dc9f44ee2d193c8261f3da4c0\"",
-  "fetched_at": "2026-12-08T16:33:03.904160+00:00",
+  "etag": "W/\"116a7cd1af27db8cd09f0d608f009872\"",
+  "fetched_at": "2026-12-08T17:03:54.475586+00:00",
   "events": [
+    {
+      "id": "google:gemininanobanana3:release",
+      "modelKey": "google:gemininanobanana3",
+      "modelId": "gemini-nano-banana-3",
+      "name": "Gemini Nano Banana 3",
+      "provider": "Google",
+      "type": "release",
+      "releasedAt": "2026-12-08",
+      "listedAt": null,
+      "availability": "see-source",
+      "summary": "Google announced Gemini Nano Banana 3 in an official release source. Check the source for access and rollout details.",
+      "sourceId": "google",
+      "sourceUrl": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "evidence": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA): Released Gemini Nano Banana 3 (gemini-nano-banana-3) on the paid tier (no Free tier) for image generation and editing with the Interactions API and generateContent.",
+      "firstSeenAt": "2026-12-08T16:54:00.739Z",
+      "publishedAt": "2026-12-08T16:54:00.739Z",
+      "updatedAt": "2026-12-08T16:54:00.739Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "cohere:coheretranscribe20:release",
       "modelKey": "cohere:coheretranscribe20",
