@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "fdbe08bcc4a6b882",
+    "type": "new_model",
+    "model_id": "solar-mini-4-5",
+    "provider": "Upstage",
+    "detected_at": "2026-12-08T06:40:08.569241+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "71bc99891429e498",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3-Flash-ultra",
+    "provider": "LithosAI",
+    "detected_at": "2026-12-08T06:40:08.569241+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "66b8c0c8166ee1af",
+    "type": "new_model",
+    "model_id": "amazon-ergo-1.0-value",
+    "provider": "CoralBricks",
+    "detected_at": "2026-12-08T06:40:08.569241+00:00",
+    "details": "$0.6 in / $1.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c5a83047aecc7a7f",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-value",
+    "provider": "CoralBricks",
+    "detected_at": "2026-12-08T06:40:08.569241+00:00",
+    "details": "$0.005 in / $0.57 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "cf9a78b8d515fcb7",
     "type": "new_model",
     "model_id": "architect.auto",
