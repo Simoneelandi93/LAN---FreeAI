@@ -129274,7 +129274,25 @@
     "input_price_per_m": 0.35,
     "output_price_per_m": 1.1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/fireworks-ai/"
+    "source_url": "https://models.dev/providers/fireworks-ai/",
+    "litellm": {
+      "litellm_key": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+      "litellm_provider": "fireworks_ai",
+      "model_name": "accounts/fireworks/routers/glm-5p3-flex-spot",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 128000,
+      "input_cost_per_token": 3.5e-07,
+      "output_cost_per_token": 1.1e-06,
+      "supports_reasoning": true,
+      "supports_vision": false,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "fireworks-ai/accounts/fireworks/routers/glm-fast-latest",
