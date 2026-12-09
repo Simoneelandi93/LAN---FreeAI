@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "31f57cfe467f310d",
+    "type": "price_change",
+    "model_id": "gemini-3-pro-image",
+    "provider": "AIHubMix, Abacus, Eden AI, Google, Requesty, SayGM, Vertex",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "Input: $2 -> $1.648; output: $12 -> $9.888",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "443bddd429a04d11",
+    "type": "price_change",
+    "model_id": "gemini-nano-banana-2.1",
+    "provider": "Eden AI, SayGM, Vertex",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "Input: $1.5 -> $1.236; output: $7.5 -> $6.18",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "5816a1920fc17a2e",
     "type": "price_change",
     "model_id": "z-ai/glm-5.1",

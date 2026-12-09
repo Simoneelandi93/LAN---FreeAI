@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "05c40eaa5fc2492f",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "$0.35 in / $1.1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3ddd2fcfdd00de9e",
+    "type": "new_model",
+    "model_id": "glm-5.3-flash-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "$0.146775 in / $0.48925 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2fc4c9f7211950e8",
+    "type": "new_model",
+    "model_id": "qwen3.8-27b-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "$0.19469472 in / $1.4602104 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "44706bda7f444863",
+    "type": "new_model",
+    "model_id": "coder3101/gemma-4-31B-it-heretic-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-09T15:34:58.817397+00:00",
+    "details": "$0.4 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "24b8b87f1ddf6d53",
     "type": "new_model",
     "model_id": "kimi-k3.1-pro-cyber",
