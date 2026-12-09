@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "4db264443e58bf87",
+    "type": "new_free_model",
+    "model_id": "flint-v1.1-free",
+    "provider": "OpenCode",
+    "detected_at": "2026-12-09T21:32:57.321556+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "293566b15edc1dab",
     "type": "new_model",
     "model_id": "creekside/qwen4-35b-a3b-uncensored",
