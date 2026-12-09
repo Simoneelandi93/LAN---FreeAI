@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "293566b15edc1dab",
+    "type": "new_model",
+    "model_id": "creekside/qwen4-35b-a3b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-09T19:03:42.417879+00:00",
+    "details": "$0.099 in / $0.594 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "05c40eaa5fc2492f",
     "type": "new_model",
     "model_id": "accounts/fireworks/routers/glm-5p3-flex-spot",
