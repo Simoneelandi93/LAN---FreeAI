@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "ffab3a53b1724524",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.1",
+    "provider": "CrossModel, Crusoe, FastRouter, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, NanoGPT, Ofox, OpenRouter, OrcaRouter, Phala, TensorX, TokenGo, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $0.7644 -> $0.8781; output: $2.4024 -> $3.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "0b97cc36b263a9c5",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.1:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $0.765 -> $0.85; output: $2.475 -> $2.75",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "6ecd63359d904384",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $0.74712 -> $0.89; output: $1.5087 -> $1.5169",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "86ce9bbd98803d4b",
+    "type": "price_change",
+    "model_id": "fugu-ultra-v1-0",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $5.25 -> $5; output: $31.5 -> $30",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "2057ce5ac2851abd",
+    "type": "price_change",
+    "model_id": "accounts/fireworks/routers/glm-5p3-spot",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $0.7 -> $0.35; output: $2.2 -> $1.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "9eba3330e1f82697",
+    "type": "price_change",
+    "model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "Input: $0.15 -> $0.075; output: $0.6 -> $0.3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "60dfafd517279e62",
     "type": "price_change",
     "model_id": "z-ai/glm-5.1",

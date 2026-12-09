@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "7f01f827807df05b",
+    "type": "new_model",
+    "model_id": "muse-ember-1-1",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "$0.09 in / $0.44 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a5210b6a65ef0e94",
+    "type": "new_model",
+    "model_id": "lyber/ling-3.2-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "$0.232 in / $0.792 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "eb80cb0e358edf35",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-09T01:04:46.806896+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "121ea082f7a6def3",
     "type": "new_model",
     "model_id": "glm-5.3-flash-cybersecurity",
