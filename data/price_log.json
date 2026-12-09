@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "2430c6787c1872ab",
+    "type": "price_change",
+    "model_id": "muse-ember-1.1",
+    "provider": "EmpirioLabs AI, Meta",
+    "detected_at": "2026-12-09T02:06:00.589604+00:00",
+    "details": "Input: $0.09 -> $0.07; output: $0.44 -> $0.35",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "ffab3a53b1724524",
     "type": "price_change",
     "model_id": "z-ai/glm-5.1",
