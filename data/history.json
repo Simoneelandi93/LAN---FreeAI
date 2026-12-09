@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "8988c4fcc3943cee",
+    "type": "new_model",
+    "model_id": "Qwen/Qwen4-35B-A3B:peft:262144",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-09T04:38:57.553722+00:00",
+    "details": "$0.12 in / $0.96 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "936b559710c359af",
+    "type": "model_became_free",
+    "model_id": "muse-ember-1-1",
+    "provider": "Concentrate, EmpirioLabs AI, Meta",
+    "detected_at": "2026-12-09T04:38:57.553722+00:00",
+    "details": "Was $0.07/0.35 per 1M, now free",
+    "alerted": true
+  },
+  {
     "event_id": "7f01f827807df05b",
     "type": "new_model",
     "model_id": "muse-ember-1-1",
