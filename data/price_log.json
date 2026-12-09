@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "7a116e905e3beaee",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.1-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-09T06:46:20.711228+00:00",
+    "details": "Input: $0.85 -> $0.94; output: $2.75 -> $2.95",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "2430c6787c1872ab",
     "type": "price_change",
     "model_id": "muse-ember-1.1",
