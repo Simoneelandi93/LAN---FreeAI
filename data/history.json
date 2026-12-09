@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "24b8b87f1ddf6d53",
+    "type": "new_model",
+    "model_id": "kimi-k3.1-pro-cyber",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a23b4a8a0d6fd2bf",
+    "type": "new_model",
+    "model_id": "orca/orcacyber-qwen4-35b-a3b",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "$0.18 in / $1.08 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a9f42d7ac6c11046",
+    "type": "new_model",
+    "model_id": "inference.net/kimi-k3.1-pro-cyber",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8988c4fcc3943cee",
     "type": "new_model",
     "model_id": "Qwen/Qwen4-35B-A3B:peft:262144",

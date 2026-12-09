@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "5816a1920fc17a2e",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.1",
+    "provider": "CrossModel, Crusoe, FastRouter, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, NanoGPT, Ofox, OpenRouter, OrcaRouter, Phala, TensorX, TokenGo, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "Input: $0.8781 -> $0.8781; output: $3.5 -> $2.9524",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "90372583a631243a",
+    "type": "price_change",
+    "model_id": "inclusionai/ling-3.1-flash",
+    "provider": "CommandCode, Kilo Gateway, NanoGPT, Novita AI, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "Input: $0.085 -> $0.3; output: $0.25 -> $0.9",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "4c7e1451133ae8bb",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro-0813",
+    "provider": "AI/ML API, Arcee, IteraCompute, Kilo Gateway, Kitani, Merge Gateway, NanoGPT, Novita AI, Obscurify.ai, Ofox, OpenRouter, OrcaRouter, Standard Compute, TensorX, Vercel AI Gateway",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "Input: $0.2956 -> $0.1805; output: $1.79 -> $1.79",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "1d489cab8d3c2956",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-pro-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-09T13:04:32.363459+00:00",
+    "details": "Input: $0.2956 -> $0.1805; output: $4.4 -> $4.4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "d319c6895153546d",
     "type": "price_change",
     "model_id": "gpt-5-4-mini",
