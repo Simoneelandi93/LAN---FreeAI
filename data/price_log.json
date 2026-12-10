@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "9f1afaca159cad87",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:tee",
+    "provider": "Chutes, Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-10T06:46:58.079198+00:00",
+    "details": "Input: $0.0498 -> $0.0433; output: $0.159 -> $0.159",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "56c4c43c88ca10ec",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31B-turbo-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-10T06:46:58.079198+00:00",
+    "details": "Input: $0.138 -> $0.12; output: $0.37 -> $0.37",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "1785baaf71de659e",
     "type": "price_change",
     "model_id": "qwen/qwen3.8-27b:tee",
