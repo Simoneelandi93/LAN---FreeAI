@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"07d9328816cab2bc3b4228a020f3358b\"",
-  "fetched_at": "2026-12-09T23:32:56.465137+00:00",
+  "etag": "W/\"232e75d019010cde7c3af36fcd18e8d5\"",
+  "fetched_at": "2026-12-10T00:10:44.909761+00:00",
   "events": [
     {
       "id": "google:gemininanobanana3:release",
@@ -2615,11 +2615,11 @@
       "summary": "xAI announced Grok 4.7 in an official release source. Check the source for access and rollout details.",
       "sourceId": "xai",
       "sourceUrl": "https://docs.grok.com/developers/release-notes#grok-47",
-      "evidence": "Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as grok-4.7 . It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. ",
+      "evidence": "Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as grok-4. 7 . It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh.",
       "firstSeenAt": "2026-09-22T20:10:17.106Z",
       "publishedAt": "2026-09-22T20:10:17.106Z",
-      "updatedAt": "2026-10-12T18:09:00.908Z",
-      "revision": 2,
+      "updatedAt": "2026-12-09T23:52:34.795Z",
+      "revision": 3,
       "baseline": true
     },
     {
