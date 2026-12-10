@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "3fa6e4f2dee8cdf6",
+    "type": "new_model",
+    "model_id": "dealignai/qwen4-35b-a3b-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "$0.05 in / $0.16 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "333378a87854d820",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "bd904c06bde4cf06",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "$0.1 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4db264443e58bf87",
     "type": "new_free_model",
     "model_id": "flint-v1.1-free",

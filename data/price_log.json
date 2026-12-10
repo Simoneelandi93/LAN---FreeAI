@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "ff10c57a7e28d37e",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "Input: $0.1104 -> $0.096; output: $0.296 -> $0.296",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "42843c9e6ff48adf",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "Input: $0.6153 -> $0.45306; output: $1.5075 -> $1.5356",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "e8c503bbafefd79b",
+    "type": "price_change",
+    "model_id": "~deepseek-flash-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-10T07:06:37.133784+00:00",
+    "details": "Input: $0.098 -> $0.045; output: $0.294 -> $0.27",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "9f1afaca159cad87",
     "type": "price_change",
     "model_id": "google/gemma-4-26b-a4b-it:tee",
