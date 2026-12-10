@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "bc1808ae07f0de7f",
+    "type": "new_model",
+    "model_id": "antdigital/ling-3.2-air",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-12-10T18:39:33.987840+00:00",
+    "details": "$0.299153 in / $0.897458 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "802bb7d677029ead",
     "type": "model_became_free",
     "model_id": "thinkingmachines/inkling-2-mini",
