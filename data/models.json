@@ -789,7 +789,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/opencode-go/"
+    "source_url": "https://models.dev/providers/opencode-go/",
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "opencode-go/gpt-5.6-luna",
@@ -1003,7 +1004,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "opencode-go/muse-spark-1.2-contributor",
@@ -1208,7 +1210,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "opencode-go/beam-free",
@@ -2293,7 +2296,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/opencode-go/"
+    "source_url": "https://models.dev/providers/opencode-go/",
+    "llm_stats_id": "step-5"
   },
   {
     "id": "opencode-go/minimax-m2.7",
@@ -22866,7 +22870,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/opencode/"
+    "source_url": "https://models.dev/providers/opencode/",
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "opencode/mimo-v2.5-free",
@@ -23087,7 +23092,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/opencode/"
+    "source_url": "https://models.dev/providers/opencode/",
+    "llm_stats_id": "flint-1.1"
   },
   {
     "id": "opencode/glm-5",
@@ -27473,7 +27479,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/opencode/"
+    "source_url": "https://models.dev/providers/opencode/",
+    "llm_stats_id": "step-5"
   },
   {
     "id": "opencode/exo-free",
@@ -30719,7 +30726,8 @@
     "input_price_per_m": 0.1,
     "output_price_per_m": 0.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/upstage/"
+    "source_url": "https://models.dev/providers/upstage/",
+    "llm_stats_id": "solar-mini-4-5"
   },
   {
     "id": "upstage/solar-mini4",
@@ -45882,7 +45890,8 @@
     "input_price_per_m": 0.15,
     "output_price_per_m": 1.875,
     "is_free": false,
-    "source_url": "https://models.dev/providers/deepinfra/"
+    "source_url": "https://models.dev/providers/deepinfra/",
+    "llm_stats_id": "daisyrose-27b"
   },
   {
     "id": "deepinfra/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
@@ -76287,6 +76296,7 @@
     "output_price_per_m": 1.875,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "daisyrose-27b",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -111609,7 +111619,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "llmgateway-providers/together-ai/glm-5.3",
@@ -119267,7 +119278,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "llmgateway-providers/tencent/glm-5-turbo",
@@ -140527,7 +140539,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "concentrate/qwen3-vl-plus",
@@ -167372,7 +167385,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun/step-5",
@@ -167422,7 +167436,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun/step-1o-turbo-vision",
@@ -172069,7 +172084,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/kenari/"
+    "source_url": "https://models.dev/providers/kenari/",
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "kenari/gpt-oss-20b",
@@ -172199,7 +172215,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/kenari/"
+    "source_url": "https://models.dev/providers/kenari/",
+    "llm_stats_id": "solar-mini-4-5"
   },
   {
     "id": "kenari/gemini-4-carbon",
@@ -174621,7 +174638,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "kenari/gemini-3-8-flash",
@@ -183749,7 +183767,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "alibaba-cn/stepfun/step-3.7-flash",
@@ -213974,7 +213993,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "vercel/stepfun/step-5",
@@ -214023,7 +214043,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "vercel/stepfun/step-3.7-flash",
@@ -218060,7 +218081,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "vercel/meta/muse-ember",
@@ -225199,7 +225221,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "ezkielyna/glm-5.3",
@@ -227216,7 +227239,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-step-plan/step-5",
@@ -227266,7 +227290,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-step-plan/step-3.7-flash",
@@ -242596,7 +242621,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "aihubmix/claude-opus-4-8",
@@ -262472,7 +262498,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "edenai/inkling-small",
@@ -263136,7 +263163,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "edenai/gpt-oss-safeguard-20b",
@@ -275312,7 +275340,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "novita-ai/stepfun/step-5",
@@ -275362,7 +275391,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "novita-ai/stepfun/step-3.7-flash",
@@ -285709,7 +285739,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "meta/muse-spark-1.2-contributor",
@@ -292183,7 +292214,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-ai/step-5",
@@ -292233,7 +292265,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-ai/step-1o-turbo-vision",
@@ -301035,7 +301068,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "llmgateway/claude-opus-4-8",
@@ -301830,7 +301864,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "llmgateway/reka-edge-2603",
@@ -311982,6 +312017,7 @@
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
     },
+    "llm_stats_id": "step-5",
     "offer": {
       "id": "requesty",
       "provider": "Requesty",
@@ -331081,7 +331117,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "togetherai/tencent/Hy4",
@@ -337842,7 +337879,8 @@
       "supported_endpoints": [
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "mai-code-2"
   },
   {
     "id": "github-copilot/claude-opus-4.8",
@@ -338763,7 +338801,7 @@
         "/v1/responses"
       ]
     },
-    "llm_stats_id": "mai-code-1-flash"
+    "llm_stats_id": "mai-code-2-flash"
   },
   {
     "id": "github-copilot/gpt-6.2-astra",
@@ -350492,7 +350530,8 @@
     "input_price_per_m": 0.01,
     "output_price_per_m": 0.04,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "solar-mini-4-5"
   },
   {
     "id": "nano-gpt/upstage/solar-mini-4-5:thinking",
@@ -350522,7 +350561,8 @@
     "input_price_per_m": 0.01,
     "output_price_per_m": 0.04,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "solar-mini-4-5"
   },
   {
     "id": "nano-gpt/moondream/moondream3-preview",
@@ -359098,7 +359138,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "nano-gpt/stepfun/step-5",
@@ -359148,7 +359189,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "nano-gpt/stepfun/step-3.7-flash:thinking",
@@ -363415,7 +363457,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "nano-gpt/meta/muse-ember",
@@ -364555,7 +364598,8 @@
     "input_price_per_m": 0.15,
     "output_price_per_m": 1.875,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "daisyrose-27b"
   },
   {
     "id": "nano-gpt/ibm-granite/granite-4.2-8b",
@@ -375384,7 +375428,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "empiriolabs/kimi-k2-7-code",
@@ -375741,7 +375786,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "empiriolabs/muse-spark-1-2",
@@ -376786,7 +376832,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "empiriolabs/glm-4-6v-flash",
@@ -378950,7 +378997,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-ai-step-plan/step-5",
@@ -379000,7 +379048,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "stepfun-ai-step-plan/step-3.7-flash",
@@ -399633,7 +399682,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "commandcode/stepfun/Step-3.7-Flash",
@@ -407585,6 +407635,7 @@
     "output_price_per_m": 0.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "solar-mini-4-5",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -420807,6 +420858,7 @@
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
     },
+    "llm_stats_id": "step-5",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -420873,6 +420925,7 @@
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
     },
+    "llm_stats_id": "step-5",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -422428,6 +422481,7 @@
     "output_price_per_m": 0,
     "is_free": true,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "flint-1.1",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -424303,6 +424357,7 @@
     "output_price_per_m": 0,
     "is_free": true,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "muse-ember-1.1",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -424373,6 +424428,7 @@
         "/v1/messages"
       ]
     },
+    "llm_stats_id": "muse-ember-1.1",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -426417,6 +426473,7 @@
     "output_price_per_m": 2.5,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "daisyrose-27b",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -436390,7 +436447,8 @@
     "input_price_per_m": 0.01,
     "output_price_per_m": 0.04,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "solar-mini-4-5"
   },
   {
     "id": "openrouter/gryphe/mythomax-l2-13b",
@@ -444063,7 +444121,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "openrouter/stepfun/step-3.7-flash",
@@ -445018,7 +445077,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "flint-1.1"
   },
   {
     "id": "openrouter/nousresearch/hermes-4-405b",
@@ -446027,7 +446087,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "openrouter/meta/muse-ember",
@@ -447398,7 +447459,8 @@
     "input_price_per_m": 0.15,
     "output_price_per_m": 1.875,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "daisyrose-27b"
   },
   {
     "id": "openrouter/ibm-granite/granite-4.2-8b",
@@ -457899,7 +457961,8 @@
         "/v1/responses",
         "/v1/messages"
       ]
-    }
+    },
+    "llm_stats_id": "muse-ember-1.1"
   },
   {
     "id": "cloudflare-ai-gateway/meta/muse-ember-1.0",
@@ -465008,6 +465071,7 @@
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
     },
+    "llm_stats_id": "step-5",
     "offer": {
       "id": "nvidia-nim",
       "provider": "NVIDIA NIM",
@@ -478888,7 +478952,8 @@
       "mode": "chat",
       "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "tencent-tokenhub/kimi-k3.1-pro",
@@ -479069,7 +479134,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "tencent-tokenhub/kimi-k2.7-code",
@@ -480639,7 +480705,8 @@
       "mode": "chat",
       "source": "https://api.together.ai/v1/models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "step-5"
   },
   {
     "id": "tencent-token-plan/kimi-k2.7-code",
