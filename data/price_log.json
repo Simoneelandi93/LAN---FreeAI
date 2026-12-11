@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "9c2c0aec96e775c5",
+    "type": "price_change",
+    "model_id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-11T06:46:38.757719+00:00",
+    "details": "Input: $0.25 -> $0.35; output: $1.07 -> $1.4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "4f9deb40a1d5f5a8",
+    "type": "price_change",
+    "model_id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-11T06:46:38.757719+00:00",
+    "details": "Input: $0.12 -> $0.165; output: $0.45 -> $0.55",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "158c1c40064eb70a",
     "type": "price_change",
     "model_id": "google/gemma-4-26b-a4b-it",
