@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "eb258e4e999b2075",
+    "type": "new_model",
+    "model_id": "@cf/cloudflare/clef-2",
+    "provider": "Cloudflare Workers AI",
+    "detected_at": "2026-12-11T19:03:55.235078+00:00",
+    "details": "$0.24 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1b7022ccfbe8a220",
+    "type": "new_model",
+    "model_id": "meta/llama-guard-4-12b",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-12-11T19:03:55.235078+00:00",
+    "details": "$0.18 in / $0.18 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "680d45449a3aba4c",
+    "type": "new_model",
+    "model_id": "corvex-ai/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T19:03:55.235078+00:00",
+    "details": "$0.285 in / $1.14 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ae939fa38cc4157a",
+    "type": "new_model",
+    "model_id": "corvex-ai/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T19:03:55.235078+00:00",
+    "details": "$0.285 in / $1.14 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "b63df987b3e71475",
     "type": "new_model",
     "model_id": "ernie-5.5-flash-preview",
