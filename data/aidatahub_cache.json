@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"73da8f4350acff6e4388141339857259\"",
-  "fetched_at": "2026-12-11T19:03:55.187766+00:00",
+  "etag": "W/\"c9991d68274b1a9ef082c554a6cfd67b\"",
+  "fetched_at": "2026-12-11T19:32:33.247898+00:00",
   "events": [
+    {
+      "id": "openrouter:openai/gpt-6.3-astra:listing",
+      "modelKey": "openai:gpt63astra",
+      "modelId": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "type": "listing",
+      "releasedAt": null,
+      "listedAt": "2026-12-11",
+      "availability": "openrouter",
+      "summary": "Listed on OpenRouter. This catalog listing does not establish the original release date.",
+      "sourceId": "openrouter",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "evidence": "OpenRouter model ID: openai/gpt-6.3-astra",
+      "firstSeenAt": "2026-12-11T19:24:00.909Z",
+      "publishedAt": "2026-12-11T19:24:00.909Z",
+      "updatedAt": "2026-12-11T19:24:00.909Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "google:geminitranscribe1:release",
       "modelKey": "google:geminitranscribe1",

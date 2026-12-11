@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1b331fab2aec30e9",
+    "type": "new_model",
+    "model_id": "gpt-6.3-astra",
+    "provider": "OpenAI",
+    "detected_at": "2026-12-11T19:32:33.368512+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "eb258e4e999b2075",
     "type": "new_model",
     "model_id": "@cf/cloudflare/clef-2",
