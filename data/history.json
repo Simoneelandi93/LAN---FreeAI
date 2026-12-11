@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "8385496cb75a7535",
+    "type": "new_model",
+    "model_id": "kimi-k3.1-pro-economy",
+    "provider": "Charm Hyper",
+    "detected_at": "2026-12-11T01:09:45.379869+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9e4724aa5d33bd16",
+    "type": "new_model",
+    "model_id": "glm-5.3-flash-economy",
+    "provider": "Charm Hyper",
+    "detected_at": "2026-12-11T01:09:45.379869+00:00",
+    "details": "$0.065 in / $0.21 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b169ef57e8043c95",
+    "type": "new_model",
+    "model_id": "flexai/qwen3.5-9b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T01:09:45.379869+00:00",
+    "details": "$0.097 in / $0.1455 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "616bf8e20db7e456",
+    "type": "new_model",
+    "model_id": "flexai/ergo-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T01:09:45.379869+00:00",
+    "details": "$0.8245 in / $2.5705 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "bc1808ae07f0de7f",
     "type": "new_model",
     "model_id": "antdigital/ling-3.2-air",
