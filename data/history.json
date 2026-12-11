@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "f9178e766b4f8b30",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+    "provider": "Together AI",
+    "detected_at": "2026-12-11T04:37:52.294451+00:00",
+    "details": "$0.2 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8385496cb75a7535",
     "type": "new_model",
     "model_id": "kimi-k3.1-pro-economy",
