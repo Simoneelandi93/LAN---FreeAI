@@ -1,5 +1,86 @@
 [
   {
+    "event_id": "b63df987b3e71475",
+    "type": "new_model",
+    "model_id": "ernie-5.5-flash-preview",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.28 in / $1.13 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "06499ce13eed5891",
+    "type": "new_model",
+    "model_id": "cloudflare/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b5a4aa657967704e",
+    "type": "new_model",
+    "model_id": "together-ai/nemotron-3.5-super-vl",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "14d7ca193408b39c",
+    "type": "new_model",
+    "model_id": "together-ai/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "7bedb4eec1c0ec30",
+    "type": "new_model",
+    "model_id": "reka-ai/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fa3ea803131650cd",
+    "type": "new_model",
+    "model_id": "fireworks/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f3da4cfa6d7d9340",
+    "type": "new_model",
+    "model_id": "deepinfra/ling-3.2-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9c5bf200a37a1ae1",
+    "type": "new_model",
+    "model_id": "deepinfra/nemotron-3.5-super-vl",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3963b9c073178682",
+    "type": "new_model",
+    "model_id": "deepinfra/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-11T13:04:27.984551+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "54c82777fc8ff0f4",
     "type": "new_model",
     "model_id": "aws-bedrock/mistral-large-2512",
