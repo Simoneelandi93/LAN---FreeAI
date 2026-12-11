@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "f7d4b2f0ca6197cc",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:tee",
+    "provider": "Chutes, Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-11T12:41:29.770733+00:00",
+    "details": "Input: $0.0433 -> $0.032; output: $0.159 -> $0.117",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "51af6f3035ac996d",
+    "type": "price_change",
+    "model_id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-11T12:41:29.770733+00:00",
+    "details": "Input: $0.039 -> $0.06; output: $1.25 -> $1.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "2ef34e5cfb540f97",
     "type": "price_change",
     "model_id": "~moonshotai/kimi-pro-latest",
