@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "e579bd517400ccda",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "provider": "AI/ML API, AnyAPI, Arcee, Cloudflare AI Gateway, CommandCode, CrossModel, FastRouter, HPC-AI, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, Novita AI, OpenRouter, OrcaRouter, Prime Inference, SandBase, Standard Compute, Tencent Token Plan, Tencent Token Plan (International), Tencent TokenHub, TensorX, TokenGo, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-12T01:09:18.631319+00:00",
+    "details": "Input: $0.435 -> $0.42095; output: $0.87 -> $0.87",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "497968c0b9628567",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-12T01:09:18.631319+00:00",
+    "details": "Input: $0.48179 -> $0.45137; output: $1.5157 -> $1.5368",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "66ea77a0ea1bed50",
+    "type": "price_change",
+    "model_id": "amazon-fmr/ergo",
+    "provider": "Hugging Face, ai&",
+    "detected_at": "2026-12-12T01:09:18.631319+00:00",
+    "details": "Input: $0.8 -> $0.8; output: $2.4 -> $2.5",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "f1ec440c527dae5f",
     "type": "price_change",
     "model_id": "google/gemma-4-26b-a4b-it:thinking",
