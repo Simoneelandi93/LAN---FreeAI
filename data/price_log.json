@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "8eb4df6d0081cb80",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-12T12:39:13.633576+00:00",
+    "details": "Input: $0.26885 -> $0.89; output: $1.5579 -> $1.5069",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "0aa2d0d8bbb42719",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-pro",
