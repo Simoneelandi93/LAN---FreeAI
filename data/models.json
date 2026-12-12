@@ -11810,7 +11810,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "llmgateway/qwen3-32b",
@@ -33291,7 +33292,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "vercel/openai/gpt-6.2-sol-fast",
@@ -34161,7 +34163,8 @@
     "input_price_per_m": 16,
     "output_price_per_m": 80,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "vercel/openai/gpt-live-1",
@@ -54598,7 +54601,8 @@
     "input_price_per_m": 8,
     "output_price_per_m": 40,
     "is_free": false,
-    "source_url": "https://models.dev/providers/venice/"
+    "source_url": "https://models.dev/providers/venice/",
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "venice/openai-gpt-61-sol",
@@ -68436,7 +68440,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "llmgateway-providers/openai/gpt-5.2",
@@ -107135,6 +107140,7 @@
         "/v1/responses"
       ]
     },
+    "llm_stats_id": "gpt-6.3-astra",
     "offer": {
       "id": "requesty",
       "provider": "Requesty",
@@ -144833,7 +144839,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "edenai/mistral-small-2603",
@@ -168535,7 +168542,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "openai/gpt-5.2",
@@ -214493,7 +214501,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "openrouter/openai/gpt-5.2",
@@ -233639,7 +233648,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "concentrate/mimo-v2.6-flash",
@@ -283459,7 +283469,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "merge-gateway/openai/gpt-5.2",
@@ -310425,7 +310436,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "opencode/grok-code",
@@ -357101,7 +357113,8 @@
         "/v1/chat/completions",
         "/v1/responses"
       ]
-    }
+    },
+    "llm_stats_id": "gpt-6.3-astra"
   },
   {
     "id": "cloudflare-ai-gateway/openai/o3",
@@ -419037,6 +419050,7 @@
         "/v1/responses"
       ]
     },
+    "llm_stats_id": "gpt-6.3-astra",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -419963,6 +419977,7 @@
     "output_price_per_m": 80,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "gpt-6.3-astra",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
