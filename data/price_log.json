@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "f24b49a50d019324",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "provider": "Ambient, CoreWeave, Deep Infra, Hugging Face, Kilo Gateway, Klavo AI, Mallard AI, Merge Gateway, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SiliconFlow, SiliconFlow (China), Thinking Machines, evroc",
+    "detected_at": "2026-12-12T18:36:23.859883+00:00",
+    "details": "Input: $0.045 -> $0.05; output: $0.335 -> $0.7",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "5c8db0895e7de4c0",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-12T18:36:23.859883+00:00",
+    "details": "Input: $0.0425 -> $0.039; output: $0.0625 -> $0.058",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "3f74b184be84f260",
+    "type": "price_change",
+    "model_id": "moonshotai/kimi-k3",
+    "provider": "Abacus, Arcee, Baseten, Cloudflare AI Gateway, CommandCode, Deep Infra, Doubleword, Hugging Face, Impossibl, IteraCompute, Kilo Gateway, Modal, NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Ofox, OpenRouter, Phala, Prime Inference, SandBase, SiliconFlow, Standard Compute, TensorX, Together AI, TokenGo, Vercel AI Gateway, Wallaby, ZenMux, ai&",
+    "detected_at": "2026-12-12T18:36:23.859883+00:00",
+    "details": "Input: $0.192 -> $0.45; output: $3.5 -> $3.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "daff39bd56f3b905",
+    "type": "price_change",
+    "model_id": "amazon/ergo-1.0:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-12T18:36:23.859883+00:00",
+    "details": "Input: $0.765 -> $0.6375; output: $2.385 -> $1.9875",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "77d9ccfa08c03814",
+    "type": "price_change",
+    "model_id": "amazon-fmr/ergo",
+    "provider": "Hugging Face, ai&",
+    "detected_at": "2026-12-12T18:36:23.859883+00:00",
+    "details": "Input: $0.8 -> $0.78; output: $2.4 -> $2.34",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "841ed1df69361185",
     "type": "price_change",
     "model_id": "glm-5-turbo",
