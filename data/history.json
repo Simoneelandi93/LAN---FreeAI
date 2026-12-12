@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "b17ef055cf926c8a",
+    "type": "new_model",
+    "model_id": "databricks-kimi-k3-1-pro-fast",
+    "provider": "Databricks",
+    "detected_at": "2026-12-12T17:32:32.371501+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "883874241e8088dc",
+    "type": "new_model",
+    "model_id": "databricks-glm-5-4",
+    "provider": "Databricks",
+    "detected_at": "2026-12-12T17:32:32.371501+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "878be52d7bdf7625",
+    "type": "new_model",
+    "model_id": "databricks-deepseek-v4-1-flash-1017-fast",
+    "provider": "Databricks",
+    "detected_at": "2026-12-12T17:32:32.371501+00:00",
+    "details": "$0.6 in / $2.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2daab27a984ceb75",
     "type": "model_became_free",
     "model_id": "hy4-flash",

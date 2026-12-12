@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "841ed1df69361185",
+    "type": "price_change",
+    "model_id": "glm-5-turbo",
+    "provider": "302.AI, DevPass (LLM Gateway), Eden AI, Z.AI",
+    "detected_at": "2026-12-12T17:32:32.371501+00:00",
+    "details": "Input: $0 -> $0.72; output: $0 -> $3.2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "8ab6798bd3e1b967",
     "type": "price_change",
     "model_id": "gpt-6.3-astra",
