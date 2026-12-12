@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "83af4768267ef59d",
+    "type": "new_model",
+    "model_id": "openai/gpt-6.3-astra",
+    "provider": "Cloudflare AI Gateway, Kilo Gateway, LLM Gateway, Merge Gateway, OpenRouter, Venice AI, Vercel AI Gateway",
+    "detected_at": "2026-12-12T00:10:43.385925+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1f1cfa0bcce82401",
+    "type": "new_model",
+    "model_id": "openai/gpt-6.3-astra-fast",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-12T00:10:43.385925+00:00",
+    "details": "$16 in / $80 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "1b331fab2aec30e9",
     "type": "new_model",
     "model_id": "gpt-6.3-astra",
