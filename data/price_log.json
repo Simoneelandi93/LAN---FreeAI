@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "0aa2d0d8bbb42719",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "provider": "AI/ML API, AnyAPI, Arcee, Cloudflare AI Gateway, CommandCode, CrossModel, FastRouter, HPC-AI, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, Novita AI, OpenRouter, OrcaRouter, Prime Inference, SandBase, Standard Compute, Tencent Token Plan, Tencent Token Plan (International), Tencent TokenHub, TensorX, TokenGo, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-12T06:43:24.400302+00:00",
+    "details": "Input: $0.42095 -> $0.25871; output: $0.87 -> $0.87",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "a8cd2f91c9c83c72",
+    "type": "price_change",
+    "model_id": "deepseek-ai/deepseek-v4.1-flash-1017",
+    "provider": "50X, Baseten, Chutes, Cloudflare AI Gateway, CoreWeave, Deep Infra, Doubleword, Entrim, Hugging Face, Inceptron, Keln, Munito AI, NEAR AI Cloud, Nebius Token Factory, Runcrate, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-12T06:43:24.400302+00:00",
+    "details": "Input: $0.026 -> $0.064; output: $0.24 -> $0.1",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "448c3b208f377c8b",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-12T06:43:24.400302+00:00",
+    "details": "Input: $0.14 -> $0.3; output: $0.28 -> $0.27",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "6932f2d6efeb18b4",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-12T06:43:24.400302+00:00",
+    "details": "Input: $0.45137 -> $0.26885; output: $1.5368 -> $1.5579",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "e579bd517400ccda",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-pro",
