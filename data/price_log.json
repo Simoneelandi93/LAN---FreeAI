@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "8ab6798bd3e1b967",
+    "type": "price_change",
+    "model_id": "gpt-6.3-astra",
+    "provider": "Concentrate, DevPass (LLM Gateway), Eden AI, Kenari, OpenAI, OpenCode, Requesty",
+    "detected_at": "2026-12-12T15:32:41.011067+00:00",
+    "details": "Input: $8 -> $7.78; output: $40 -> $38.89",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "fafd89973bc9e3f9",
+    "type": "price_change",
+    "model_id": "minimax/minimax-m2",
+    "provider": "Amazon Bedrock, LLM Gateway, Merge Gateway, Qiniu, ZenMux",
+    "detected_at": "2026-12-12T15:32:41.011067+00:00",
+    "details": "Input: $0.17 -> $0.2; output: $1 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "b34da0de58cb12e5",
+    "type": "price_change",
+    "model_id": "mistralai/mistral-large",
+    "provider": "AI/ML API",
+    "detected_at": "2026-12-12T15:32:41.011067+00:00",
+    "details": "Input: $2.006 -> $2.116; output: $6.001 -> $6.348",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "6cfbe2c22a17390b",
     "type": "price_change",
     "model_id": "qwen/qwen3.6-35b-a3b",
