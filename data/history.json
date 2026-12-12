@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "2daab27a984ceb75",
+    "type": "model_became_free",
+    "model_id": "hy4-flash",
+    "provider": "AMD Token Factory (China), DevPass (LLM Gateway), Kenari, OpenCode Go, Requesty, Tencent Token Plan, Tencent Token Plan (International), Tencent TokenHub, Vivgrid",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "Was $0.07/0.281 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "c1e882077cdeeb38",
+    "type": "new_model",
+    "model_id": "global.openai.gpt-6.3-astra",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c7dc3a2ec56f3c3a",
+    "type": "new_model",
+    "model_id": "us.openai.gpt-6.3-astra",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "$8.8 in / $44 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "55b2586444924de6",
+    "type": "new_model",
+    "model_id": "umans-ergo",
+    "provider": "Umans AI, Umans AI Coding Plan",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b238664a017f24dd",
+    "type": "new_model",
+    "model_id": "gpt-image-2.5-flare-c",
+    "provider": "SteadyRouter",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "Pricing unavailable",
+    "alerted": false
+  },
+  {
+    "event_id": "5b403fbeced49041",
+    "type": "new_model",
+    "model_id": "gpt-image-2.5-sunburst-c",
+    "provider": "SteadyRouter",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "Pricing unavailable",
+    "alerted": false
+  },
+  {
+    "event_id": "309ee9920e4caaa6",
+    "type": "new_model",
+    "model_id": "oathbreaker-qwen4-35b-a3b",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-12-12T17:03:49.010048+00:00",
+    "details": "$0.16 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f5e6023d30e716da",
     "type": "new_model",
     "model_id": "gpt-6.3-astra-healthcare",
