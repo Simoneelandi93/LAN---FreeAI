@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "6cfbe2c22a17390b",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "provider": "Ambient, CoreWeave, Deep Infra, Hugging Face, Kilo Gateway, Klavo AI, Mallard AI, Merge Gateway, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SiliconFlow, SiliconFlow (China), Thinking Machines, evroc",
+    "detected_at": "2026-12-12T13:04:20.653721+00:00",
+    "details": "Input: $0.05 -> $0.045; output: $0.7 -> $0.335",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "0c26bf4e318ec97b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "provider": "AI/ML API, AnyAPI, Arcee, Cloudflare AI Gateway, CommandCode, CrossModel, FastRouter, HPC-AI, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, Novita AI, OpenRouter, OrcaRouter, Prime Inference, SandBase, Standard Compute, Tencent Token Plan, Tencent Token Plan (International), Tencent TokenHub, TensorX, TokenGo, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-12T13:04:20.653721+00:00",
+    "details": "Input: $0.25871 -> $0.435; output: $0.87 -> $0.87",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "b31a26fb4277f02d",
+    "type": "price_change",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "provider": "Alibaba (China), CommandCode, Infersia, Kilo Gateway, Klavo AI, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Obscurify.ai, OpenRouter, OrcaRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-12T13:04:20.653721+00:00",
+    "details": "Input: $0.05 -> $0.075; output: $0.12 -> $0.3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "8eb4df6d0081cb80",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",
