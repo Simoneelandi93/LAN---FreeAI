@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"aee5d3cdb8ae675e4c30c201ac50dc49\"",
-  "fetched_at": "2026-12-12T14:04:08.794028+00:00",
+  "etag": "W/\"7ff3d99d15e49518457d0d1636ae7652\"",
+  "fetched_at": "2026-12-12T14:32:46.307614+00:00",
   "events": [
     {
       "id": "openrouter:openai/gpt-6.3-astra:listing",
