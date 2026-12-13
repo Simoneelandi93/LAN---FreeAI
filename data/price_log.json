@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "f1ae8c9cc551502d",
+    "type": "price_change",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "provider": "Alibaba (China), CommandCode, Infersia, Kilo Gateway, Klavo AI, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Obscurify.ai, OpenRouter, OrcaRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-13T06:43:28.648594+00:00",
+    "details": "Input: $0.075 -> $0.075; output: $0.3 -> $0.28",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "aa30ebc04b7a0c07",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-13T06:43:28.648594+00:00",
+    "details": "Input: $0.036 -> $0.042; output: $0.053 -> $0.061",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "59d29b9e9b536bb0",
     "type": "price_change",
     "model_id": "z-ai/glm-5.2",
