@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "f72c84a3d05a4dc8",
+    "type": "new_model",
+    "model_id": "obliteratus-kimi-k3-1-pro",
+    "provider": "Venice AI",
+    "detected_at": "2026-12-14T19:04:10.824878+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9948bf114b8ec3ea",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-1214",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-14T19:04:10.824878+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4b8b5b349e2f534c",
     "type": "new_model",
     "model_id": "MiniMax-M4-Highspeed",
