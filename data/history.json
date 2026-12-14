@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "4b8b5b349e2f534c",
+    "type": "new_model",
+    "model_id": "MiniMax-M4-Highspeed",
+    "provider": "MiniMax (minimax.cn), MiniMax (minimax.io), Tencent TokenHub",
+    "detected_at": "2026-12-14T17:33:09.076336+00:00",
+    "details": "$1.4981 in / $5.9925 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "00b32d4fce7e59ff",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-14T17:33:09.076336+00:00",
+    "details": "$0.018 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "915621a2cda35052",
     "type": "new_model",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
