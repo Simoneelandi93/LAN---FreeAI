@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "5a0699330e1331ec",
+    "type": "price_change",
+    "model_id": "meta/muse-glimmer-30b",
+    "provider": "AI/ML API, Kilo Gateway, NanoGPT, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-14T01:21:17.012129+00:00",
+    "details": "Input: $0.25 -> $0.13; output: $1.1 -> $0.9",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "95ac0c75fceb0235",
+    "type": "price_change",
+    "model_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "provider": "Hugging Face, Pioneer, RunInfra, Thinking Machines",
+    "detected_at": "2026-12-14T01:21:17.012129+00:00",
+    "details": "Input: $0.025 -> $0.02; output: $0.1 -> $0.09",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "7d4150711d2d9093",
+    "type": "price_change",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "provider": "Kilo Gateway, NanoGPT, Nebius Token Factory, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-14T01:21:17.012129+00:00",
+    "details": "Input: $0.02 -> $0.02; output: $0.096 -> $0.09",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "4d809a4107eb86ca",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.8-27b:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-14T01:21:17.012129+00:00",
+    "details": "Input: $0.15 -> $0.2; output: $0.7 -> $1.4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "337d6073012c4d9f",
     "type": "price_change",
     "model_id": "gpt-5.4-nano",
