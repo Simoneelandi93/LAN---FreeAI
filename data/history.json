@@ -1,5 +1,86 @@
 [
   {
+    "event_id": "6a82531be87993d5",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-4-neon",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$3 in / $15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d1d4d4379598d459",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-2.5-flash-lite",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9da0bd803ace10bd",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-4-hydrogen",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b819e619a913d3b6",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-3.5-flash-lite",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$0.3 in / $2.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e7e9e18f2aa3d68f",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-3.8-flash",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$0.75 in / $3.75 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "935ec0a80ca31781",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-3.6-flash",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$0.75 in / $3.75 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "729ca5ea706dcfc7",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-3-flash-preview",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$0.5 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "20d35380a375626c",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-4-carbon",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1a6b8b427bbfb6ae",
+    "type": "new_model",
+    "model_id": "auto/google/gemini-3.1-pro-preview",
+    "provider": "LowRouter",
+    "detected_at": "2026-12-14T19:33:01.605495+00:00",
+    "details": "$2 in / $12 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f72c84a3d05a4dc8",
     "type": "new_model",
     "model_id": "obliteratus-kimi-k3-1-pro",
