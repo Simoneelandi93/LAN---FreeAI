@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "dcc64bf603709b46",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-15T06:07:48.752090+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "69133feb4fe48203",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-15T06:07:48.752090+00:00",
+    "details": "$0.1875 in / $0.75 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "aa3da61f70c6fc53",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-15T06:07:48.752090+00:00",
+    "details": "$0.375 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9e72993ec277f262",
     "type": "new_model",
     "model_id": "morph-dsv41flash-1214",
