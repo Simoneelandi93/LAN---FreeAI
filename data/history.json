@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "bcf76b411a4c0d31",
+    "type": "model_became_free",
+    "model_id": "subquadratic/subq-savant-1.4",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-15T01:08:59.052209+00:00",
+    "details": "Was $0.1/0.5 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "7ba9fc8db5d636b3",
+    "type": "new_model",
+    "model_id": "CohereLabs/c4ai-command-a-03-2025",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-15T01:08:59.052209+00:00",
+    "details": "$2.5 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "580efc03fed564a9",
+    "type": "new_model",
+    "model_id": "CohereLabs/c4ai-command-r7b-12-2024",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-15T01:08:59.052209+00:00",
+    "details": "$0.0375 in / $0.15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "72ca6782059bea3f",
+    "type": "new_model",
+    "model_id": "CohereLabs/c4ai-command-r-plus-08-2024",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-15T01:08:59.052209+00:00",
+    "details": "$2.5 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "6a82531be87993d5",
     "type": "new_model",
     "model_id": "auto/google/gemini-4-neon",
