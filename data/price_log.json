@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "99aa2cfbf4b7091b",
+    "type": "price_change",
+    "model_id": "alibaba/qwen3.7-plus",
+    "provider": "Cloudflare AI Gateway, LLM Gateway, SandBase, Vercel AI Gateway",
+    "detected_at": "2026-12-15T04:38:45.102767+00:00",
+    "details": "Input: $0.32 -> $0.4; output: $1.28 -> $1.6",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "7e2fada601780ba1",
+    "type": "price_change",
+    "model_id": "qwen4-35b-a3b-uncensored",
+    "provider": "Kenari",
+    "detected_at": "2026-12-15T04:38:45.102767+00:00",
+    "details": "Input: $0.0917 -> $0.1833; output: $0.4722 -> $0.9444",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "3bd6eff886dbcf00",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.8-27b:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T04:38:45.102767+00:00",
+    "details": "Input: $0.2 -> $0.15; output: $1.4 -> $0.7",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "c3caf191e0202e92",
     "type": "price_change",
     "model_id": "flexai/glm-5.3-flash",
