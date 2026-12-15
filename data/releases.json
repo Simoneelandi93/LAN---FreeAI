@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-15T21:33:18.156628+00:00",
+  "generated_at": "2026-12-15T22:04:05.181546+00:00",
   "source": "https://www.aidatahub.io/models/latest",
   "releases": {
+    "geminidecision2": {
+      "id": "google:geminidecision2:release",
+      "name": "Gemini Decision 2",
+      "provider": "Google",
+      "model_id": "gemini-decision-2",
+      "released_at": "2026-12-15",
+      "availability": "see-source",
+      "source_url": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "source_id": "google",
+      "summary": "Google announced Gemini Decision 2 in an official release source. Check the source for access and rollout details.",
+      "first_seen_at": "2026-12-15T21:39:00.792Z"
+    },
     "gemininanobanana3": {
       "id": "google:gemininanobanana3:release",
       "name": "Gemini Nano Banana 3",

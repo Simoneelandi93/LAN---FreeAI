@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"0a98a87282d1431917d30160148c73f0\"",
-  "fetched_at": "2026-12-15T21:33:18.152109+00:00",
+  "etag": "W/\"8632eb5f548cd3e7284457025fbda241\"",
+  "fetched_at": "2026-12-15T22:04:05.176109+00:00",
   "events": [
+    {
+      "id": "google:geminidecision2:release",
+      "modelKey": "google:geminidecision2",
+      "modelId": "gemini-decision-2",
+      "name": "Gemini Decision 2",
+      "provider": "Google",
+      "type": "release",
+      "releasedAt": "2026-12-15",
+      "listedAt": null,
+      "availability": "see-source",
+      "summary": "Google announced Gemini Decision 2 in an official release source. Check the source for access and rollout details.",
+      "sourceId": "google",
+      "sourceUrl": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "evidence": "Gemini Decision 2 (gemini-decision-2): Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta).",
+      "firstSeenAt": "2026-12-15T21:39:00.792Z",
+      "publishedAt": "2026-12-15T21:39:00.792Z",
+      "updatedAt": "2026-12-15T21:39:00.792Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "google:lyria4:release",
       "modelKey": "google:lyria4",
