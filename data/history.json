@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "96c6b50f54cba9f9",
+    "type": "new_model",
+    "model_id": "fugu-max-v2.0",
+    "provider": "Sakana AI",
+    "detected_at": "2026-12-15T19:33:07.013574+00:00",
+    "details": "$1 in / $4.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "826523cb5057a0e8",
     "type": "new_model",
     "model_id": "quiverai/arrow-2.5-telos",
