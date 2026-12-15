@@ -86171,6 +86171,27 @@
     "output_price_per_m": 40,
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
+    "litellm": {
+      "litellm_key": "bedrock_mantle/openai.gpt-6.3-astra",
+      "litellm_provider": "bedrock_mantle",
+      "model_name": "openai.gpt-6.3-astra",
+      "max_input_tokens": 920000,
+      "max_output_tokens": 130000,
+      "input_cost_per_token": 8.8e-06,
+      "output_cost_per_token": 4.4e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "responses",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ]
+    },
     "llm_stats_id": "gpt-6.3-astra"
   },
   {
@@ -189799,6 +189820,24 @@
     "output_price_per_m": 2.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/databricks/",
+    "litellm": {
+      "litellm_key": "databricks/databricks-deepseek-v4-1-flash-1017-fast",
+      "litellm_provider": "databricks",
+      "model_name": "databricks-deepseek-v4-1-flash-1017-fast",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 384000,
+      "input_cost_per_token": 5.9997e-07,
+      "output_cost_per_token": 2.40002e-06,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": null,
+      "mode": "chat",
+      "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+      "supported_endpoints": []
+    },
     "llm_stats_id": "deepseek-v4.1-flash-1017"
   },
   {
@@ -416330,8 +416369,8 @@
       "litellm_key": "us.openai.gpt-6.3-astra",
       "litellm_provider": "bedrock_converse",
       "model_name": "us.openai.gpt-6.3-astra",
-      "max_input_tokens": 922000,
-      "max_output_tokens": 128000,
+      "max_input_tokens": 920000,
+      "max_output_tokens": 130000,
       "input_cost_per_token": 8.8e-06,
       "output_cost_per_token": 4.4e-05,
       "supports_reasoning": true,
@@ -416341,7 +416380,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://developers.openai.com/api/docs/pricing",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -419140,6 +419179,27 @@
     "output_price_per_m": 44,
     "is_free": false,
     "source_url": "https://models.dev/providers/amazon-bedrock/",
+    "litellm": {
+      "litellm_key": "bedrock_mantle/openai.gpt-6.3-astra",
+      "litellm_provider": "bedrock_mantle",
+      "model_name": "openai.gpt-6.3-astra",
+      "max_input_tokens": 920000,
+      "max_output_tokens": 130000,
+      "input_cost_per_token": 8.8e-06,
+      "output_cost_per_token": 4.4e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "responses",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ]
+    },
     "llm_stats_id": "gpt-6.3-astra"
   },
   {
@@ -419887,8 +419947,8 @@
       "litellm_key": "global.openai.gpt-6.3-astra",
       "litellm_provider": "bedrock_converse",
       "model_name": "global.openai.gpt-6.3-astra",
-      "max_input_tokens": 922000,
-      "max_output_tokens": 128000,
+      "max_input_tokens": 920000,
+      "max_output_tokens": 130000,
       "input_cost_per_token": 8e-06,
       "output_cost_per_token": 4e-05,
       "supports_reasoning": true,
@@ -419898,7 +419958,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://developers.openai.com/api/docs/pricing",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses"
@@ -466981,6 +467041,27 @@
     "output_price_per_m": 40,
     "is_free": false,
     "source_url": "https://models.dev/providers/digitalocean/",
+    "litellm": {
+      "litellm_key": "bedrock_mantle/openai.gpt-6.3-astra",
+      "litellm_provider": "bedrock_mantle",
+      "model_name": "openai.gpt-6.3-astra",
+      "max_input_tokens": 920000,
+      "max_output_tokens": 130000,
+      "input_cost_per_token": 8.8e-06,
+      "output_cost_per_token": 4.4e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "responses",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/responses"
+      ]
+    },
     "llm_stats_id": "gpt-6.3-astra"
   },
   {
