@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "7ae49eae1a8e8938",
+    "type": "new_model",
+    "model_id": "lyber/deepseek-v4.1-flash-1214-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T13:04:31.072884+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9cf604622fc8959d",
+    "type": "new_model",
+    "model_id": "lyber/deepseek-v4.1-flash-1214-abliterated:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T13:04:31.072884+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "97f06bd8ca27363b",
+    "type": "new_model",
+    "model_id": "CohereLabs/c4ai-command-r-08-2024",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-15T13:04:31.072884+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "61defbf409f84bcf",
+    "type": "new_model",
+    "model_id": "flexai/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-15T13:04:31.072884+00:00",
+    "details": "$0.08536 in / $0.67706 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8707b94eb569964e",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-15T13:04:31.072884+00:00",
+    "details": "$0.1 in / $0.7 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8a041f38f3d30115",
     "type": "new_model",
     "model_id": "cloudflare/deepseek-v4.1-flash-1214",
