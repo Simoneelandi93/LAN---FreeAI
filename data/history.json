@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "9e72993ec277f262",
+    "type": "new_model",
+    "model_id": "morph-dsv41flash-1214",
+    "provider": "Morph",
+    "detected_at": "2026-12-15T05:05:07.563372+00:00",
+    "details": "$0.12 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "96f3848cec8d9169",
     "type": "new_model",
     "model_id": "heabsy/qwen4-35b-a3b-unc-fast",
