@@ -1,5 +1,86 @@
 [
   {
+    "event_id": "8a041f38f3d30115",
+    "type": "new_model",
+    "model_id": "cloudflare/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "4bdb68502239d359",
+    "type": "new_model",
+    "model_id": "inference.net/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.088 in / $0.698 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8fa8067a92a3e4bb",
+    "type": "new_model",
+    "model_id": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.12 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b1ac60ba1f1d4917",
+    "type": "new_model",
+    "model_id": "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.12 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "682367bb99649d64",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9012ba5672618470",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-uncensored:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5f9e9a93e56a9c7b",
+    "type": "new_model",
+    "model_id": "TEE/deepseek-v4.1-flash-1214",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.35 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "51638cf48c7464ff",
+    "type": "new_model",
+    "model_id": "TEE/deepseek-v4.1-flash-1214:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$0.35 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8ac3f0958dc79efb",
+    "type": "new_model",
+    "model_id": "obliteratus/kimi-k3.1-pro-obliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-15T07:06:29.205473+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "dcc64bf603709b46",
     "type": "new_model",
     "model_id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
