@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "826523cb5057a0e8",
+    "type": "new_model",
+    "model_id": "quiverai/arrow-2.5-telos",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$6 in / $30 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "45f10533741112b4",
+    "type": "new_free_model",
+    "model_id": "quiverai/arrow-2.5",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "cf5ad90d36baf5f5",
+    "type": "new_model",
+    "model_id": "~gemini-neon-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$3 in / $15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "059493eb1b8be3be",
+    "type": "new_model",
+    "model_id": "~kimi-pro-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$1.837 in / $9.611 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c8da53446e5be795",
+    "type": "new_model",
+    "model_id": "~gemini-carbon-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f9dd009abe81abff",
+    "type": "new_model",
+    "model_id": "~gemini-hydrogen-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-15T19:04:13.303162+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "fd0afba67f33d81c",
     "type": "new_model",
     "model_id": "mistral-large-4-latest",
