@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "9b240912e9bd5965",
+    "type": "new_model",
+    "model_id": "deepseek-v4-1-flash-1214-261214",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-15T17:33:11.697230+00:00",
+    "details": "$0.14922 in / $0.59686 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "cd4c65c7619b6e3e",
+    "type": "new_model",
+    "model_id": "deepseek-v4-1-flash-1214-economy-261214",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-15T17:33:11.697230+00:00",
+    "details": "$0.11937 in / $0.47749 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5e63e15021f23757",
+    "type": "new_model",
+    "model_id": "doubao-seed-2-2-turbo-261215",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-15T17:33:11.697230+00:00",
+    "details": "$0.44765 in / $2.23823 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0890555d27972b2d",
     "type": "new_model",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144:serving",
