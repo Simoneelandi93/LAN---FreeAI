@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "a81047cea71024b0",
+    "type": "price_change",
+    "model_id": "inkling-2-small",
+    "provider": "Cerebras, Concentrate, Cortecs, DevPass (LLM Gateway), DigitalOcean, Eden AI, Ollama Cloud, Tinfoil, Token Harbor",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "Input: $0.24 -> $0.19; output: $0.8 -> $0.8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "3b716d9f82fa328b",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",

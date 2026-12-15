@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "0890555d27972b2d",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.35 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fb8199dbe8257f05",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3-Flash:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.6 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9fc80fba2df6ee85",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$3.78 in / $12.15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d5161f4a467d7394",
+    "type": "new_model",
+    "model_id": "thinkingmachines/Inkling-2-Small:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9e6385aa8ba13fb6",
+    "type": "new_model",
+    "model_id": "thinkingmachines/Inkling-2-Mini:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "401a5af3b7747e5e",
+    "type": "new_model",
+    "model_id": "Qwen/Qwen3.8-27B:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.5 in / $3.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "04435b37f0712d5c",
+    "type": "new_model",
+    "model_id": "Qwen/Qwen4-35B-A3B:peft:262144:serving",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T16:37:52.178608+00:00",
+    "details": "$0.12 in / $0.96 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "da637d850eec1e5b",
     "type": "new_model",
     "model_id": "deepseek-v4-1-flash-1214-fast",
