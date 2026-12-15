@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "3bf9fd4e5fe999b6",
+    "type": "price_change",
+    "model_id": "ergo",
+    "provider": "Cortecs, Ollama Cloud",
+    "detected_at": "2026-12-15T05:37:11.865729+00:00",
+    "details": "Input: $1.1 -> $1.02; output: $3.3 -> $3.062",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "99aa2cfbf4b7091b",
     "type": "price_change",
     "model_id": "alibaba/qwen3.7-plus",
