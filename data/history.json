@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "6d2221d54a6ba529",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "provider": "Deep Infra, Hugging Face, Keln, Kilo Gateway, NanoGPT, Novita AI, Nvidia, OpenRouter, Prime Inference, TensorX, Thinking Machines",
+    "detected_at": "2026-12-15T15:35:10.833904+00:00",
+    "details": "Was $0.0225/0.144 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "6cb6dc33b4ad829e",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144",
+    "provider": "Thinking Machines",
+    "detected_at": "2026-12-15T15:35:10.833904+00:00",
+    "details": "$0.35 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5c4405d3230e68b3",
+    "type": "new_model",
+    "model_id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare Workers AI",
+    "detected_at": "2026-12-15T15:35:10.833904+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "7ae49eae1a8e8938",
     "type": "new_model",
     "model_id": "lyber/deepseek-v4.1-flash-1214-abliterated",

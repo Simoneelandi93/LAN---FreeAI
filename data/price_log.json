@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "3b716d9f82fa328b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Kilo Gateway, LLM Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Prime Inference, Vercel AI Gateway",
+    "detected_at": "2026-12-15T15:35:10.833904+00:00",
+    "details": "Input: $0.15 -> $0.12; output: $0.6 -> $0.48",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "261e7312c6376aab",
+    "type": "price_change",
+    "model_id": "deepseek-v4-1-flash-1214",
+    "provider": "Concentrate, Cortecs, DevPass (LLM Gateway), EmpirioLabs AI, Kenari, Ollama Cloud, Venice AI, engy",
+    "detected_at": "2026-12-15T15:35:10.833904+00:00",
+    "details": "Input: $0.1125 -> $0.06; output: $0.45 -> $0.24",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "1814fa50149a4e11",
     "type": "price_change",
     "model_id": "inclusionai/ling-3.1-flash",
