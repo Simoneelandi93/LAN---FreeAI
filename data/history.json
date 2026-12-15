@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "fd0afba67f33d81c",
+    "type": "new_model",
+    "model_id": "mistral-large-4-latest",
+    "provider": "Azure, Azure Cognitive Services",
+    "detected_at": "2026-12-15T18:06:17.407985+00:00",
+    "details": "$0.7 in / $2.1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e65fdc4018520d3e",
+    "type": "new_model",
+    "model_id": "mistral-large-3",
+    "provider": "Azure, Azure Cognitive Services",
+    "detected_at": "2026-12-15T18:06:17.407985+00:00",
+    "details": "$0.5 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8f1776ed4e59a27a",
+    "type": "new_model",
+    "model_id": "glm-5.2-fast-preview",
+    "provider": "Alibaba, Alibaba (China)",
+    "detected_at": "2026-12-15T18:06:17.407985+00:00",
+    "details": "$2.2 in / $7.702 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9b240912e9bd5965",
     "type": "new_model",
     "model_id": "deepseek-v4-1-flash-1214-261214",

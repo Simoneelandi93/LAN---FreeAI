@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"da49bab6eb1db6aa697f1efab08c5d86\"",
-  "fetched_at": "2026-12-15T17:33:11.643900+00:00",
+  "etag": "W/\"c253c6e730cfeb1cc30b3a5c5ed6547a\"",
+  "fetched_at": "2026-12-15T18:06:17.374359+00:00",
   "events": [
+    {
+      "id": "google:lyria4:release",
+      "modelKey": "google:lyria4",
+      "modelId": "lyria-4",
+      "name": "Lyria 4",
+      "provider": "Google",
+      "type": "release",
+      "releasedAt": "2026-12-15",
+      "listedAt": null,
+      "availability": "see-source",
+      "summary": "Google announced Lyria 4 in an official release source. Check the source for access and rollout details.",
+      "sourceId": "google",
+      "sourceUrl": "https://aistudio.google.com/docs/changelog#12-15-2026",
+      "evidence": "Lyria 4 (lyria-4) generally available (GA): Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn.",
+      "firstSeenAt": "2026-12-15T17:54:00.873Z",
+      "publishedAt": "2026-12-15T17:54:00.873Z",
+      "updatedAt": "2026-12-15T17:54:00.873Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "openrouter:deepseek/deepseek-v4.1-flash-1214:listing",
       "modelKey": "deepseek:deepseekv41flash1214",
