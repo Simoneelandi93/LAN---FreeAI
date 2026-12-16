@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "7155472529433334",
+    "type": "price_change",
+    "model_id": "venice-uncensored",
+    "provider": "Moneo, NanoGPT",
+    "detected_at": "2026-12-16T19:34:42.735188+00:00",
+    "details": "Input: $0.4 -> $0.2; output: $1.8 -> $0.9",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "bda8d1ce29467b46",
+    "type": "price_change",
+    "model_id": "ByteDance/Seed-2.0-code",
+    "provider": "Deep Infra, Moneo",
+    "detected_at": "2026-12-16T19:34:42.735188+00:00",
+    "details": "Input: $0.5 -> $0.5; output: $3 -> $2.83",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "e64cb131a325f957",
     "type": "price_change",
     "model_id": "upstage/solar-mini-4-5",
