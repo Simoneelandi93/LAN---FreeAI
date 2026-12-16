@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "aa89847e9a54230d",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+    "provider": "Baseten",
+    "detected_at": "2026-12-16T15:32:30.629286+00:00",
+    "details": "$0.6 in / $2.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "433542c346910ff6",
+    "type": "new_model",
+    "model_id": "alibaba/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-16T15:32:30.629286+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c3d95ac8e89bb8d8",
+    "type": "new_model",
+    "model_id": "deepinfra/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-16T15:32:30.629286+00:00",
+    "details": "$0.2 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e31ac71a1b423de0",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-16T15:32:30.629286+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "97c9eecaa3a1de2a",
     "type": "new_model",
     "model_id": "dealignai/deepseek-v4.1-flash-1214-uncensored",
