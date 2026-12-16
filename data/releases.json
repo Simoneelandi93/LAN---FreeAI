@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:32:20.973660+00:00",
+  "generated_at": "2026-12-16T21:03:09.152353+00:00",
   "source": "https://www.aidatahub.io/models/latest",
   "releases": {
     "geminilive1": {
@@ -20,7 +20,7 @@
       "provider": "Google",
       "model_id": "gemini-live-duplex-1",
       "released_at": "2026-12-16",
-      "availability": "limited",
+      "availability": "see-source",
       "source_url": "https://aistudio.google.com/docs/changelog#12-16-2026",
       "source_id": "google",
       "summary": "Google announced Gemini Live Duplex 1 in an official release source. Check the source for access and rollout details.",

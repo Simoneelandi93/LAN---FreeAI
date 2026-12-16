@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"a6a70082d0c29e603c42df2f9756636f\"",
-  "fetched_at": "2026-12-16T20:32:20.969035+00:00",
+  "etag": "W/\"b2763e434f7d4a17fedf0816cd7b8dac\"",
+  "fetched_at": "2026-12-16T21:03:09.148480+00:00",
   "events": [
     {
       "id": "cohere:parsev51:release",
@@ -51,15 +51,15 @@
       "type": "release",
       "releasedAt": "2026-12-16",
       "listedAt": null,
-      "availability": "limited",
+      "availability": "see-source",
       "summary": "Google announced Gemini Live Duplex 1 in an official release source. Check the source for access and rollout details.",
       "sourceId": "google",
       "sourceUrl": "https://aistudio.google.com/docs/changelog#12-16-2026",
-      "evidence": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; limited Free Tier trial quotas on the Gemini API, paid API key required in Google AI Studio, tiered concurrent-session caps, not for always-on applications).",
+      "evidence": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session caps, not for always-on applications).",
       "firstSeenAt": "2026-12-16T20:09:00.717Z",
       "publishedAt": "2026-12-16T20:09:00.717Z",
-      "updatedAt": "2026-12-16T20:09:00.717Z",
-      "revision": 1,
+      "updatedAt": "2026-12-16T20:39:00.623Z",
+      "revision": 2,
       "baseline": false
     },
     {
