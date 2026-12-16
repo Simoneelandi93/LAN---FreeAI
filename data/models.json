@@ -275465,7 +275465,25 @@
     "input_price_per_m": 2.5,
     "output_price_per_m": 12.5,
     "is_free": false,
-    "source_url": "https://models.dev/providers/azure-cognitive-services/"
+    "source_url": "https://models.dev/providers/azure-cognitive-services/",
+    "litellm": {
+      "litellm_key": "azure_ai/FW-Kimi-K3.1-Pro",
+      "litellm_provider": "azure_ai",
+      "model_name": "FW-Kimi-K3.1-Pro",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "input_cost_per_token": 2.5e-06,
+      "output_cost_per_token": 1.25e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": null,
+      "mode": "chat",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "azure-cognitive-services/claude-opus-4-5",
@@ -359627,7 +359645,25 @@
     "input_price_per_m": 2.5,
     "output_price_per_m": 12.5,
     "is_free": false,
-    "source_url": "https://models.dev/providers/azure/"
+    "source_url": "https://models.dev/providers/azure/",
+    "litellm": {
+      "litellm_key": "azure_ai/FW-Kimi-K3.1-Pro",
+      "litellm_provider": "azure_ai",
+      "model_name": "FW-Kimi-K3.1-Pro",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "input_cost_per_token": 2.5e-06,
+      "output_cost_per_token": 1.25e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": null,
+      "mode": "chat",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "azure/claude-opus-4-5",
