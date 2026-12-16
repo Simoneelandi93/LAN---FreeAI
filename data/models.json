@@ -16109,22 +16109,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -22164,22 +22166,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/doubleword/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -25936,22 +25940,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/tokenharbor/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -29706,22 +29712,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode-go/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -31614,22 +31622,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/respan/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -38377,22 +38387,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/inferris/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -42343,22 +42355,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/tinfoil/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -68460,22 +68474,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/novita-ai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -74807,22 +74823,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro",
     "offer": {
@@ -98486,22 +98504,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -101256,22 +101276,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/wafer.ai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -105891,22 +105913,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/crossmodel/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -110693,22 +110717,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/tencent-tokenhub/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -119647,22 +119673,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/tencent-token-plan-intl/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -128231,22 +128259,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/empiriolabs/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -133756,22 +133786,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/lyceum/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -136137,22 +136169,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/ollama-cloud/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -138599,22 +138633,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/nebius/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -139353,22 +139389,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/proxystacks/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -155019,22 +155057,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/requesty/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro",
     "offer": {
@@ -161038,22 +161078,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/cloudcode/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -164060,22 +164102,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/orcarouter/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -172063,22 +172107,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/alibaba/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -173948,22 +173994,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/logits/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -175492,22 +175540,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/greenpt/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -176480,22 +176530,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/aigrow/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -177543,22 +177595,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/cline-pass/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -203043,22 +203097,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro",
     "offer": {
@@ -214104,22 +214160,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -217820,22 +217878,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/saygm/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -218390,22 +218450,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/primalabs/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -219296,22 +219358,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/liquid/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -219682,22 +219746,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/adzuki/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -221995,22 +222061,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/jzstoken/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -226613,22 +226681,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/cortecs/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -235316,22 +235386,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/teamorouter/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -243887,22 +243959,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/302ai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -245859,22 +245933,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/hyper/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -246319,22 +246395,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/wallaby/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -247677,22 +247755,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/steadyrouter/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -249622,22 +249702,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/volcengine-coding-plan/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -253742,22 +253824,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/cloudflare-ai-gateway/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -259827,22 +259911,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/digitalocean/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -261188,22 +261274,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/arcee/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -265825,22 +265913,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/commandcode/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -268326,22 +268416,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/neuralwatt/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -277159,22 +277251,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/prime/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -284149,22 +284243,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/nearai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -289648,22 +289744,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/ofox/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -295365,22 +295463,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -300603,22 +300703,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/merge-gateway/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -307909,22 +308011,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/berget/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -322874,22 +322978,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/edenai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -330899,22 +331005,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure-cognitive-services/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -340288,22 +340396,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/nano-gpt/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -357185,22 +357295,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/nano-gpt/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -365662,22 +365774,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/aiand/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -367790,22 +367904,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/togetherai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -368844,22 +368960,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/engy/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -371672,22 +371790,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kenari/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -379314,22 +379434,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/fastrouter/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -379844,22 +379966,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/keln/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -381777,22 +381901,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/alibaba-token-plan-cn/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -382533,22 +382659,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/verda/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -389643,22 +389771,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/scx-ai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -391009,22 +391139,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/nan/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -393312,22 +393444,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/alibaba-token-plan/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -393913,22 +394047,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kimchi/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -396112,22 +396248,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/dothoosh/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -397029,22 +397167,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/moonshotai-cn/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -398721,22 +398861,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/tencent-token-plan/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -406069,22 +406211,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/modal/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -419256,22 +419400,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/concentrate/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -426003,22 +426149,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/deepinfra/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -435670,22 +435818,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -438020,22 +438170,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/synthetic/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -442027,22 +442179,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/moonshotai/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -443114,22 +443268,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -445151,22 +445307,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -447873,22 +448031,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -448611,22 +448771,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -449029,22 +449191,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -453597,22 +453761,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -453981,22 +454147,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -455342,22 +455510,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -456284,22 +456454,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -456930,22 +457102,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -461791,22 +461965,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -472441,22 +472617,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -483435,22 +483613,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/alibaba-cn/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -483973,22 +484153,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/alibaba-cn/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -485543,22 +485725,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/baseten/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
@@ -486424,22 +486608,24 @@
     "is_free": true,
     "source_url": "https://models.dev/providers/nvidia/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro",
     "offer": {
@@ -488711,22 +488897,24 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/abliteratedllm/",
     "litellm": {
-      "litellm_key": "lyceum/moonshotai/kimi-k3.1-pro",
-      "litellm_provider": "lyceum",
-      "model_name": "moonshotai/kimi-k3.1-pro",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 65536,
+      "litellm_key": "github_copilot/kimi-k3.1-pro",
+      "litellm_provider": "github_copilot",
+      "model_name": "kimi-k3.1-pro",
+      "max_input_tokens": 917504,
+      "max_output_tokens": 131072,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://lyceum.technology/models/",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions"
+      ]
     },
     "llm_stats_id": "kimi-k3.1-pro"
   },
