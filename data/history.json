@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "b9d88cc6c4182df0",
+    "type": "new_model",
+    "model_id": "databricks-qwen35-122b-a10b",
+    "provider": "Databricks",
+    "detected_at": "2026-12-16T17:32:27.027096+00:00",
+    "details": "$0.22 in / $2.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "aa855db2707f63ca",
+    "type": "new_model",
+    "model_id": "databricks-qwen3-next-80b-a3b-instruct",
+    "provider": "Databricks",
+    "detected_at": "2026-12-16T17:32:27.027096+00:00",
+    "details": "$0.15 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d424f0d3034d4b71",
+    "type": "new_model",
+    "model_id": "deepseek-v4-1-flash-economy-261214",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-16T17:32:27.027096+00:00",
+    "details": "$0.11937 in / $0.47749 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f9e861eee9218222",
+    "type": "new_model",
+    "model_id": "deepseek-v4-1-flash-261214",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-16T17:32:27.027096+00:00",
+    "details": "$0.14922 in / $0.59686 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "411d12e62178ae05",
+    "type": "new_model",
+    "model_id": "vanchin/deepseek-v4.1-flash-1214",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-12-16T17:32:27.027096+00:00",
+    "details": "$0.299373 in / $1.197492 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "aa89847e9a54230d",
     "type": "new_model",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
