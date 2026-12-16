@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "431598502d0ef4cd",
+    "type": "price_change",
+    "model_id": "solar-mini-4-5",
+    "provider": "Upstage",
+    "detected_at": "2026-12-16T20:03:53.559975+00:00",
+    "details": "Input: $0.1 -> $0.03; output: $0.4 -> $0.12",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "8c92e4aff114c990",
+    "type": "price_change",
+    "model_id": "oathbreaker-kimi-k3.1-pro",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-12-16T20:03:53.559975+00:00",
+    "details": "Input: $4.5 -> $4.5; output: $9 -> $7",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "7155472529433334",
     "type": "price_change",
     "model_id": "venice-uncensored",
