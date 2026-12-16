@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "92b963d29aa24db8",
+    "type": "price_change",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-16T13:03:33.673927+00:00",
+    "details": "Input: $0.153 -> $0.153; output: $1.585 -> $1.589",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "b58bd9bd37f3a546",
+    "type": "price_change",
+    "model_id": "orion-plus",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-16T13:03:33.673927+00:00",
+    "details": "Input: $0.107 -> $0.107; output: $0.634 -> $0.635",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "0a8727d2c8219cdc",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-16T13:03:33.673927+00:00",
+    "details": "Input: $0.49024 -> $0.888188; output: $1.5027 -> $1.5082",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "3b361824e91b9953",
+    "type": "price_change",
+    "model_id": "moonshotai/kimi-k2.6",
+    "provider": "Abacus, CommandCode, CoreWeave, Crusoe, Deep Infra, FastRouter, GMI Cloud, Hugging Face, Inceptron, Infomaniak, IteraCompute, Kilo Gateway, NEAR AI Cloud, NanoGPT, Novita AI, Ofox, OpenRouter, Phala, Runcrate, SiliconFlow, TensorX, Thinking Machines, TokenGo, Vercel AI Gateway, ZenMux, evroc",
+    "detected_at": "2026-12-16T13:03:33.673927+00:00",
+    "details": "Input: $0.57 -> $0.65; output: $2.4 -> $3.4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "3ae8a56eb892dda0",
+    "type": "price_change",
+    "model_id": "muse-ember-1.1",
+    "provider": "Concentrate, EmpirioLabs AI, Kenari, Meta, OpenCode Go, Vivgrid",
+    "detected_at": "2026-12-16T13:03:33.673927+00:00",
+    "details": "Input: $0 -> $0.07; output: $0 -> $0.3056",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "fe2b9606833eda5e",
     "type": "price_change",
     "model_id": "meta/muse-ember-1.1",
