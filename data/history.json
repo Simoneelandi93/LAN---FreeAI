@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "47a2193263521ac4",
+    "type": "new_model",
+    "model_id": "juice/juice-1",
+    "provider": "OpenRouter",
+    "detected_at": "2026-12-16T18:04:45.381437+00:00",
+    "details": "$4 in / $22 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "82617f1989a5b619",
+    "type": "model_became_free",
+    "model_id": "qwen4-35b-a3b",
+    "provider": "AMD Token Factory (China), Alibaba, Alibaba (China), Charm Hyper, Concentrate, Cortecs, DevPass (LLM Gateway), Eden AI, EmpirioLabs AI, Powerspring, Venice AI, engy",
+    "detected_at": "2026-12-16T18:04:45.381437+00:00",
+    "details": "Was $0.0388/0.252 per 1M, now free",
+    "alerted": true
+  },
+  {
     "event_id": "b9d88cc6c4182df0",
     "type": "new_model",
     "model_id": "databricks-qwen35-122b-a10b",

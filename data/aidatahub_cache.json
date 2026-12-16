@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"2246afc0a2deab9aac31eb55c8567ecc\"",
-  "fetched_at": "2026-12-16T17:32:26.983868+00:00",
+  "etag": "W/\"65b690e3e171d532d75938f69f26062c\"",
+  "fetched_at": "2026-12-16T18:04:45.338418+00:00",
   "events": [
+    {
+      "id": "cohere:parsev51:release",
+      "modelKey": "cohere:parsev51",
+      "modelId": "parse-v5.1",
+      "name": "Cohere Parse 5.1",
+      "provider": "Cohere",
+      "type": "release",
+      "releasedAt": "2026-12-16",
+      "listedAt": null,
+      "availability": "see-source",
+      "summary": "Cohere announced Cohere Parse 5.1 in an official release source. Check the source for access and rollout details.",
+      "sourceId": "cohere",
+      "sourceUrl": "https://docs.cohere.com/v2/changelog/parse-v5-1",
+      "evidence": "We're pleased to announce the release of Parse 5.1, the latest version of Cohere's document parsing model. Parse 5.1 is a drop-in upgrade to Parse 5.0: it reads page images, from contracts and filings to scans and smartphone photos, and turns them into clean Markdown for search, RAG, and AI agents.",
+      "firstSeenAt": "2026-12-16T17:54:00.728Z",
+      "publishedAt": "2026-12-16T17:54:00.728Z",
+      "updatedAt": "2026-12-16T17:54:00.728Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "google:geminidecision2:release",
       "modelKey": "google:geminidecision2",
