@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "beb7d10552e033b7",
+    "type": "new_free_model",
+    "model_id": "scaledown/toolcall-fast:free",
+    "provider": "OpenRouter",
+    "detected_at": "2026-12-16T01:03:37.755751+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "7e8e4782a09ed24f",
+    "type": "new_free_model",
+    "model_id": "google/lyria-4",
+    "provider": "OpenRouter",
+    "detected_at": "2026-12-16T01:03:37.755751+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "96c6b50f54cba9f9",
     "type": "new_model",
     "model_id": "fugu-max-v2.0",
