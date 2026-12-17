@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "1d14deb11c493742",
+    "type": "price_change",
+    "model_id": "deepseek-4-1-flash-1017",
+    "provider": "Verda",
+    "detected_at": "2026-12-17T21:32:06.404217+00:00",
+    "details": "Input: $0.15 -> $0.3; output: $0.6 -> $1.2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "e37ef28727ac78b9",
     "type": "price_change",
     "model_id": "apertus-70b",
