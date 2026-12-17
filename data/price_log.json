@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "d521f5e9ddbe92c2",
+    "type": "price_change",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-17T12:33:43.047778+00:00",
+    "details": "Input: $0.153 -> $0.153; output: $1.589 -> $1.592",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "4100c5c63df2b302",
+    "type": "price_change",
+    "model_id": "orion-plus",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-17T12:33:43.047778+00:00",
+    "details": "Input: $0.107 -> $0.107; output: $0.635 -> $0.637",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "6ab76f88faa62dab",
     "type": "price_change",
     "model_id": "moonshotai/kimi-k3",
