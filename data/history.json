@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "4de3b827c7b1d7a6",
+    "type": "new_model",
+    "model_id": "sensenova-6.9-flash",
+    "provider": "SenseNova (China)",
+    "detected_at": "2026-12-17T18:03:17.911315+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2e3bbd49e4fed2fd",
     "type": "new_model",
     "model_id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
