@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "fbbd7182e58fb109",
+    "type": "new_model",
+    "model_id": "mistral/mistral-5-flash",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.21 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c11c5465cda67ca8",
+    "type": "new_model",
+    "model_id": "mistral/mistral-5-nano",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.105 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "92633cdf7c74bd49",
+    "type": "new_model",
+    "model_id": "mistralai/mistral-5-flash",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.105 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "652f77bdbf8331f6",
+    "type": "new_model",
+    "model_id": "mistralai/mistral-5-nano",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.0525 in / $0.15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c683db999d6a0b33",
+    "type": "new_free_model",
+    "model_id": "~recursive/flint-latest:free",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "0112dab842e500b5",
+    "type": "new_model",
+    "model_id": "scx-ai-gp/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "71daf93aa242034c",
+    "type": "new_model",
+    "model_id": "scx-ai-gp/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T19:03:01.142048+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "01fd5a84506c72bc",
     "type": "new_model",
     "model_id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
