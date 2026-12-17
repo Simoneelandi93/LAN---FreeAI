@@ -72629,7 +72629,7 @@
       "litellm_key": "global.zai.glm-5.3",
       "litellm_provider": "bedrock_converse",
       "model_name": "global.zai.glm-5.3",
-      "max_input_tokens": 1000000,
+      "max_input_tokens": 872000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 1.68e-06,
       "output_cost_per_token": 5.28e-06,
@@ -72640,7 +72640,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://aws.amazon.com/bedrock/pricing/",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html",
       "supported_endpoints": []
     },
     "llm_stats_id": "glm-5.3"
@@ -79808,7 +79808,7 @@
       "litellm_key": "us.zai.glm-5.3",
       "litellm_provider": "bedrock_converse",
       "model_name": "us.zai.glm-5.3",
-      "max_input_tokens": 1000000,
+      "max_input_tokens": 872000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 1.848e-06,
       "output_cost_per_token": 5.808e-06,
@@ -79819,7 +79819,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://aws.amazon.com/bedrock/pricing/",
+      "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-3.html",
       "supported_endpoints": []
     },
     "llm_stats_id": "glm-5.3"
