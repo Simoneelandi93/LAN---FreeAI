@@ -1,5 +1,104 @@
 [
   {
+    "event_id": "7fce87dcbc7535f6",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider": "50X, Abacus, Baseten, Chutes, Cloudflare AI Gateway, CoreWeave, Deep Infra, Doubleword, Entrim, Hugging Face, Inceptron, Keln, ModelScope, Munito AI, NEAR AI Cloud, Nebius Token Factory, Runcrate, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.051/0.24 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "a6bbd9f6bd5c49d2",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen3.8-27b",
+    "provider": "Abacus, Ambient, CommandCode, CoreWeave, Crusoe, Deep Infra, Entrim, Fortytwo, Groq, Hugging Face, Kilo Gateway, Klavo AI, Kosmik Compute, Lyceum, Merge Gateway, ModelScope, Modular, Munito AI, Munito AI (EU), NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Obscurify.ai, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, RunInfra, SOKKAN Router, SiliconFlow (China), Standard Compute, TensorX, Tenstorrent, Thinking Machines, TokenWatt, TrustedTokens, ai&, evroc, stepping stone AG",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.035/0.4 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "6b94e6a8eceaee8b",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen3.5-397b-a17b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, LLMTR, Merge Gateway, Mixlayer, ModelScope, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SOKKAN Router, SiliconFlow, Thinking Machines, TokenGo",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.172/1.032 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "d2d1c5bc44525f72",
+    "type": "new_model",
+    "model_id": "command-a-plus",
+    "provider": "Ezkielyna",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "$0.543 in / $2.715 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6fcbb09123cda8a2",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen3.5-35b-a3b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, ModelScope, NanoGPT, Novita AI, OpenRouter, OrcaRouter, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.057/0.459 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "238b70f2dad13fc8",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen3.5-27b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, ModelScope, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.086/0.688 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "75bde0c190a1d204",
+    "type": "model_became_free",
+    "model_id": "qwen/qwen3.5-122b-a10b",
+    "provider": "Kilo Gateway, Merge Gateway, Mixlayer, ModelScope, NanoGPT, Novita AI, OpenRouter, OrcaRouter, SiliconFlow, TensorX",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.115/0.917 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "a28b9be2118bb36f",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "provider": "Abacus, Baseten, Chutes, CoreWeave, Deep Infra, Doubleword, Hugging Face, Keln, ModelScope, Nebius Token Factory, SiliconFlow, ai&",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.55/2 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "96f9b4785213a56c",
+    "type": "model_became_free",
+    "model_id": "deepseek-ai/deepseek-v4.1-flash-1214",
+    "provider": "Baseten, CoreWeave, Deep Infra, Hugging Face, Keln, ModelScope, NEAR AI Cloud, Together AI, ai&",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.035/0.22 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "2e996e33cdce210b",
+    "type": "model_became_free",
+    "model_id": "Qwen/Qwen3.8-Flash-Next",
+    "provider": "Abacus, Hugging Face, ModelScope, TensorX",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "Was $0.15/0.5 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "fa45289621b924c7",
+    "type": "new_free_model",
+    "model_id": "ZhipuAI/GLM-5.2",
+    "provider": "ModelScope",
+    "detected_at": "2026-12-17T19:32:29.750108+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "fbbd7182e58fb109",
     "type": "new_model",
     "model_id": "mistral/mistral-5-flash",
