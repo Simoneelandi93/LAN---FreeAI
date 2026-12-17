@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"a77cd1a6633f55095b5560384c6745bc\"",
-  "fetched_at": "2026-12-17T08:05:20.761039+00:00",
+  "etag": "W/\"1cdebc5b298da12290d67ef77220dbb4\"",
+  "fetched_at": "2026-12-17T08:32:28.128082+00:00",
   "events": [
     {
       "id": "cohere:parsev51:release",
