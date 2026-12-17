@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "2c3726d0afbb2213",
+    "type": "price_change",
+    "model_id": "nvidia/nemotron-3.5-content-safety",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-17T17:32:33.231752+00:00",
+    "details": "Input: $0 -> $0.05; output: $0 -> $0.15",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "bc435765245f812a",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.3",
