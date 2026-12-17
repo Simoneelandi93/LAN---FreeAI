@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "01fd5a84506c72bc",
+    "type": "new_model",
+    "model_id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-17T18:32:16.804997+00:00",
+    "details": "$0.32 in / $1.28 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4de3b827c7b1d7a6",
     "type": "new_model",
     "model_id": "sensenova-6.9-flash",
