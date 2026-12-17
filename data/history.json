@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "9ccc6891cec2e392",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/minimax-m4",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-17T04:32:25.766267+00:00",
+    "details": "$0.8 in / $3.1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "33635ec37d427bf2",
     "type": "new_model",
     "model_id": "gpt-6.3-astra@eu",
