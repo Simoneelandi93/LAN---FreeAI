@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1308b620a330e16a",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+    "provider": "NEAR AI Cloud",
+    "detected_at": "2026-12-17T05:03:26.722639+00:00",
+    "details": "$0.12 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9ccc6891cec2e392",
     "type": "new_model",
     "model_id": "accounts/fireworks/models/minimax-m4",

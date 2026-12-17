@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "5553e00e0a2e8fd3",
+    "type": "price_change",
+    "model_id": "kimi-k3.1-pro-abliterated",
+    "provider": "DevPass (LLM Gateway), Kenari",
+    "detected_at": "2026-12-17T05:03:26.722639+00:00",
+    "details": "Input: $5 -> $1.67; output: $28 -> $5.56",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "d5ff26945c53d481",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
