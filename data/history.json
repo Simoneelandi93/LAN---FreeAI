@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "8e92da43570b5c96",
+    "type": "new_model",
+    "model_id": "in.anthropic.claude-haiku-5-5",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-17T14:32:27.157854+00:00",
+    "details": "$0.11 in / $0.55 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "55ddf556aa90a61a",
     "type": "model_became_free",
     "model_id": "~z-ai/glm-latest:free",
