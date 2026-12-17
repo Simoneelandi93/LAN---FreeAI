@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "12fbf6f86c11bf48",
+    "type": "new_model",
+    "model_id": "canopywave/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T01:03:37.569540+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ecc785074ed7d5cb",
+    "type": "new_model",
+    "model_id": "canopywave/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T01:03:37.569540+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "bd0bdf417e5d610e",
+    "type": "new_model",
+    "model_id": "together-ai/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T01:03:37.569540+00:00",
+    "details": "$0.24 in / $0.96 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6e30554545b87686",
+    "type": "new_model",
+    "model_id": "together-ai/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-17T01:03:37.569540+00:00",
+    "details": "$0.24 in / $0.96 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "00d1ef36c5f57322",
+    "type": "new_model",
+    "model_id": "abliteration-abliterated-model-large-flash-v2",
+    "provider": "Venice AI",
+    "detected_at": "2026-12-17T01:03:37.569540+00:00",
+    "details": "$1.25 in / $2.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "d71f9c45e8725f35",
     "type": "new_model",
     "model_id": "amazon-ergo",
