@@ -221189,6 +221189,7 @@
     "output_price_per_m": 5.2,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "ampersand-v0.1",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -261110,7 +261111,8 @@
     "input_price_per_m": 1,
     "output_price_per_m": 5.2,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "ampersand-v0.1"
   },
   {
     "id": "vercel/inception/mercury-3",
