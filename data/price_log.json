@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "e37ef28727ac78b9",
+    "type": "price_change",
+    "model_id": "apertus-70b",
+    "provider": "Regolo AI",
+    "detected_at": "2026-12-17T20:03:32.090156+00:00",
+    "details": "Input: $0.46 -> $1.08; output: $2.42 -> $3.68",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "5ffdab20f641381d",
+    "type": "price_change",
+    "model_id": "mistral-small-4-119b",
+    "provider": "Regolo AI",
+    "detected_at": "2026-12-17T20:03:32.090156+00:00",
+    "details": "Input: $0.56075 -> $0.22; output: $2.35515 -> $0.76",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "2d4bd8454525292f",
+    "type": "price_change",
+    "model_id": "qwen3.5-122b",
+    "provider": "Regolo AI",
+    "detected_at": "2026-12-17T20:03:32.090156+00:00",
+    "details": "Input: $1.1215 -> $0.65; output: $4.7103 -> $3.68",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "1813dc599fca197f",
+    "type": "price_change",
+    "model_id": "brick-v1-beta",
+    "provider": "Regolo AI",
+    "detected_at": "2026-12-17T20:03:32.090156+00:00",
+    "details": "Input: $0 -> $0.11; output: $0 -> $0.22",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "b0d8cd9aca1bb156",
     "type": "price_change",
     "model_id": "gemini-4-hydrogen",

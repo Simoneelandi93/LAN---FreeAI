@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "8c1bef3e52360cec",
+    "type": "new_free_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-free",
+    "provider": "OrcaRouter",
+    "detected_at": "2026-12-17T20:03:32.090156+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "7fce87dcbc7535f6",
     "type": "model_became_free",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
