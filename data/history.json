@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "55ddf556aa90a61a",
+    "type": "model_became_free",
+    "model_id": "~z-ai/glm-latest:free",
+    "provider": "Kilo Gateway",
+    "detected_at": "2026-12-17T13:03:10.690780+00:00",
+    "details": "Was $1.4/4.4 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "0dadee850cea3180",
+    "type": "new_model",
+    "model_id": "perplexity/hydra-1-flash",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-17T13:03:10.690780+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "1308b620a330e16a",
     "type": "new_model",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
