@@ -300646,7 +300646,25 @@
     "input_price_per_m": 0.21,
     "output_price_per_m": 0.6,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-flash",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-flash",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 2.1e-07,
+      "output_cost_per_token": 6e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-flash",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "vercel/mistral/mistral-large-3",
@@ -300860,7 +300878,25 @@
     "input_price_per_m": 0.105,
     "output_price_per_m": 0.3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-nano",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-nano",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 1.05e-07,
+      "output_cost_per_token": 3e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-nano",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "vercel/mistral/codestral",
@@ -360139,6 +360175,24 @@
     "output_price_per_m": 0.6,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-flash",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-flash",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 2.1e-07,
+      "output_cost_per_token": 6e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-flash",
+      "supported_endpoints": []
+    },
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -360496,6 +360550,24 @@
     "output_price_per_m": 0.3,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-nano",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-nano",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 1.05e-07,
+      "output_cost_per_token": 3e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-nano",
+      "supported_endpoints": []
+    },
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -446475,7 +446547,25 @@
     "input_price_per_m": 0.105,
     "output_price_per_m": 0.3,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-flash",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-flash",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 2.1e-07,
+      "output_cost_per_token": 6e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-flash",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "openrouter/mistralai/mistral-large-4-0",
@@ -446654,7 +446744,25 @@
     "input_price_per_m": 0.0525,
     "output_price_per_m": 0.15,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "litellm": {
+      "litellm_key": "mistral/mistral-5-nano",
+      "litellm_provider": "mistral",
+      "model_name": "mistral-5-nano",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 256000,
+      "input_cost_per_token": 1.05e-07,
+      "output_cost_per_token": 3e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.mistral.ai/models/mistral-5-nano",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "openrouter/mistralai/voxtral-small-24b-2507",
