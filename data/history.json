@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "9a1fc205cec649c1",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-18T06:38:09.134247+00:00",
+    "details": "$0.6 in / $1.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f9c6199049697f9b",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-fast",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-18T06:38:09.134247+00:00",
+    "details": "$0.5 in / $2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a28de5e34d4e2eeb",
+    "type": "new_model",
+    "model_id": "deepinfra/mistral-nemo",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-18T06:38:09.134247+00:00",
+    "details": "$0.029 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "eee16975dd968b63",
+    "type": "new_model",
+    "model_id": "reka-ai/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-18T06:38:09.134247+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "686376226fbb619b",
+    "type": "new_model",
+    "model_id": "reka-ai/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-18T06:38:09.134247+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9d9381a416999c47",
     "type": "new_model",
     "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
