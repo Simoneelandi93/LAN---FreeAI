@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "46d2568b91fc3911",
+    "type": "price_change",
+    "model_id": "greenpt/deepseek-v4.1-flash",
+    "provider": "Inference Cooperative",
+    "detected_at": "2026-12-18T19:32:37.883415+00:00",
+    "details": "Input: $0.22 -> $0.364; output: $1.1 -> $1.434",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "4159e2d478f5c115",
+    "type": "price_change",
+    "model_id": "greenpt/glm-5.3",
+    "provider": "Inference Cooperative",
+    "detected_at": "2026-12-18T19:32:37.883415+00:00",
+    "details": "Input: $1.1 -> $1.177; output: $4.4 -> $4.71",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "2d736047dd9634b9",
+    "type": "price_change",
+    "model_id": "greenpt/glm-5.3-flash",
+    "provider": "Inference Cooperative",
+    "detected_at": "2026-12-18T19:32:37.883415+00:00",
+    "details": "Input: $0.11 -> $0.118; output: $0.44 -> $0.471",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "ab6d976f3196c2ba",
     "type": "price_change",
     "model_id": "~deepseek/deepseek-flash-latest",
