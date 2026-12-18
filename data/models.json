@@ -5107,25 +5107,23 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/edenai/",
     "litellm": {
-      "litellm_key": "vertex_ai/gemini-helium",
-      "litellm_provider": "vertex_ai",
+      "litellm_key": "github_copilot/gemini-helium",
+      "litellm_provider": "github_copilot",
       "model_name": "gemini-helium",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_input_tokens": 200000,
+      "max_output_tokens": 65536,
       "input_cost_per_token": 1.5e-06,
       "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
       "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/completions",
-        "/v1/batch"
+        "/v1/chat/completions"
       ]
     }
   },
@@ -68810,25 +68808,23 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "vertex_ai/gemini-helium",
-      "litellm_provider": "vertex_ai",
+      "litellm_key": "github_copilot/gemini-helium",
+      "litellm_provider": "github_copilot",
       "model_name": "gemini-helium",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_input_tokens": 200000,
+      "max_output_tokens": 65536,
       "input_cost_per_token": 1.5e-06,
       "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
       "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/completions",
-        "/v1/batch"
+        "/v1/chat/completions"
       ]
     }
   },
@@ -146475,25 +146471,23 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/google/",
     "litellm": {
-      "litellm_key": "vertex_ai/gemini-helium",
-      "litellm_provider": "vertex_ai",
+      "litellm_key": "github_copilot/gemini-helium",
+      "litellm_provider": "github_copilot",
       "model_name": "gemini-helium",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_input_tokens": 200000,
+      "max_output_tokens": 65536,
       "input_cost_per_token": 1.5e-06,
       "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
       "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/completions",
-        "/v1/batch"
+        "/v1/chat/completions"
       ]
     }
   },
@@ -270846,25 +270840,23 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
     "litellm": {
-      "litellm_key": "vertex_ai/gemini-helium",
-      "litellm_provider": "vertex_ai",
+      "litellm_key": "github_copilot/gemini-helium",
+      "litellm_provider": "github_copilot",
       "model_name": "gemini-helium",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_input_tokens": 200000,
+      "max_output_tokens": 65536,
       "input_cost_per_token": 1.5e-06,
       "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
       "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/completions",
-        "/v1/batch"
+        "/v1/chat/completions"
       ]
     },
     "offer": {
@@ -296462,25 +296454,23 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "vertex_ai/gemini-helium",
-      "litellm_provider": "vertex_ai",
+      "litellm_key": "github_copilot/gemini-helium",
+      "litellm_provider": "github_copilot",
       "model_name": "gemini-helium",
-      "max_input_tokens": 1048576,
-      "max_output_tokens": 1048576,
+      "max_input_tokens": 200000,
+      "max_output_tokens": 65536,
       "input_cost_per_token": 1.5e-06,
       "output_cost_per_token": 7.5e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
-      "supports_response_schema": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
+      "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+      "source": "https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing",
       "supported_endpoints": [
-        "/v1/chat/completions",
-        "/v1/completions",
-        "/v1/batch"
+        "/v1/chat/completions"
       ]
     }
   },
