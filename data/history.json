@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "e4edf3ea2f21d1ee",
+    "type": "new_model",
+    "model_id": "heabsy/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-18T12:34:40.608449+00:00",
+    "details": "$0.3 in / $0.99 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9a1fc205cec649c1",
     "type": "new_model",
     "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
