@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "a6628b10f0468efd",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "provider": "Ambient, CoreWeave, Deep Infra, Hugging Face, Kilo Gateway, Klavo AI, Mallard AI, Merge Gateway, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SiliconFlow, SiliconFlow (China), Thinking Machines, evroc",
+    "detected_at": "2026-12-18T01:03:11.617020+00:00",
+    "details": "Input: $0.05 -> $0.05; output: $0.375 -> $0.7",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "a27d1583d6365bf3",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-18T01:03:11.617020+00:00",
+    "details": "Input: $0.0425 -> $0.042; output: $0.0625 -> $0.062",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "0d6557e5cbaa484d",
+    "type": "price_change",
+    "model_id": "radixark/daisyrose-27b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, NanoGPT, OpenRouter",
+    "detected_at": "2026-12-18T01:03:11.617020+00:00",
+    "details": "Input: $0.15 -> $0.2; output: $1.875 -> $2.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "1d14deb11c493742",
     "type": "price_change",
     "model_id": "deepseek-4-1-flash-1017",
