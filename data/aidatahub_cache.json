@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"014952052d9eec6c6702cf21e07dbe6c\"",
-  "fetched_at": "2026-12-18T17:32:30.388672+00:00",
+  "etag": "W/\"34a28a3e59e105dfae05122675af3aac\"",
+  "fetched_at": "2026-12-18T18:04:14.156064+00:00",
   "events": [
     {
       "id": "openrouter:google/gemini-helium:listing",
@@ -59,6 +59,26 @@
       "firstSeenAt": "2026-12-17T16:09:00.761Z",
       "publishedAt": "2026-12-17T16:09:00.761Z",
       "updatedAt": "2026-12-17T16:09:00.761Z",
+      "revision": 1,
+      "baseline": false
+    },
+    {
+      "id": "openrouter:nex-agi/nex-ic:listing",
+      "modelKey": "nex-agi:nexic",
+      "modelId": "nex-ic",
+      "name": "Nex-IC",
+      "provider": "Nex AGI",
+      "type": "listing",
+      "releasedAt": null,
+      "listedAt": "2026-12-17",
+      "availability": "openrouter",
+      "summary": "Listed on OpenRouter. This catalog listing does not establish the original release date.",
+      "sourceId": "openrouter",
+      "sourceUrl": "https://openrouter.ai/nex-agi/nex-ic",
+      "evidence": "OpenRouter model ID: nex-agi/nex-ic",
+      "firstSeenAt": "2026-12-18T17:39:00.693Z",
+      "publishedAt": "2026-12-18T17:39:00.693Z",
+      "updatedAt": "2026-12-18T17:39:00.693Z",
       "revision": 1,
       "baseline": false
     },
