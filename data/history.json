@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "ea405922f7240672",
+    "type": "new_model",
+    "model_id": "oathbreaker-deepseek-v4.1-flash-1214",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-12-18T20:03:21.599361+00:00",
+    "details": "$0.4 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "cd777be7e26e6840",
     "type": "new_model",
     "model_id": "greenpt/kimi-k3.1-pro",
