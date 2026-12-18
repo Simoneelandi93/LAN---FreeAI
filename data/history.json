@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "4268398e08f4c7eb",
+    "type": "new_model",
+    "model_id": "abacusai/Smaug-Flash",
+    "provider": "Abacus",
+    "detected_at": "2026-12-18T15:32:19.556976+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d3b8cc65660b3fa5",
+    "type": "new_model",
+    "model_id": "doubao-seed-character-251128",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-18T15:32:19.556976+00:00",
+    "details": "$0.11917 in / $0.29793 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "95d5c700266689ac",
+    "type": "new_model",
+    "model_id": "coze-2-2-turbo-261215",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-18T15:32:19.556976+00:00",
+    "details": "$0.44689 in / $2.23446 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "e4edf3ea2f21d1ee",
     "type": "new_model",
     "model_id": "heabsy/deepseek-v4.1-flash-1214-uncensored",

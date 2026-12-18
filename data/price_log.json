@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "84f1bc279096f42b",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+    "provider": "Baseten, Together AI",
+    "detected_at": "2026-12-18T15:32:19.556976+00:00",
+    "details": "Input: $0.5 -> $0.48; output: $2 -> $1.92",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "e6f4a69b53617f71",
     "type": "price_change",
     "model_id": "openai/gpt-6-sol",
