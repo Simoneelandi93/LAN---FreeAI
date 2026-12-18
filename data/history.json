@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "3870ff9e8fbc8275",
+    "type": "new_model",
+    "model_id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-18T17:32:30.443075+00:00",
+    "details": "$0.0525 in / $0.15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f68fb961581cbf9a",
+    "type": "new_model",
+    "model_id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-18T17:32:30.443075+00:00",
+    "details": "$0.105 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "466c5e59cc8351e5",
+    "type": "new_model",
+    "model_id": "stepaudio-3-chat",
+    "provider": "StepFun (China), StepFun (Global)",
+    "detected_at": "2026-12-18T17:32:30.443075+00:00",
+    "details": "$0.4022 in / $3.2772 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4268398e08f4c7eb",
     "type": "new_model",
     "model_id": "abacusai/Smaug-Flash",
