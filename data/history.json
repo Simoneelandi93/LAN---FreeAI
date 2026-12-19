@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "cd6eab251b865b0d",
+    "type": "new_model",
+    "model_id": "orion-plus-27.1",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-19T16:32:30.827585+00:00",
+    "details": "$0.057 in / $0.345 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0493a33bbc802fe3",
     "type": "new_model",
     "model_id": "moonshotai/kimi-k3.1-pro-abliterated",
