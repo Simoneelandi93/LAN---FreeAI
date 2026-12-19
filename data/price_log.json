@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "7cfa41fd9e072af5",
+    "type": "price_change",
+    "model_id": "google/gemma-3-4b-it",
+    "provider": "AI/ML API, Amazon Bedrock, Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, OpenRouter",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $0.04 -> $0.04; output: $0.05 -> $0.08",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "68967a76876bb596",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, Vercel AI Gateway",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $0.12 -> $0.034; output: $0.48 -> $0.48",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "7c5a4365410bb60b",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $0.15 -> $0.034; output: $0.6 -> $0.6",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "789fdcf6660a66a1",
+    "type": "price_change",
+    "model_id": "abliterated-model-large",
+    "provider": "abliteration.ai",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $5 -> $3; output: $5 -> $5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "ff0ed8b708062629",
+    "type": "price_change",
+    "model_id": "abliterated-model",
+    "provider": "abliteration.ai",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $3 -> $1; output: $3 -> $3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "87587ed512214be4",
+    "type": "price_change",
+    "model_id": "abliterated-model-large-v2",
+    "provider": "abliteration.ai",
+    "detected_at": "2026-12-19T18:31:59.000816+00:00",
+    "details": "Input: $5 -> $3; output: $5 -> $5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "0dc9b90d04d9a896",
     "type": "price_change",
     "model_id": "qwen2.5-vl-72b-instruct",
