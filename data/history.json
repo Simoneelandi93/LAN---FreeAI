@@ -1,5 +1,113 @@
 [
   {
+    "event_id": "e069b41f263d162b",
+    "type": "new_model",
+    "model_id": "xiaomi/xiaomi-ocr-0",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9ddfebaff6fe996e",
+    "type": "new_model",
+    "model_id": "ath-maas/ovisocr3",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9af46479beced683",
+    "type": "new_model",
+    "model_id": "phala/qwen4-35b-a3b-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3308fa40e7d39856",
+    "type": "new_model",
+    "model_id": "phala/kimi-k3.1-pro-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "70e7f7b35e6ede20",
+    "type": "new_model",
+    "model_id": "phala/glm-5.3-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a9a07d397a536307",
+    "type": "new_model",
+    "model_id": "phala/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1a9d4d90c34c73d1",
+    "type": "new_model",
+    "model_id": "phala/qwen3.8-27b-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.3 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "70cdad260087ac2b",
+    "type": "new_model",
+    "model_id": "phala/gemma-4-26b-a4b-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.15 in / $0.7 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5d55448e0737a697",
+    "type": "new_model",
+    "model_id": "phala/deepseek-v4.1-flash-1017-uncensored",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "83c1e3e758d8d811",
+    "type": "new_model",
+    "model_id": "paddlepaddle/paddleocr-vl-1.6",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.02 in / $0.02 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a5fe3812a1b4ad50",
+    "type": "new_model",
+    "model_id": "z-ai/glm-ocr",
+    "provider": "Phala",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2134ef3ea2ca40f0",
+    "type": "new_model",
+    "model_id": "MiniMaxAI/MiniMax-M4",
+    "provider": "Abacus",
+    "detected_at": "2026-12-19T04:32:35.747961+00:00",
+    "details": "$0.8 in / $3.1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "b64af1b34398b175",
     "type": "new_model",
     "model_id": "google-ai-studio/gemini-helium",
