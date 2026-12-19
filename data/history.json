@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "0493a33bbc802fe3",
+    "type": "new_model",
+    "model_id": "moonshotai/kimi-k3.1-pro-abliterated",
+    "provider": "NEAR AI Cloud",
+    "detected_at": "2026-12-19T15:32:18.408799+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e0a5b14cce13398a",
+    "type": "new_model",
+    "model_id": "sn120/SN120-I-9B-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-19T15:32:18.408799+00:00",
+    "details": "$0.0306 in / $0.1223 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "bd0b31403c677773",
     "type": "new_model",
     "model_id": "meta/muse-glimmer-1.5",
