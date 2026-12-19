@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "4f655801815cf87d",
+    "type": "price_change",
+    "model_id": "glm-5.3-fast",
+    "provider": "AbliteratedLLM, DevPass (LLM Gateway), OpenCode, Token Harbor, Wally",
+    "detected_at": "2026-12-19T06:04:53.551806+00:00",
+    "details": "Input: $1.4 -> $1.12; output: $4.4 -> $3.52",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "23427f806580f6c5",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",

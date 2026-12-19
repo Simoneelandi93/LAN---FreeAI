@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "6aa3b72d730d7e10",
+    "type": "new_model",
+    "model_id": "kimi-k3.1-pro-fast",
+    "provider": "OpenCode",
+    "detected_at": "2026-12-19T06:04:53.551806+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "e069b41f263d162b",
     "type": "new_model",
     "model_id": "xiaomi/xiaomi-ocr-0",
