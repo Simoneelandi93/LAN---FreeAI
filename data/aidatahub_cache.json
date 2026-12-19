@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"5dbc40740a154beaecd2c830bad08892\"",
-  "fetched_at": "2026-12-19T08:04:13.894659+00:00",
+  "etag": "W/\"8670978680eec0e05a8e577ae967079c\"",
+  "fetched_at": "2026-12-19T08:32:06.639307+00:00",
   "events": [
     {
       "id": "openrouter:prime-intellect/intellect-4:listing",
@@ -39,6 +39,26 @@
       "firstSeenAt": "2026-12-18T16:54:00.725Z",
       "publishedAt": "2026-12-18T16:54:00.725Z",
       "updatedAt": "2026-12-18T16:54:00.725Z",
+      "revision": 1,
+      "baseline": false
+    },
+    {
+      "id": "openrouter:meta/muse-glimmer-1.5:listing",
+      "modelKey": "meta:museglimmer15",
+      "modelId": "muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "type": "listing",
+      "releasedAt": null,
+      "listedAt": "2026-12-18",
+      "availability": "openrouter",
+      "summary": "Listed on OpenRouter. This catalog listing does not establish the original release date.",
+      "sourceId": "openrouter",
+      "sourceUrl": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "evidence": "OpenRouter model ID: meta/muse-glimmer-1.5",
+      "firstSeenAt": "2026-12-19T08:09:00.491Z",
+      "publishedAt": "2026-12-19T08:09:00.491Z",
+      "updatedAt": "2026-12-19T08:09:00.491Z",
       "revision": 1,
       "baseline": false
     },
