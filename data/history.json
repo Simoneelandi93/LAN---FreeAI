@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "99b411ff161257c3",
+    "type": "new_model",
+    "model_id": "prime-intellect/intellect-4",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter",
+    "detected_at": "2026-12-19T07:03:42.012823+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "589165056a82d62b",
+    "type": "new_free_model",
+    "model_id": "prime-intellect/intellect-4:free",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-19T07:03:42.012823+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "71cf0cc087637b9b",
+    "type": "new_model",
+    "model_id": "google-vertex/gemini-helium",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-19T07:03:42.012823+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0eff73990de62002",
+    "type": "new_model",
+    "model_id": "TEE/kimi-k3.1-pro-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-19T07:03:42.012823+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "6aa3b72d730d7e10",
     "type": "new_model",
     "model_id": "kimi-k3.1-pro-fast",
