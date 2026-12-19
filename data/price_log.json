@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "4b50a349a51393ab",
+    "type": "price_change",
+    "model_id": "gemini-2.5-pro",
+    "provider": "302.AI, AIHubMix, Auriko, Cortecs, FrogBot, Google, Helicone, Modelis",
+    "detected_at": "2026-12-19T14:32:25.479136+00:00",
+    "details": "Input: $0.75 -> $1.25; output: $3.75 -> $7.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "73627d97710cb435",
+    "type": "price_change",
+    "model_id": "gemini-flash-latest",
+    "provider": "Eden AI, Google",
+    "detected_at": "2026-12-19T14:32:25.479136+00:00",
+    "details": "Input: $0.75 -> $1.5; output: $3.75 -> $7.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "7b16c86095c0e4df",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash",
