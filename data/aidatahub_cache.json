@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"838bcd7ba493368f0d33e47bf3df38a3\"",
-  "fetched_at": "2026-12-19T01:03:31.464651+00:00",
+  "etag": "W/\"b5ca875b021f7fdeba1a36d7e1209cdd\"",
+  "fetched_at": "2026-12-19T01:32:57.272275+00:00",
   "events": [
     {
       "id": "openrouter:google/gemini-helium:listing",
@@ -755,11 +755,11 @@
       "summary": "Google announced Gemini 4 Neon in an official release source. Check the source for access and rollout details.",
       "sourceId": "google",
       "sourceUrl": "https://aistudio.google.com/docs/changelog#11-18-2026",
-      "evidence": "Gemini 4 Neon (gemini-4-neon) generally available (GA): Released Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
+      "evidence": "Gemini Neon (gemini-4-neon) generally available (GA): Released Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.",
       "firstSeenAt": "2026-11-29T16:57:41.783Z",
       "publishedAt": "2026-11-29T16:57:41.783Z",
-      "updatedAt": "2026-11-29T16:57:41.783Z",
-      "revision": 1,
+      "updatedAt": "2026-12-19T01:24:00.875Z",
+      "revision": 2,
       "baseline": false
     },
     {
@@ -935,11 +935,11 @@
       "summary": "Google announced Gemini 4 Hydrogen in an official release source. Check the source for access and rollout details.",
       "sourceId": "google",
       "sourceUrl": "https://aistudio.google.com/docs/changelog#11-12-2026",
-      "evidence": "Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA): Released Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows.",
+      "evidence": "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA): Released Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows.",
       "firstSeenAt": "2026-11-29T16:57:41.783Z",
       "publishedAt": "2026-11-29T16:57:41.783Z",
-      "updatedAt": "2026-11-29T16:57:41.783Z",
-      "revision": 1,
+      "updatedAt": "2026-12-19T01:24:00.875Z",
+      "revision": 2,
       "baseline": false
     },
     {
@@ -995,11 +995,11 @@
       "summary": "Google announced Gemini 4 Carbon in an official release source. Check the source for access and rollout details.",
       "sourceId": "google",
       "sourceUrl": "https://aistudio.google.com/docs/changelog#11-10-2026",
-      "evidence": "Gemini 4 Carbon (gemini-4-carbon) generally available (GA): Released Gemini 4 Carbon (gemini-4-carbon), our most capable reasoning model built for sustained agentic coding, multimodal knowledge work, scientific reasoning, and cybersecurity defense, available at introductory pricing of $2.00 per 1M input tokens and $10.00 per 1M output tokens through November 30, 2026.",
+      "evidence": "Gemini Carbon (gemini-4-carbon) generally available (GA): Released Gemini Carbon (gemini-4-carbon), our most capable reasoning model built for sustained agentic coding, multimodal knowledge work, scientific reasoning, and cybersecurity defense, available at introductory pricing of $2.00 per 1M input tokens and $10.00 per 1M output tokens through November 30, 2026.",
       "firstSeenAt": "2026-11-29T16:57:41.783Z",
       "publishedAt": "2026-11-29T16:57:41.783Z",
-      "updatedAt": "2026-11-29T16:57:41.783Z",
-      "revision": 1,
+      "updatedAt": "2026-12-19T01:24:00.875Z",
+      "revision": 2,
       "baseline": false
     },
     {
