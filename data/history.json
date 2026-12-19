@@ -1,5 +1,194 @@
 [
   {
+    "event_id": "8388012949196b47",
+    "type": "new_model",
+    "model_id": "infer/gpt-6.2-astra:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.95 in / $3.54 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f5ecc2e286363ea9",
+    "type": "new_model",
+    "model_id": "infer/grok-4.5:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.44 in / $1.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "4c659520f0d03d04",
+    "type": "new_model",
+    "model_id": "infer/grok-4.6:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.44 in / $1.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c9094653aa2cabf5",
+    "type": "new_model",
+    "model_id": "infer/gpt-6.2-sol:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.24 in / $0.89 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "db5029f9e460a627",
+    "type": "new_model",
+    "model_id": "infer/gpt-5.6-sol:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.59 in / $2.65 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "75bf327b3559c575",
+    "type": "new_model",
+    "model_id": "infer/gpt-6-sol:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.24 in / $0.89 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "75441c87031b1824",
+    "type": "new_model",
+    "model_id": "infer/gpt-6.3-astra:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.95 in / $3.54 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9784345f3e5a5051",
+    "type": "new_model",
+    "model_id": "infer/gemini-4-carbon:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$1.18 in / $5.89 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ba97d1c691720328",
+    "type": "new_model",
+    "model_id": "infer/gpt-5.6-terra:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.24 in / $1.06 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "450b2c4442e033e7",
+    "type": "new_model",
+    "model_id": "infer/claude-fable-5-2:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$3.93 in / $19.62 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f7527d584b2353c9",
+    "type": "new_model",
+    "model_id": "infer/gemini-4-hydrogen:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.45 in / $2.21 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "dc1c3a85bbe64bc6",
+    "type": "new_model",
+    "model_id": "infer/gpt-6.1-terra:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.12 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6f007a580c67e1f4",
+    "type": "new_model",
+    "model_id": "infer/claude-fable-5:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$4.91 in / $24.53 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "08fc32c3d1453a7f",
+    "type": "new_model",
+    "model_id": "infer/gpt-5.5:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.3 in / $1.77 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "32a15fec282ea322",
+    "type": "new_model",
+    "model_id": "infer/gemini-3.5-flash-lite:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.09 in / $0.74 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fadaec868ea48d50",
+    "type": "new_model",
+    "model_id": "infer/gpt-6-luna:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.03 in / $0.12 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c70168fe9eb249dd",
+    "type": "new_model",
+    "model_id": "infer/gemini-4-neon:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.89 in / $4.42 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ab121571fbcb8b76",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3-Flash-Uncensored",
+    "provider": "Entrim",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.2 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "26ed54ffa2d24eec",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3-Uncensored",
+    "provider": "Entrim",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$1 in / $2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e4736d6fbb734d58",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored",
+    "provider": "Entrim",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f098ed2b4788a882",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored",
+    "provider": "Entrim",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "d19403b207188c16",
     "type": "new_model",
     "model_id": "alibaba/glm-5.4",

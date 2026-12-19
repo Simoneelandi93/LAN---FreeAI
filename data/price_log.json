@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "339323651b1aee0c",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-chat",
+    "provider": "AI/ML API, AnyAPI, Kilo Gateway, OpenRouter, OrcaRouter",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "Input: $0.22 -> $0.15; output: $0.66 -> $0.6",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "26ed8eda82d876da",
+    "type": "price_change",
+    "model_id": "infer/gpt-5.6-sol:official",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-19T19:32:33.580276+00:00",
+    "details": "Input: $5 -> $6.25; output: $25 -> $37.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "7cfa41fd9e072af5",
     "type": "price_change",
     "model_id": "google/gemma-3-4b-it",
