@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "bd0b31403c677773",
+    "type": "new_model",
+    "model_id": "meta/muse-glimmer-1.5",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "99b411ff161257c3",
     "type": "new_model",
     "model_id": "prime-intellect/intellect-4",

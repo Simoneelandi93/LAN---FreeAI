@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "7b16c86095c0e4df",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "provider": "AI/ML API, Arcee, CommandCode, CrossModel, IteraCompute, Kilo Gateway, Klavo AI, Logits, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Pareto Inference, SparrowCodes, Standard Compute, TensorX, Tokenify, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "Input: $0.0387 -> $0.05; output: $0.27 -> $0.27",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "701e82cc6a10b98b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, Vercel AI Gateway",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "Input: $0.034 -> $0.12; output: $0.48 -> $0.48",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "8ffad04b081fff34",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "Input: $0.053 -> $0.052; output: $0.077 -> $0.076",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "db30a42df92ce845",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "Input: $0.0387 -> $0.08; output: $0.4 -> $0.45",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "fe6f70a32bb8af85",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-19T12:32:26.904679+00:00",
+    "details": "Input: $0.034 -> $0.15; output: $0.75 -> $0.6",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "ecd4e0add6ee1731",
     "type": "price_change",
     "model_id": "z-ai/glm-5",
