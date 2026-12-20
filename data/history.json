@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "904afe4f40bbcbd3",
+    "type": "new_model",
+    "model_id": "qwen/qwen2.5-coder-0.5b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.0422 in / $0.0844 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9b9f47136512b8c3",
+    "type": "new_model",
+    "model_id": "mistralai/mistral-7b-instruct-v0.3",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.422 in / $0.844 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "226946733f9caadd",
+    "type": "new_model",
+    "model_id": "mistralai/devstral-small-2507",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.7385 in / $1.2238 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c226787b4166b0b5",
+    "type": "new_model",
+    "model_id": "stepfun/step-3.5-flash-2603",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.1055 in / $0.3165 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0ca074b9a68e2cb0",
+    "type": "new_model",
+    "model_id": "nousresearch/hermes-3-llama-3.1-70b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$3.0384 in / $3.0384 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "7d02b06bd3bcf192",
+    "type": "new_model",
+    "model_id": "meta-llama/llama-3.2-3b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.15825 in / $0.633 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "221de61d4899cbc7",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v3-0324",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-20T22:05:58.175194+00:00",
+    "details": "$0.30595 in / $1.2027 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "c313077e7eedc458",
     "type": "new_model",
     "model_id": "deepseek-v4.1-flash-1214-uncensored",
