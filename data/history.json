@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "f2659175cd2f5ae3",
+    "type": "new_model",
+    "model_id": "muse-glimmer-1.5",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6b8cbe2bcadc6d59",
+    "type": "new_model",
+    "model_id": "fireworks/minimax-m4",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "$0.8 in / $3.1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b41df39ebbdb5d1e",
+    "type": "new_model",
+    "model_id": "azure/gpt-6.3-astra",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "510d9ca11eb5cc93",
+    "type": "new_model",
+    "model_id": "deepinfra/muse-glimmer-1.5",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "81309245bbd04c9a",
+    "type": "new_model",
+    "model_id": "abliteration-ai/abliterated-model-large-flash-v2",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "$1 in / $2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "372736fcb7a5bec7",
     "type": "new_model",
     "model_id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",

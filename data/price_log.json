@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "1c23d7591c397664",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.3-flash-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.2 -> $0.1568; output: $0.8 -> $0.5225",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "97f63b3e86cbb8e7",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.33 -> $0.3135; output: $1.32 -> $1.254",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "29cc1fc4c3890e5b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017-uncensored:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.33 -> $0.3135; output: $1.32 -> $1.254",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "5660a5910dab102a",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.33 -> $0.3135; output: $1.32 -> $1.254",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "6dd46ab66d2bdeca",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.15 -> $0.1425; output: $0.6 -> $0.57",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "aa83f793e2065c62",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-uncensored:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-20T07:03:08.546628+00:00",
+    "details": "Input: $0.33 -> $0.3135; output: $1.32 -> $1.254",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "f50daed0c5bc6a68",
     "type": "price_change",
     "model_id": "qwen/qwen3.5-9b",
