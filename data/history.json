@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "46156f6a451ea31d",
+    "type": "new_model",
+    "model_id": "regolo/gemma4-31b",
+    "provider": "Inference Cooperative",
+    "detected_at": "2026-12-20T18:03:49.000313+00:00",
+    "details": "$0.428 in / $0.642 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "571e64f9cd8a1f91",
+    "type": "new_model",
+    "model_id": "regolo/mistral-small-4-119b",
+    "provider": "Inference Cooperative",
+    "detected_at": "2026-12-20T18:03:49.000313+00:00",
+    "details": "$0.214 in / $0.749 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "67993e8713cfcff6",
+    "type": "new_model",
+    "model_id": "system.ai.gpt-6-3-astra",
+    "provider": "Databricks",
+    "detected_at": "2026-12-20T18:03:49.000313+00:00",
+    "details": "$8 in / $40 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "adeb0637146f988a",
+    "type": "new_model",
+    "model_id": "databricks-deepseek-v4-1-flash-1214-fast",
+    "provider": "Databricks",
+    "detected_at": "2026-12-20T18:03:49.000313+00:00",
+    "details": "$0.5 in / $2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3a04c58039382a40",
+    "type": "new_model",
+    "model_id": "databricks-deepseek-v4-1-flash-1214",
+    "provider": "Databricks",
+    "detected_at": "2026-12-20T18:03:49.000313+00:00",
+    "details": "$0.25 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "520cdfd0ddb77757",
     "type": "new_model",
     "model_id": "cerebras/inkling-2-small",
