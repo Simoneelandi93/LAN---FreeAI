@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "5244f0b7e16b4f4a",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.1:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-20T18:32:36.236574+00:00",
+    "details": "Input: $0.94 -> $1.25; output: $2.95 -> $4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9a4440b77bcc9302",
+    "type": "price_change",
+    "model_id": "z-ai/glm-5.1",
+    "provider": "CrossModel, Crusoe, FastRouter, Impossibl, Kilo Gateway, LLM Gateway, Merge Gateway, NanoGPT, Ofox, OpenRouter, OrcaRouter, Phala, TensorX, TokenGo, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-20T18:32:36.236574+00:00",
+    "details": "Input: $0.8781 -> $0.8781; output: $2.95 -> $3.036",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "66677b74e1ea203d",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.1-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-20T18:32:36.236574+00:00",
+    "details": "Input: $0.94 -> $1.25; output: $2.95 -> $4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "44b28a596b68c883",
     "type": "price_change",
     "model_id": "Qwen/Qwen3-Embedding-4B",
