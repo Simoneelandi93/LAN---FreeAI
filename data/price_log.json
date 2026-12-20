@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "f50daed0c5bc6a68",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-20T01:03:23.717054+00:00",
+    "details": "Input: $0.052 -> $0.06; output: $0.076 -> $0.088",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "48de5a89387f0401",
+    "type": "price_change",
+    "model_id": "google/gemma-3-4b-it",
+    "provider": "AI/ML API, Amazon Bedrock, Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, OpenRouter",
+    "detected_at": "2026-12-20T01:03:23.717054+00:00",
+    "details": "Input: $0.04 -> $0.04; output: $0.08 -> $0.05",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "dc5df09af6f1611d",
+    "type": "price_change",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-20T01:03:23.717054+00:00",
+    "details": "Input: $0.147 -> $0.147; output: $1.529 -> $1.53",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "55d445d253dec6bb",
+    "type": "price_change",
+    "model_id": "orion-plus-27.1",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-20T01:03:23.717054+00:00",
+    "details": "Input: $0.055 -> $0.055; output: $0.332 -> $0.333",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "339323651b1aee0c",
     "type": "price_change",
     "model_id": "deepseek/deepseek-chat",
