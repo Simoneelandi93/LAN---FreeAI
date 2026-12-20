@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "93ca2e0a069d8792",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-9b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, OpenRouter, SiliconFlow, SiliconFlow (China), TensorX, Thinking Machines, Together AI",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "Input: $0.06 -> $0.07472374; output: $0.088 -> $0.125",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "450099c72af824ae",
+    "type": "price_change",
+    "model_id": "gemini-3.1-flash-lite-image",
+    "provider": "AIHubMix, Eden AI, Google, SayGM, SteadyRouter, Vertex",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "Input: $0.206 -> $0.193125; output: $1.236 -> $1.15875",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "cfdfefadffc84c57",
+    "type": "price_change",
+    "model_id": "gemini-3.1-flash-image",
+    "provider": "AIHubMix, Eden AI, Google, Requesty, SayGM, SteadyRouter, Vertex",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "Input: $0.412 -> $0.38625; output: $2.472 -> $2.3175",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "35d4785a631ae3d4",
+    "type": "price_change",
+    "model_id": "amazon/ergo-1.0",
+    "provider": "Kilo Gateway, Merge Gateway, NanoGPT, OpenCode, OpenRouter, OrcaRouter, Venice AI, Vercel AI Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "Input: $0.78 -> $1; output: $2.34 -> $3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "01557443b3a36411",
+    "type": "price_change",
+    "model_id": "Amazon-FMR/Ergo",
+    "provider": "Hugging Face, Keln, ai&",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "Input: $0.78 -> $0.9; output: $2.34 -> $2.7",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "1c23d7591c397664",
     "type": "price_change",
     "model_id": "z-ai/glm-5.3-flash-uncensored",

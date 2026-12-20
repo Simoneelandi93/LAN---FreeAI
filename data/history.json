@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "520cdfd0ddb77757",
+    "type": "new_model",
+    "model_id": "cerebras/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$0.19 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fd6ad1ccfd8cfd0d",
+    "type": "new_model",
+    "model_id": "vertex-openai/muse-spark-1.3",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$1.25 in / $4.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "39938f32b9c957f6",
+    "type": "new_model",
+    "model_id": "vertex-openai/muse-ember-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$0.1 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5bbc839007a7a8bd",
+    "type": "new_model",
+    "model_id": "vertex-openai/muse-ember-1.1",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$0.07 in / $0.35 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e61091a54a0c4c24",
+    "type": "new_model",
+    "model_id": "vertex-openai/muse-wonder-1.0",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "4d71e2d34e783d87",
+    "type": "new_model",
+    "model_id": "intellect-4",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-20T12:33:24.467683+00:00",
+    "details": "$0.1 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f2659175cd2f5ae3",
     "type": "new_model",
     "model_id": "muse-glimmer-1.5",
