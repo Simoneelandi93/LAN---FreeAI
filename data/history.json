@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "c313077e7eedc458",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-1214-uncensored",
+    "provider": "Unrestricted",
+    "detected_at": "2026-12-20T20:04:22.684033+00:00",
+    "details": "$0.43 in / $1.485 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f082134057fdd641",
+    "type": "new_model",
+    "model_id": "Kimi-K3.1-Pro-US",
+    "provider": "Wafer",
+    "detected_at": "2026-12-20T20:04:22.684033+00:00",
+    "details": "$1.8 in / $8.1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "605e2a3d937a61d5",
     "type": "new_model",
     "model_id": "google/gemma-4-12b",
