@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "372736fcb7a5bec7",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-20T04:32:34.474305+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9584ef30fb32a8ab",
+    "type": "new_model",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "provider": "Deep Infra, Hugging Face",
+    "detected_at": "2026-12-20T04:32:34.474305+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8388012949196b47",
     "type": "new_model",
     "model_id": "infer/gpt-6.2-astra:low-cost",
