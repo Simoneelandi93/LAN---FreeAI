@@ -1,5 +1,131 @@
 [
   {
+    "event_id": "0ab31e1f283fd2e9",
+    "type": "new_model",
+    "model_id": "prime-intellect/qwen4-35b-a3b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "027b847eee4fdcd1",
+    "type": "new_model",
+    "model_id": "prime-intellect/qwen3.6-35b-a3b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.12 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ffff0699d334bcb5",
+    "type": "new_model",
+    "model_id": "prime-intellect/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.12 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "75446e9a4a1a9edb",
+    "type": "new_model",
+    "model_id": "prime-intellect/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.04368 in / $0.7 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "da137c9289105a9d",
+    "type": "new_model",
+    "model_id": "prime-intellect/inkling-2-mini",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.06 in / $0.24 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b5858c8788305770",
+    "type": "new_model",
+    "model_id": "prime-intellect/qwen3.8-27b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.24 in / $2.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "74b4bbcb2ccafdc2",
+    "type": "new_model",
+    "model_id": "prime-intellect/gpt-oss-120b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.35 in / $0.75 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0200f4e1707fa297",
+    "type": "new_model",
+    "model_id": "prime-intellect/inkling-2-small",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.15 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e10f398ad357d49b",
+    "type": "new_model",
+    "model_id": "prime-intellect/qwen3.5-9b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.085 in / $0.125 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "016fcef2419438ba",
+    "type": "new_model",
+    "model_id": "prime-intellect/gpt-oss-20b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.2 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d0779b99f5a25d9d",
+    "type": "new_model",
+    "model_id": "prime-intellect/glm-5.4",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$1.2 in / $4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3433ca73d18654f6",
+    "type": "new_model",
+    "model_id": "prime-intellect/gemma-4-26b-a4b-it",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.1 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a926e0c60f24b0c1",
+    "type": "new_model",
+    "model_id": "prime-intellect/gemma-4-31b-it",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.2 in / $0.335 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3724e3b422abc012",
+    "type": "new_model",
+    "model_id": "prime-intellect/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T15:32:24.105763+00:00",
+    "details": "$0.12 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "a420d51ca6a43932",
     "type": "new_model",
     "model_id": "z-ai/glm-5.3:tee",
