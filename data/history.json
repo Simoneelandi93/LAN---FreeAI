@@ -1,5 +1,86 @@
 [
   {
+    "event_id": "4dbefe010efeeab3",
+    "type": "new_model",
+    "model_id": "qwen/qwq-32b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$2.8696 in / $5.064 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2a2fd287e2f930ca",
+    "type": "new_model",
+    "model_id": "qwen/qwen3.5-2b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$0.0844 in / $0.422 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "7b357597338336f3",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-r1-distill-qwen-32b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$2.8696 in / $5.064 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5436caac8211ca04",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-r1-distill-llama-70b",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$2.743 in / $3.165 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "24b89f16fa591d99",
+    "type": "new_model",
+    "model_id": "moonshotai/kimi-k2.8-preview",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$1.055 in / $4.22 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f40bfa02aa641181",
+    "type": "new_model",
+    "model_id": "tencent/hy3-preview",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$0.1899 in / $0.633 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "86adb106a28dd5ed",
+    "type": "new_model",
+    "model_id": "google/gemma-4-e4b-it",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$0.1055 in / $0.211 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "93ac866c19bf9c2f",
+    "type": "new_model",
+    "model_id": "google/gemma-4-e2b-it",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$0.0844 in / $0.422 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d3b19271c133805f",
+    "type": "new_model",
+    "model_id": "mistralai/magistral-small-2506",
+    "provider": "TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "$0.7385 in / $1.2238 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "904afe4f40bbcbd3",
     "type": "new_model",
     "model_id": "qwen/qwen2.5-coder-0.5b",

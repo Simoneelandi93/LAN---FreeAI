@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "a179219ec352cc82",
+    "type": "price_change",
+    "model_id": "Qwen/Qwen3.8-Max",
+    "provider": "CommandCode, CrossModel, Deep Infra, GMI Cloud, IteraCompute, Kilo Gateway, Merge Gateway, NanoGPT, Novita AI, Ofox, OrcaRouter, TrustedRouter",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "Input: $1.65 -> $1.477; output: $4.951 -> $4.431",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "89ab3e0cc96121d9",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-fast",
+    "provider": "Kilo Gateway, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-21T05:04:22.001487+00:00",
+    "details": "Input: $0.5 -> $0.26375; output: $2 -> $1.055",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "7aa4c8fe008ae7e8",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash",
