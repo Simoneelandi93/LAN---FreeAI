@@ -122430,8 +122430,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -122444,7 +122444,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     },
     "offer": {
@@ -175550,8 +175550,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -175564,7 +175564,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -176863,8 +176863,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -176877,7 +176877,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -184576,8 +184576,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -184590,7 +184590,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -186055,8 +186055,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -186069,7 +186069,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -197700,8 +197700,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -197714,7 +197714,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -199778,8 +199778,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -199792,7 +199792,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -276468,8 +276468,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -276482,7 +276482,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -276620,8 +276620,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -276634,7 +276634,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -348861,8 +348861,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/anthropic/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -348875,7 +348875,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -349064,8 +349064,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/anthropic/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -349078,7 +349078,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -365682,8 +365682,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -365696,7 +365696,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -365834,8 +365834,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -365848,7 +365848,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -437692,8 +437692,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure-cognitive-services/",
     "litellm": {
-      "litellm_key": "claude-sonnet-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-sonnet-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -437706,7 +437706,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
@@ -439005,8 +439005,8 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure-cognitive-services/",
     "litellm": {
-      "litellm_key": "claude-opus-5-6",
-      "litellm_provider": "anthropic",
+      "litellm_key": "azure_ai/claude-opus-5-6",
+      "litellm_provider": "azure_ai",
       "model_name": "claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
@@ -439019,7 +439019,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     }
   },
