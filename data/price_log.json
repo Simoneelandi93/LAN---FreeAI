@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "f67526f214b52a7f",
+    "type": "price_change",
+    "model_id": "ernie-5.5-flash-preview",
+    "provider": "DevPass (LLM Gateway), EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "Input: $0.28 -> $0.21; output: $1.13 -> $0.8475",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "9d2fb93680bd228b",
     "type": "price_change",
     "model_id": "moonshotai/kimi-k3",

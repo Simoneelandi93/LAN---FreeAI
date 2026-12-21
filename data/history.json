@@ -1,5 +1,104 @@
 [
   {
+    "event_id": "67ad4ed676466048",
+    "type": "model_became_free",
+    "model_id": "inkling-2-mini",
+    "provider": "Concentrate, DevPass (LLM Gateway), Eden AI, QVAC, Venice AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "Was $0.06/0.24 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "b1151b716b866d2c",
+    "type": "new_model",
+    "model_id": "nova-lite-2",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.36 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d6fdcc8a22fe009f",
+    "type": "new_model",
+    "model_id": "nova-pro-1-0",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.9 in / $3.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6e7327788fe7feb0",
+    "type": "new_model",
+    "model_id": "nova-micro-1-0",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.04 in / $0.16 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "89ebe882d9249387",
+    "type": "new_model",
+    "model_id": "unlimited-svg",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "70c644bc0ecc5fcd",
+    "type": "new_model",
+    "model_id": "ernie-light-dt-1-0",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.8475 in / $2.955 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e9d53f98fa73c2ca",
+    "type": "new_model",
+    "model_id": "nova-lite-1-0",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.069 in / $0.28 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6af9cb9cf6c4d4ed",
+    "type": "new_model",
+    "model_id": "muse-glimmer-1-5-30b",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "092e8f9ee43e496e",
+    "type": "new_model",
+    "model_id": "qwen-audio-3-1-understanding",
+    "provider": "EmpirioLabs AI",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$1.06 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d578a394dcf10123",
+    "type": "new_free_model",
+    "model_id": "kat-coder-v2.5-dev",
+    "provider": "QVAC",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "f36cf8c6affbe982",
+    "type": "new_free_model",
+    "model_id": "ternary-bonsai-2.5-27b",
+    "provider": "QVAC",
+    "detected_at": "2026-12-21T19:32:09.458464+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "d75d071c99c09fe8",
     "type": "new_model",
     "model_id": "subquadratic/subq-savant-1.5",
