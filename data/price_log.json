@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "9d2fb93680bd228b",
+    "type": "price_change",
+    "model_id": "moonshotai/kimi-k3",
+    "provider": "Abacus, Arcee, Baseten, Cloudflare AI Gateway, CommandCode, Deep Infra, Doubleword, Hugging Face, Impossibl, IteraCompute, Kilo Gateway, Modal, NEAR AI Cloud, NanoGPT, Nebius Token Factory, Novita AI, Ofox, OpenRouter, Phala, Prime Inference, SandBase, SiliconFlow, Standard Compute, TensorX, Together AI, TokenGo, TrustedRouter, Vercel AI Gateway, Wallaby, ZenMux, ai&",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "Input: $0.192 -> $0.192; output: $8.70375 -> $7.5",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "c4896436280c955c",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "Input: $0.888188 -> $0.84683; output: $1.5082 -> $1.5228",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "be590e24213f8fc2",
+    "type": "price_change",
+    "model_id": "orca/orcacyber-k3.1-pro",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "Input: $2 -> $2.5; output: $5 -> $5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "c7582d2463751c73",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v3.2-exp",
+    "provider": "Kilo Gateway, OpenRouter, TrustedRouter",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "Input: $0.27 -> $0.27; output: $0.4009 -> $0.41",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "2acf51df5f3be374",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4-pro",

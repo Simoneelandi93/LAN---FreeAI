@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "d75d071c99c09fe8",
+    "type": "new_model",
+    "model_id": "subquadratic/subq-savant-1.5",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "$0.05 in / $0.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "355e114331e884a0",
+    "type": "new_model",
+    "model_id": "moonshotai/kimi-k3.1-pro:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5e16f7fa6ebd7a80",
+    "type": "new_model",
+    "model_id": "~moonshotai/kimi-pro-latest:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d5bbc303255ca076",
+    "type": "new_model",
+    "model_id": "gemini-nano-banana-3",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-21T19:02:59.434400+00:00",
+    "details": "$1.5 in / $7.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0ab31e1f283fd2e9",
     "type": "new_model",
     "model_id": "prime-intellect/qwen4-35b-a3b",
