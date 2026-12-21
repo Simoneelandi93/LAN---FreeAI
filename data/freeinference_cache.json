@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"ce806de1b39ff983b2680de8871a3041\"",
-  "fetched_at": "2026-12-21T05:32:39.504191+00:00",
+  "etag": "W/\"775d671c97061b7673e31df313cf1197\"",
+  "fetched_at": "2026-12-21T11:32:31.363750+00:00",
   "payload": {
     "title": "Free Inference",
     "tagline": "Free AI & LLM inference you can build with: an API key, a CLI login, or inference bundled inside a coding tool or builder. Speech-to-text, voice synthesis, code, vision, and reasoning. The test is whether you can ship an artifact you keep — code, an app, an audio file, a site, a design, an agent, a skill. Chat-only free tiers are excluded on purpose.",
@@ -243,8 +243,8 @@
           {
             "name": "qwen3.8-max",
             "cost": "$0 (1 million tokens free quota)",
-            "context": "1000000 tokens",
-            "context_tokens": 1000000,
+            "context": "1M",
+            "context_tokens": 1048576,
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -255,8 +255,8 @@
           {
             "name": "qwen3.8-flash",
             "cost": "$0 (1 million tokens free quota)",
-            "context": "1000000 tokens",
-            "context_tokens": 1000000,
+            "context": "1M",
+            "context_tokens": 1048576,
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -267,8 +267,8 @@
           {
             "name": "qwen3.7-plus",
             "cost": "$0 (1 million tokens free quota)",
-            "context": "1000000 tokens",
-            "context_tokens": 1000000,
+            "context": "1M",
+            "context_tokens": 1048576,
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -330,91 +330,91 @@
         "free_type": "Trial credits",
         "notes": "AMD Token Lab provides a 5-point complimentary budget per API key valid for 30 days with a rate limit of 30 RPM. No credit card required.",
         "timeout": "120s",
-        "verified": "2026-12-20",
+        "verified": "2026-12-21",
         "models": [
           {
             "name": "MiniCPM5-2B",
             "cost": "$0",
-            "context": "128K",
-            "context_tokens": 131072,
+            "context": "131K",
+            "context_tokens": 131000,
             "modality": "chat",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "DeepSeek-V4-Flash-0731",
             "cost": "$0",
-            "context": "1M",
+            "context": "1.0M",
             "context_tokens": 1048576,
             "modality": "chat",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "DeepSeek-V4.1-Flash-1214",
             "cost": "$0",
-            "context": "Not published",
-            "context_tokens": null,
+            "context": "1.0M",
+            "context_tokens": 1048576,
             "modality": "vision",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "MiniCPM-V-4.7-1B",
             "cost": "$0",
-            "context": "256K",
-            "context_tokens": 262144,
+            "context": "200K",
+            "context_tokens": 200000,
             "modality": "vision",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "MiniCPM-V-4.7-35B-A3B",
             "cost": "$0",
-            "context": "256K",
-            "context_tokens": 262144,
+            "context": "262K",
+            "context_tokens": 262000,
             "modality": "vision",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "Qwen3.8-27B",
             "cost": "$0",
-            "context": "256K",
-            "context_tokens": 262144,
+            "context": "262K",
+            "context_tokens": 262000,
             "modality": "vision",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "Gemma-4-31B-IT",
             "cost": "$0",
-            "context": "256K",
-            "context_tokens": 262144,
+            "context": "262K",
+            "context_tokens": 262000,
             "modality": "vision",
             "rpm": "30",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "Qwen4-35B-A3B",
@@ -426,7 +426,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "Clef",
@@ -438,7 +438,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           },
           {
             "name": "d3-flash",
@@ -450,7 +450,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           }
         ],
         "verified_method": "docs",
@@ -462,7 +462,7 @@
         "card_required": false,
         "status": "active",
         "failure_streak": 0,
-        "unverified_streak": 1
+        "unverified_streak": 0
       },
       {
         "name": "Antigravity CLI (Google)",
@@ -545,7 +545,7 @@
             "context": "Not published",
             "context_tokens": null,
             "modality": "stt",
-            "rpm": "5 parallel transcriptions",
+            "rpm": "Not published",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -557,7 +557,7 @@
             "context": "Not published",
             "context_tokens": null,
             "modality": "stt",
-            "rpm": "5 parallel transcriptions",
+            "rpm": "Not published",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -844,7 +844,7 @@
             "context": "Prompt: 1-10000 characters; Input images: 1-12 (up to 50MB each)",
             "context_tokens": 10000,
             "modality": "image",
-            "rpm": "20 requests per minute per user",
+            "rpm": "20",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -856,7 +856,7 @@
             "context": "Prompt: 1-10000 characters",
             "context_tokens": 10000,
             "modality": "image",
-            "rpm": "20 requests per minute per user",
+            "rpm": "20",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -868,7 +868,7 @@
             "context": "Prompt: 1-10000 characters",
             "context_tokens": 10000,
             "modality": "image",
-            "rpm": "20 requests per minute per user",
+            "rpm": "20",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -908,7 +908,7 @@
           {
             "name": "gpt-oss-120b",
             "cost": "$0 ($5 trial credits)",
-            "context": "65K",
+            "context": "65k",
             "context_tokens": 65000,
             "modality": "chat",
             "rpm": "5",
@@ -920,7 +920,7 @@
           {
             "name": "qwen-3.8-27b",
             "cost": "$0 ($5 trial credits)",
-            "context": "64K",
+            "context": "64k",
             "context_tokens": 65536,
             "modality": "chat",
             "rpm": "300",
@@ -955,7 +955,7 @@
             "context": "128K",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "300",
+            "rpm": "300 requests per minute",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -967,7 +967,7 @@
             "context": "25MB audio",
             "context_tokens": null,
             "modality": "stt",
-            "rpm": "720",
+            "rpm": "720 requests per minute",
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
@@ -1344,9 +1344,10 @@
         "channel": "web",
         "card_required": true,
         "status": "deprecated",
-        "failure_streak": 3,
+        "failure_streak": 4,
         "dead": true,
-        "status_reason": "DeepSeek API is strictly pay-as-you-go with no active $0 developer API tier or published free credit amount currently available."
+        "status_reason": "DeepSeek API documentation lists no dedicated free API tier or trial credits, and usage is billed via prepaid balances. The cataloged models are paid endpoints with account-level concurrency limits.",
+        "unverified_streak": 1
       },
       {
         "name": "Devin (Free)",
@@ -1438,8 +1439,8 @@
             "modality": "image",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           },
           {
@@ -1450,8 +1451,8 @@
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           },
           {
@@ -1462,8 +1463,8 @@
             "modality": "code",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           },
           {
@@ -1474,8 +1475,8 @@
             "modality": "image",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           },
           {
@@ -1486,8 +1487,8 @@
             "modality": "image",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           },
           {
@@ -1498,8 +1499,8 @@
             "modality": "image",
             "rpm": "Not published",
             "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
+            "rpd": "150 credits/day",
+            "tpd": "500 credits/month",
             "verified": "2026-12-21"
           }
         ],
@@ -1964,9 +1965,9 @@
             "context_tokens": null,
             "modality": "stt",
             "rpm": "10",
-            "tpm": "1.8K ASH",
+            "tpm": "Not published",
             "rpd": "100",
-            "tpd": "7.2K ASD",
+            "tpd": "Not published",
             "verified": "2026-12-21"
           },
           {
@@ -1976,9 +1977,9 @@
             "context_tokens": null,
             "modality": "stt",
             "rpm": "10",
-            "tpm": "1.8K ASH",
+            "tpm": "Not published",
             "rpd": "100",
-            "tpd": "7.2K ASD",
+            "tpd": "Not published",
             "verified": "2026-12-21"
           }
         ],
@@ -2004,24 +2005,12 @@
           {
             "name": "Any Hugging Face model you load (ZeroGPU)",
             "cost": "$0",
-            "context": "Model-dependent (up to 96 GB VRAM; 60s default / 120s max GPU duration per call)",
+            "context": "Model-dependent",
             "context_tokens": null,
             "modality": "chat",
             "rpm": "Rate-limited (queue-based)",
-            "tpm": "Not specified",
-            "rpd": "Not specified",
-            "tpd": "5 minutes GPU time / day",
-            "verified": "2026-12-21"
-          },
-          {
-            "name": "GLM-4.7-Flash",
-            "cost": "$0",
-            "context": "195.3K",
-            "context_tokens": 195300,
-            "modality": "chat",
-            "rpm": "Rate-limited (queue-based)",
-            "tpm": "Not specified",
-            "rpd": "Not specified",
+            "tpm": "Not published",
+            "rpd": "Not published",
             "tpd": "5 minutes GPU time / day",
             "verified": "2026-12-21"
           }
@@ -2197,9 +2186,9 @@
         "channel": "web",
         "card_required": false,
         "status": "deprecated",
-        "failure_streak": 2,
+        "failure_streak": 3,
         "dead": true,
-        "status_reason": "InferX has temporarily moved its free endpoints to paid tiers with promotional discounts due to high demand and capacity constraints, resulting in zero active $0 models.",
+        "status_reason": "InferX has removed public free endpoints, displaying 'No endpoints are available right now' and individual model pages showing they are no longer published.",
         "unverified_streak": 1
       },
       {
@@ -2521,9 +2510,9 @@
         "channel": "web",
         "card_required": true,
         "status": "deprecated",
-        "failure_streak": 6,
+        "failure_streak": 7,
         "dead": true,
-        "status_reason": "Free developer access for Kimi Code and the Kimi API Platform has been discontinued, requiring a paid subscription or minimum financial top-up to use the models."
+        "status_reason": "Kimi For Coding (Moonshot AI) has eliminated its free developer access tier; Kimi Code now strictly requires a paid membership subscription starting at the Plus tier."
       },
       {
         "name": "Kiro (AWS)",
@@ -2538,30 +2527,6 @@
             "cost": "$0",
             "context": "200K",
             "context_tokens": 200000,
-            "modality": "chat",
-            "rpm": "Not published",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-12-21"
-          },
-          {
-            "name": "Claude Sonnet 4.0",
-            "cost": "$0",
-            "context": "200K",
-            "context_tokens": 200000,
-            "modality": "chat",
-            "rpm": "Not published",
-            "tpm": "Not published",
-            "rpd": "Not published",
-            "tpd": "Not published",
-            "verified": "2026-12-21"
-          },
-          {
-            "name": "Auto",
-            "cost": "$0",
-            "context": "Not published",
-            "context_tokens": null,
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -2608,7 +2573,7 @@
           {
             "name": "GLM-5",
             "cost": "$0",
-            "context": "200K",
+            "context": "200K tokens",
             "context_tokens": 200000,
             "modality": "chat",
             "rpm": "Not published",
@@ -2668,7 +2633,7 @@
           {
             "name": "lfm3-1.7b",
             "cost": "$0 (trial)",
-            "context": "262144",
+            "context": "262,144",
             "context_tokens": 262144,
             "modality": "chat",
             "rpm": "Not published",
@@ -2680,7 +2645,7 @@
           {
             "name": "lfm3-vl-2b",
             "cost": "$0 (trial)",
-            "context": "128000",
+            "context": "128,000",
             "context_tokens": 128000,
             "modality": "vision",
             "rpm": "Not published",
@@ -2692,8 +2657,8 @@
           {
             "name": "lfm3-audio-2b",
             "cost": "$0 (trial)",
-            "context": "32000",
-            "context_tokens": 32000,
+            "context": "32K",
+            "context_tokens": 32768,
             "modality": "chat",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -2704,8 +2669,8 @@
           {
             "name": "lfm3-omni-2b",
             "cost": "$0 (trial)",
-            "context": "32000",
-            "context_tokens": 32000,
+            "context": "32K",
+            "context_tokens": 32768,
             "modality": "vision",
             "rpm": "Not published",
             "tpm": "Not published",
@@ -2716,7 +2681,7 @@
           {
             "name": "lfm2.5-24b-a2b",
             "cost": "$0 (trial)",
-            "context": "131072",
+            "context": "131,072",
             "context_tokens": 131072,
             "modality": "chat",
             "rpm": "Not published",
@@ -2728,7 +2693,7 @@
           {
             "name": "d1.3-ultra",
             "cost": "$0 (trial)",
-            "context": "65536",
+            "context": "65,536",
             "context_tokens": 65536,
             "modality": "chat",
             "rpm": "Not published",
@@ -2740,7 +2705,7 @@
           {
             "name": "d1.2-ultra",
             "cost": "$0 (trial)",
-            "context": "65536",
+            "context": "65,536",
             "context_tokens": 65536,
             "modality": "chat",
             "rpm": "Not published",
@@ -2827,10 +2792,10 @@
         "channel": "web",
         "card_required": true,
         "status": "deprecated",
-        "failure_streak": 2,
+        "failure_streak": 3,
         "dead": true,
-        "status_reason": "Mistral La Plateforme's Free mode includes a monthly allowance for trying Vibe and Studio, but no API usage. Model requests made with API keys fail with HTTP status 402 until pay-as-you-go is enabled.",
-        "unverified_streak": 2
+        "status_reason": "Mistral La Plateforme's Free mode includes only a monthly allowance for trying Vibe and Studio, while API requests made with free-tier keys fail with HTTP status 402 until pay-as-you-go is enabled.",
+        "unverified_streak": 3
       },
       {
         "name": "ModelScope",
@@ -5098,7 +5063,7 @@
         "card_required": false,
         "status": "active",
         "failure_streak": 0,
-        "unverified_streak": 1
+        "unverified_streak": 2
       },
       {
         "name": "SiliconFlow",
@@ -5532,10 +5497,10 @@
         ],
         "card_required": true,
         "status": "deprecated",
-        "failure_streak": 4,
+        "failure_streak": 5,
         "dead": true,
-        "status_reason": "Speka has discontinued free-tier lifetime credits and now requires paid usage or a one-time prepaid credit starting at $1 to make API calls.",
-        "unverified_streak": 1
+        "status_reason": "Speka no longer offers a free tier or lifetime credit allowance; it now operates strictly as a paid per-token service requiring prepaid balance, with model calls returning HTTP 402 when no balance or plan is present.",
+        "unverified_streak": 2
       },
       {
         "name": "Synap by Linkrra",
@@ -5575,7 +5540,7 @@
         "free_type": "Rate-limited free",
         "notes": "Free tier provides auto-mode usage with a one-time allowance and 5,000 monthly autocompletions. No payment method required.",
         "timeout": "Not published",
-        "verified": "2026-12-20",
+        "verified": "2026-12-21",
         "models": [
           {
             "name": "Frontier models (bundled, auto-selected)",
@@ -5587,7 +5552,7 @@
             "tpm": "Not published",
             "rpd": "Not published",
             "tpd": "Not published",
-            "verified": "2026-12-20"
+            "verified": "2026-12-21"
           }
         ],
         "verified_method": "docs",
@@ -5598,7 +5563,7 @@
         "card_required": false,
         "status": "active",
         "failure_streak": 0,
-        "unverified_streak": 1
+        "unverified_streak": 0
       },
       {
         "name": "v0 (Vercel)",
@@ -5659,7 +5624,7 @@
         "name": "Windsurf",
         "url": "https://docs.windsurf.com/windsurf/accounts/usage",
         "free_type": "Rate-limited free",
-        "notes": "Quota-based system providing daily and weekly usage allowances with specific promotional free periods for SWE model variants.",
+        "notes": "Updated to reflect the transition from the legacy credit-based system to a quota-based daily/weekly usage allowance system introduced in March 2026.",
         "timeout": "Not published",
         "verified": "2026-12-21",
         "models": [
@@ -5767,6 +5732,6 @@
       }
     ],
     "ga_measurement_id": "G-CFXWNKBD7G",
-    "data_version": "b568ae6a9a54"
+    "data_version": "f87463ec5119"
   }
 }
