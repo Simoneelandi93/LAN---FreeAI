@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "7b0478b8276ccc42",
+    "type": "new_model",
+    "model_id": "thinkingmachines/inkling-2-small:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-21T07:04:31.952836+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "4dbefe010efeeab3",
     "type": "new_model",
     "model_id": "qwen/qwq-32b",
