@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"ae7cacf22d85aea53b6fe47a345c8fa6\"",
-  "fetched_at": "2026-12-21T20:32:28.769424+00:00",
+  "etag": "W/\"7ce50dbf53e394edfcc8e7728c8056d3\"",
+  "fetched_at": "2026-12-21T21:03:02.448083+00:00",
   "events": [
     {
       "id": "openrouter:anthropic/claude-opus-5.6:listing",
