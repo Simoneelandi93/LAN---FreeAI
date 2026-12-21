@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "8461581c47e094d4",
+    "type": "new_model",
+    "model_id": "claude-sonnet-5-6",
+    "provider": "Anthropic, Venice AI",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "417fd864e2826622",
+    "type": "new_model",
+    "model_id": "claude-opus-5-6",
+    "provider": "Anthropic, Venice AI",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "278a6e952b4d8835",
+    "type": "new_model",
+    "model_id": "anthropic/claude-sonnet-5.6",
+    "provider": "Kilo Gateway, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2ffbf820411c1165",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+    "provider": "Kilo Gateway, Vercel AI Gateway",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$0.375 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b8d497a3ceec4240",
+    "type": "new_model",
+    "model_id": "anthropic/claude-opus-5.6",
+    "provider": "OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0b56740951fcefd7",
+    "type": "new_model",
+    "model_id": "corvex-ai/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-21T20:03:31.489918+00:00",
+    "details": "$0.076 in / $0.285 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "67ad4ed676466048",
     "type": "model_became_free",
     "model_id": "inkling-2-mini",
