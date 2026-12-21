@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "592426ca31a8d205",
+    "type": "price_change",
+    "model_id": "kimi-latest",
+    "provider": "Eden AI, The Grid AI",
+    "detected_at": "2026-12-21T12:35:51.894656+00:00",
+    "details": "Input: $2.85 -> $4.4; output: $14.25 -> $22",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "560c66319748ca40",
+    "type": "price_change",
+    "model_id": "~deepseek-v4-flash-latest",
+    "provider": "Eden AI",
+    "detected_at": "2026-12-21T12:35:51.894656+00:00",
+    "details": "Input: $0.06 -> $0.14; output: $0.18 -> $0.42",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "26729456aad74672",
     "type": "price_change",
     "model_id": "inkling-2-small",
