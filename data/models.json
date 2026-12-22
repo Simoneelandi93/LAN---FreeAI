@@ -390386,9 +390386,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/trustedrouter/",
     "litellm": {
-      "litellm_key": "fal_ai/fal-ai/veo3/fast",
+      "litellm_key": "fal_ai/speridlabs/iris360-dev/fast",
       "litellm_provider": "fal_ai",
-      "model_name": "fal-ai/veo3/fast",
+      "model_name": "speridlabs/iris360-dev/fast",
       "max_input_tokens": 0,
       "max_output_tokens": 0,
       "input_cost_per_token": null,
@@ -390399,10 +390399,10 @@
       "supports_prompt_caching": null,
       "supports_tool_choice": null,
       "supports_response_schema": null,
-      "mode": "video_generation",
-      "source": "https://fal.ai/models/fal-ai/veo3/fast",
+      "mode": "image_generation",
+      "source": "https://fal.ai/models/speridlabs/iris360-dev/fast",
       "supported_endpoints": [
-        "/v1/videos"
+        "/v1/images/generations"
       ]
     }
   },
