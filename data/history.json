@@ -1,5 +1,131 @@
 [
   {
+    "event_id": "51299d498dc96b45",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash-1214-abliterated",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.25 in / $0.65 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "143eede4227ca629",
+    "type": "new_model",
+    "model_id": "quiver/arrow-2",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5de65e46a6ebcbe9",
+    "type": "new_model",
+    "model_id": "quiver/arrow-2-telos",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$6 in / $30 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ad900a4569d11e78",
+    "type": "new_model",
+    "model_id": "quiver/arrow-2.5",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0a6ec2f30f7617b5",
+    "type": "new_model",
+    "model_id": "quiver/arrow-2.5-telos",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$6 in / $30 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f9342095c5d0ee48",
+    "type": "new_model",
+    "model_id": "creekside/qwen4-35b-a3b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.099 in / $0.594 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1309b7235fb48b5f",
+    "type": "new_model",
+    "model_id": "arnict/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.1 in / $0.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1db78bbee706a2e8",
+    "type": "new_model",
+    "model_id": "arnict/deepseek-v4.1-flash-1214-uncensored:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.1 in / $0.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d44289941e36f2ff",
+    "type": "new_model",
+    "model_id": "coralbricks/deepseek-v4.1-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.29 in / $0.99 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f485469d6bf99cd6",
+    "type": "new_model",
+    "model_id": "arrow-2",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e70c0d254228708b",
+    "type": "new_model",
+    "model_id": "arrow-2-telos",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$6 in / $30 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "cb839ac670799c8c",
+    "type": "new_model",
+    "model_id": "arrow-2.5",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c9211990ec36db9b",
+    "type": "new_model",
+    "model_id": "arrow-2.5-telos",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$6 in / $30 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e564c7e55b15f8d6",
+    "type": "new_model",
+    "model_id": "deepseek-v4-1-flash-1214-unrestricted",
+    "provider": "Venice AI",
+    "detected_at": "2026-12-22T19:03:16.655318+00:00",
+    "details": "$0.075 in / $0.3 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2f49a6b707e8ccce",
     "type": "new_model",
     "model_id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
