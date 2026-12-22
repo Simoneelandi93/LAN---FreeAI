@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"2c53c750e8eff9ed8a72c006ca81c8e3\"",
-  "fetched_at": "2026-12-21T23:32:13.880215+00:00",
+  "etag": "W/\"05b6047f307411adcabaad57219edfc5\"",
+  "fetched_at": "2026-12-22T00:08:41.261692+00:00",
   "events": [
     {
       "id": "openrouter:anthropic/claude-opus-5.6:listing",
@@ -2695,11 +2695,11 @@
       "summary": "Anthropic announced Claude Opus 5.5 in an official release source. Check the source for access and rollout details.",
       "sourceId": "anthropic",
       "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview",
-      "evidence": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work. It has a 1M token context window by default, 128k max output tokens, and always-on adaptive thinking, at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Google managed), and ",
+      "evidence": "We’ve launched Claude Opus 5.5 (claude-opus-5-5), a model for long-running agentic coding and knowledge work. It has a 1M token context window, 128k max output tokens, and always-on adaptive thinking, at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Google managed), and Claude in M",
       "firstSeenAt": "2026-09-22T18:24:39.550Z",
       "publishedAt": "2026-09-22T18:24:39.550Z",
-      "updatedAt": "2026-11-05T04:54:00.661Z",
-      "revision": 4,
+      "updatedAt": "2026-12-21T23:54:00.671Z",
+      "revision": 5,
       "baseline": true
     },
     {
