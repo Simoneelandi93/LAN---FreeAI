@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "2f49a6b707e8ccce",
+    "type": "new_model",
+    "model_id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "provider": "Synthetic",
+    "detected_at": "2026-12-22T18:04:11.949615+00:00",
+    "details": "$0.6 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "abca67d09bfa8c41",
+    "type": "new_model",
+    "model_id": "hf:thinkingmachines/Inkling-2-Mini",
+    "provider": "Synthetic",
+    "detected_at": "2026-12-22T18:04:11.949615+00:00",
+    "details": "$0.08 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ca3f96916762264d",
+    "type": "new_model",
+    "model_id": "subq-savant-1.5",
+    "provider": "SubQ",
+    "detected_at": "2026-12-22T18:04:11.949615+00:00",
+    "details": "$0.1 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "b7a5535b5580e723",
     "type": "new_model",
     "model_id": "gemini/gemini-helium",
