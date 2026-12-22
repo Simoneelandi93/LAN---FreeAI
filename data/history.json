@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "5173a8df0a38bef8",
+    "type": "new_model",
+    "model_id": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$0.315 in / $1.05 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9a592498dc3fae9c",
+    "type": "new_model",
+    "model_id": "vertex-anthropic/claude-sonnet-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "72ae9d2714a90480",
+    "type": "new_model",
+    "model_id": "vertex-anthropic/claude-opus-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3ade6416ed61d2c9",
+    "type": "new_model",
+    "model_id": "aws-bedrock/claude-sonnet-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3aeb5feb09279a02",
+    "type": "new_model",
+    "model_id": "aws-bedrock/claude-opus-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0c271e5ab195cf8c",
+    "type": "new_model",
+    "model_id": "azure-anthropic/claude-sonnet-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5e014eee17bd42d1",
+    "type": "new_model",
+    "model_id": "azure-anthropic/claude-opus-5-6",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-22T01:04:13.550118+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "952a5a95b77fe6fc",
     "type": "new_model",
     "model_id": "claude-opus-5-6@default",
