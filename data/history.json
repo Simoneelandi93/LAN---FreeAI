@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "49fd6dad88b5520c",
+    "type": "new_model",
+    "model_id": "munito/deepseek-v4.1-flash-1017-abliterated",
+    "provider": "Munito AI, Munito AI (EU)",
+    "detected_at": "2026-12-22T04:32:28.627824+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "71cb323ed7654e4e",
+    "type": "new_model",
+    "model_id": "claude-opus-5-6@eu",
+    "provider": "Requesty",
+    "detected_at": "2026-12-22T04:32:28.627824+00:00",
+    "details": "$4.4 in / $22 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d43039944a8add8c",
+    "type": "new_model",
+    "model_id": "claude-sonnet-5-6@eu",
+    "provider": "Requesty",
+    "detected_at": "2026-12-22T04:32:28.627824+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "50c248bbb303f710",
     "type": "new_model",
     "model_id": "k3.2-flash",
