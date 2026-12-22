@@ -29102,7 +29102,8 @@
     "input_price_per_m": 0.05,
     "output_price_per_m": 0.25,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "subq-savant-1.5"
   },
   {
     "id": "openrouter/liquid/lfm-3-1.7b:free",
@@ -29381,7 +29382,8 @@
     "input_price_per_m": 1.5,
     "output_price_per_m": 7.5,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "openrouter/~google/gemini-flash-latest",
@@ -32099,7 +32101,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "openrouter/google/gemma-4-31b-it",
@@ -34906,7 +34909,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "openrouter/anthropic/claude-opus-5.5",
@@ -35415,7 +35419,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "openrouter/anthropic/claude-opus-4.1",
@@ -39813,7 +39818,8 @@
     "input_price_per_m": 0.1,
     "output_price_per_m": 0.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "intellect-4"
   },
   {
     "id": "openrouter/prime-intellect/intellect-4:free",
@@ -39843,7 +39849,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": true,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "intellect-4"
   },
   {
     "id": "openrouter/~deepseek/deepseek-flash-latest:tee",
@@ -55814,7 +55821,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "abacus/gpt-6.1-terra",
@@ -86753,7 +86761,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "cloudflare-ai-gateway/google/gemini-4-neon",
@@ -94556,7 +94565,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "llmgateway-providers/google-ai-studio/gemini-pro-latest",
@@ -106359,7 +106369,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "llmgateway-providers/google-vertex/gemini-4-neon",
@@ -115905,7 +115916,8 @@
     "input_price_per_m": 0.1,
     "output_price_per_m": 0.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway-providers/"
+    "source_url": "https://models.dev/providers/llmgateway-providers/",
+    "llm_stats_id": "intellect-4"
   },
   {
     "id": "llmgateway-providers/prime-intellect/qwen3.6-35b-a3b",
@@ -119387,7 +119399,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "azure/gpt-4.1-nano",
@@ -121503,7 +121516,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "azure/gpt-5.4-pro",
@@ -133113,7 +133127,8 @@
       "mode": "",
       "source": "",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "ofox/google/gemini-2.5-flash",
@@ -141476,7 +141491,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "github-copilot/mai-code-2-flash",
@@ -161005,7 +161021,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "merge-gateway/google/gemma-4-31b-it",
@@ -173643,7 +173660,8 @@
     "input_price_per_m": 4,
     "output_price_per_m": 20,
     "is_free": false,
-    "source_url": "https://models.dev/providers/google-vertex-anthropic/"
+    "source_url": "https://models.dev/providers/google-vertex-anthropic/",
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "google-vertex-anthropic/claude-sonnet-4-6@default",
@@ -173930,7 +173948,8 @@
     "input_price_per_m": 2,
     "output_price_per_m": 10,
     "is_free": false,
-    "source_url": "https://models.dev/providers/google-vertex-anthropic/"
+    "source_url": "https://models.dev/providers/google-vertex-anthropic/",
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "google-vertex-anthropic/claude-sonnet-5@default",
@@ -178373,7 +178392,8 @@
     "input_price_per_m": 0.3,
     "output_price_per_m": 1.2,
     "is_free": false,
-    "source_url": "https://models.dev/providers/deepinfra/"
+    "source_url": "https://models.dev/providers/deepinfra/",
+    "llm_stats_id": "muse-glimmer-1.5-30b"
   },
   {
     "id": "deepinfra/meta-models/Muse-Glimmer-30B",
@@ -196651,7 +196671,8 @@
     "input_price_per_m": 4,
     "output_price_per_m": 20,
     "is_free": false,
-    "source_url": "https://models.dev/providers/google-vertex/"
+    "source_url": "https://models.dev/providers/google-vertex/",
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "google-vertex/gemini-3.1-pro-preview",
@@ -197307,7 +197328,8 @@
     "input_price_per_m": 2,
     "output_price_per_m": 10,
     "is_free": false,
-    "source_url": "https://models.dev/providers/google-vertex/"
+    "source_url": "https://models.dev/providers/google-vertex/",
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "google-vertex/gemini-4-hydrogen",
@@ -198981,7 +199003,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "azure-cognitive-services/gpt-4.1-nano",
@@ -201097,7 +201120,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "azure-cognitive-services/gpt-5.4-pro",
@@ -223546,7 +223570,8 @@
     "input_price_per_m": 0.15,
     "output_price_per_m": 0.6,
     "is_free": false,
-    "source_url": "https://models.dev/providers/empiriolabs/"
+    "source_url": "https://models.dev/providers/empiriolabs/",
+    "llm_stats_id": "muse-glimmer-1.5-30b"
   },
   {
     "id": "empiriolabs/glm-4-5-flash",
@@ -243158,6 +243183,7 @@
     "output_price_per_m": 0.25,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "subq-savant-1.5",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -243643,6 +243669,7 @@
     "output_price_per_m": 7.5,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "gemini-helium",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -247871,6 +247898,7 @@
         "/v1/chat/completions"
       ]
     },
+    "llm_stats_id": "gemini-helium",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -252315,6 +252343,7 @@
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
     },
+    "llm_stats_id": "claude-sonnet-5-6",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -260604,6 +260633,7 @@
     "output_price_per_m": 0.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "intellect-4",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -260650,6 +260680,7 @@
     "output_price_per_m": 0,
     "is_free": true,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "intellect-4",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -267844,7 +267875,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "concentrate/muse-ember",
@@ -278163,7 +278195,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "google/gemini-pro-latest",
@@ -294782,7 +294815,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "edenai/~gpt-terra-latest",
@@ -330609,7 +330643,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "venice/abliteration-abliterated-model-large-flash",
@@ -332318,7 +332353,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "venice/abliteration-abliterated-model-large-v2",
@@ -333258,7 +333294,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "venice/openai-gpt-56-terra-pro",
@@ -350157,7 +350194,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "anthropic/claude-sonnet-4-6",
@@ -350513,7 +350551,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "anthropic/claude-opus-4-5-20251101",
@@ -365705,7 +365744,8 @@
     "input_price_per_m": 0.05,
     "output_price_per_m": 0.25,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "subq-savant-1.5"
   },
   {
     "id": "vercel/subquadratic/subq-savant-1.4",
@@ -368986,7 +369026,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "vercel/google/gemma-4-31b-it",
@@ -372344,7 +372385,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "vercel/anthropic/claude-opus-5.5",
@@ -372853,7 +372895,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "vercel/anthropic/claude-haiku-4.5",
@@ -385784,6 +385827,7 @@
     "output_price_per_m": 0.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "intellect-4",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -385874,6 +385918,7 @@
     "output_price_per_m": 1.2,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "muse-glimmer-1.5-30b",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -406477,7 +406522,8 @@
     "input_price_per_m": 0.1,
     "output_price_per_m": 0.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway/"
+    "source_url": "https://models.dev/providers/llmgateway/",
+    "llm_stats_id": "intellect-4"
   },
   {
     "id": "llmgateway/qwen3.6-35b-a3b",
@@ -410389,7 +410435,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "llmgateway/ling-3.0-flash",
@@ -437374,7 +437421,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "trustedrouter/google/gemma-4-31b-it",
@@ -459735,7 +459783,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-opus-5-6"
   },
   {
     "id": "opencode/glm-5.3-fast",
@@ -461569,7 +461618,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "opencode/deepseek-v4-flash-vision-exp",
@@ -462340,7 +462390,8 @@
       "mode": "chat",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "claude-sonnet-5-6"
   },
   {
     "id": "opencode/glm-4.7-free",
@@ -487448,7 +487499,8 @@
       "mode": "",
       "source": "",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "gemini-helium"
   },
   {
     "id": "nano-gpt/google/gemini-3.5-flash-thinking",
@@ -494948,7 +495000,8 @@
     "input_price_per_m": 0.1,
     "output_price_per_m": 0.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "intellect-4"
   },
   {
     "id": "nano-gpt/TheDrummer/artemis-31b-v1.2",
