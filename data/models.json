@@ -62761,22 +62761,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6",
     "offer": {
@@ -63498,9 +63501,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -63508,12 +63511,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6",
     "offer": {
@@ -95556,22 +95562,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -96120,9 +96129,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/vercel/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -96130,12 +96139,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -117182,22 +117194,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/anthropic/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -117386,9 +117401,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/anthropic/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -117396,12 +117411,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -125511,22 +125529,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -127491,9 +127512,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/opencode/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -127501,12 +127522,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -138304,22 +138328,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -138457,9 +138484,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -138467,12 +138494,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -139501,22 +139531,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -139705,9 +139738,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -139715,12 +139748,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -146766,22 +146802,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -147153,9 +147192,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -147163,12 +147202,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -150512,22 +150554,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -150665,9 +150710,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway-providers/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -150675,12 +150720,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -220818,22 +220866,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -221379,9 +221430,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/openrouter/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -221389,12 +221440,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -246663,22 +246717,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/merge-gateway/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -246867,9 +246924,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/merge-gateway/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -246877,12 +246934,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -288675,22 +288735,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -290125,9 +290188,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -290135,12 +290198,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -408164,22 +408230,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/edenai/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -411786,9 +411855,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/edenai/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -411796,12 +411865,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -420047,22 +420119,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -423305,9 +423380,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/llmgateway/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -423315,12 +423390,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -477111,22 +477189,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -478582,9 +478663,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/venice/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -478592,12 +478673,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
@@ -488962,22 +489046,25 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure-cognitive-services/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-sonnet-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-sonnet-5-6",
-      "max_input_tokens": 1000000,
+      "litellm_key": "github_copilot/claude-sonnet-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-sonnet-5.6",
+      "max_input_tokens": 936000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 2e-06,
       "output_cost_per_token": 1e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-sonnet-5-6"
   },
@@ -490412,9 +490499,9 @@
     "is_free": false,
     "source_url": "https://models.dev/providers/azure-cognitive-services/",
     "litellm": {
-      "litellm_key": "azure_ai/claude-opus-5-6",
-      "litellm_provider": "azure_ai",
-      "model_name": "claude-opus-5-6",
+      "litellm_key": "github_copilot/claude-opus-5.6",
+      "litellm_provider": "github_copilot",
+      "model_name": "claude-opus-5.6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
       "input_cost_per_token": 4e-06,
@@ -490422,12 +490509,15 @@
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
-      "supports_prompt_caching": true,
-      "supports_tool_choice": true,
+      "supports_prompt_caching": null,
+      "supports_tool_choice": null,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
-      "supported_endpoints": []
+      "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+      "supported_endpoints": [
+        "/v1/chat/completions",
+        "/v1/messages"
+      ]
     },
     "llm_stats_id": "claude-opus-5-6"
   },
