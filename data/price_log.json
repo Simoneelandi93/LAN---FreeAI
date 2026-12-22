@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "dc5be60fcf3bbaad",
+    "type": "price_change",
+    "model_id": "tencent/hy4-flash",
+    "provider": "CommandCode, CrossModel, Deep Infra, Hugging Face, Kilo Gateway, LLM Gateway, NanoGPT, Novita AI, OpenRouter, OrcaRouter, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-22T07:04:11.004638+00:00",
+    "details": "Input: $0.035 -> $0.0195; output: $0.1405 -> $0.07175",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "36a4fb8a34940125",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-22T07:04:11.004638+00:00",
+    "details": "Input: $0.68459 -> $0.888188; output: $1.5522 -> $1.5082",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "97834155c04c3b37",
+    "type": "price_change",
+    "model_id": "@cf/daily-co/phonellm-mini-alpha-2",
+    "provider": "Cloudflare Workers AI",
+    "detected_at": "2026-12-22T07:04:11.004638+00:00",
+    "details": "Input: $0.06 -> $0.0011; output: $0.24 -> $0.0011",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "e92a8502523cf62f",
+    "type": "price_change",
+    "model_id": "qwen3.8-27b-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T07:04:11.004638+00:00",
+    "details": "Input: $0.31724 -> $0.19469472; output: $2.3793 -> $1.4602104",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "940d8fd5a2693b65",
+    "type": "price_change",
+    "model_id": "kimi-k3-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T07:04:11.004638+00:00",
+    "details": "Input: $3 -> $2.9355; output: $15 -> $14.6775",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "d03505c7e6cfc990",
     "type": "price_change",
     "model_id": "google/gemma-4-26b-a4b-it:thinking",
