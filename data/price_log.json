@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "08db7811e2ada8ef",
+    "type": "price_change",
+    "model_id": "gpt-6.3-astra",
+    "provider": "302.AI, AIGROW, Abacus, Azure, Azure Cognitive Services, Concentrate, Cortecs, DevPass (LLM Gateway), Eden AI, GitHub Copilot, Kenari, OpenAI, OpenCode, Requesty, SayGM",
+    "detected_at": "2026-12-22T19:32:35.282520+00:00",
+    "details": "Input: $6.592 -> $2; output: $32.96 -> $10",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "e62269ca7a7a458b",
     "type": "price_change",
     "model_id": "gpt-5.4-nano",
