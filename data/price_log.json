@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "3b96dba4afbfc5c5",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-22T13:03:34.323219+00:00",
+    "details": "Input: $0.06375 -> $0.075; output: $0.19125 -> $0.225",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9d3e9949e4e39a69",
+    "type": "price_change",
+    "model_id": "meta-llama/llama-4-maverick",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter, TrustedRouter",
+    "detected_at": "2026-12-22T13:03:34.323219+00:00",
+    "details": "Input: $0.24 -> $0.35; output: $0.97 -> $1",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "c3c7f033bec26e46",
+    "type": "price_change",
+    "model_id": "tencent/hy4-flash",
+    "provider": "CommandCode, CrossModel, Deep Infra, Hugging Face, Kilo Gateway, LLM Gateway, NanoGPT, Novita AI, OpenRouter, OrcaRouter, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-22T13:03:34.323219+00:00",
+    "details": "Input: $0.0195 -> $0.035; output: $0.07175 -> $0.1405",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "36fc9d639ba3ebc8",
+    "type": "price_change",
+    "model_id": "amazon-fmr/ergo",
+    "provider": "Hugging Face, Keln, ai&",
+    "detected_at": "2026-12-22T13:03:34.323219+00:00",
+    "details": "Input: $0.9 -> $0.878; output: $2.7 -> $2.668",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "dc5be60fcf3bbaad",
     "type": "price_change",
     "model_id": "tencent/hy4-flash",
