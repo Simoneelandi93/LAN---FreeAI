@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "50c248bbb303f710",
+    "type": "new_model",
+    "model_id": "k3.2-flash",
+    "provider": "Kimi For Coding (kimi.ai), Kimi For Coding (kimi.com)",
+    "detected_at": "2026-12-22T03:04:24.261927+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "5173a8df0a38bef8",
     "type": "new_model",
     "model_id": "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
