@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "ce77e1ee52d86946",
+    "type": "new_model",
+    "model_id": "global.anthropic.claude-sonnet-5-6",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "eab70720f7e650d2",
+    "type": "new_model",
+    "model_id": "in.anthropic.claude-sonnet-5-6",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "4a10fb5676cf5cac",
+    "type": "new_model",
+    "model_id": "us.anthropic.claude-opus-5-6",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$4.4 in / $22 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e2706ed0c029d7d0",
+    "type": "new_model",
+    "model_id": "global.anthropic.claude-opus-5-6",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2e193586ded0d64c",
+    "type": "new_model",
+    "model_id": "us.anthropic.claude-sonnet-5-6",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$2.2 in / $11 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8243c88b0ab73e39",
+    "type": "new_model",
+    "model_id": "system.ai.claude-opus-5-6",
+    "provider": "Databricks",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "108add5067de1c96",
+    "type": "new_model",
+    "model_id": "system.ai.claude-sonnet-5-6",
+    "provider": "Databricks",
+    "detected_at": "2026-12-22T14:32:33.096658+00:00",
+    "details": "$2 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "24b05b24de1654e3",
     "type": "new_free_model",
     "model_id": "particle-ai/particle-1:free",
