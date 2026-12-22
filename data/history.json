@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "4d84abc799b5bf74",
+    "type": "new_model",
+    "model_id": "kimi-k3.2-flash",
+    "provider": "OpenCode Go",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "bd9c2a4950e8e2dc",
+    "type": "new_model",
+    "model_id": "infer/claude-sonnet-5-6:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.99 in / $4.91 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "de637b29fc66a66c",
+    "type": "new_model",
+    "model_id": "infer/claude-opus-5-6:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$1.97 in / $9.81 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "21a221a4c6cc9381",
+    "type": "new_model",
+    "model_id": "gemma-4-31b-heretic-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.4 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d260aab6940cd226",
+    "type": "new_model",
+    "model_id": "glm-5.3-flash-uncensored-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.165 in / $0.55 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f38d4cd4893bf2a7",
+    "type": "new_model",
+    "model_id": "qwen3.8-27b-uncensored-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.5 in / $3 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "49416ed33b5d67ce",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-1214-uncensored-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-22T15:32:31.871084+00:00",
+    "details": "$0.55 in / $1.4 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "ce77e1ee52d86946",
     "type": "new_model",
     "model_id": "global.anthropic.claude-sonnet-5-6",
