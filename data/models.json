@@ -341424,7 +341424,7 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "input_cost_per_token": 7.5e-08,
-      "output_cost_per_token": 3e-07,
+      "output_cost_per_token": 6e-07,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -341432,7 +341432,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": true,
       "mode": "chat",
-      "source": "https://docs.fireworks.ai/serverless/pricing.md",
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
       "supported_endpoints": []
     }
   },
@@ -342163,7 +342163,7 @@
       "max_input_tokens": 1048576,
       "max_output_tokens": 393216,
       "input_cost_per_token": 3.75e-08,
-      "output_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 3e-07,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
