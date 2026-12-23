@@ -378496,8 +378496,8 @@
       "model_name": "system.ai.claude-opus-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 4e-06,
-      "output_cost_per_token": 2e-05,
+      "input_cost_per_token": 4.00001e-06,
+      "output_cost_per_token": 1.999998e-05,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -378505,7 +378505,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
       "supported_endpoints": []
     },
     "llm_stats_id": "claude-opus-5-6"
@@ -380270,8 +380270,8 @@
       "model_name": "system.ai.claude-sonnet-5-6",
       "max_input_tokens": 1000000,
       "max_output_tokens": 128000,
-      "input_cost_per_token": 2e-06,
-      "output_cost_per_token": 1e-05,
+      "input_cost_per_token": 1.99997e-06,
+      "output_cost_per_token": 9.99999e-06,
       "supports_reasoning": true,
       "supports_vision": true,
       "supports_function_calling": true,
@@ -380279,7 +380279,7 @@
       "supports_tool_choice": true,
       "supports_response_schema": null,
       "mode": "chat",
-      "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+      "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
       "supported_endpoints": []
     },
     "llm_stats_id": "claude-sonnet-5-6"
