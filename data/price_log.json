@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "b816ed8edc62da61",
+    "type": "price_change",
+    "model_id": "~moonshotai/kimi-pro-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-23T07:03:51.542624+00:00",
+    "details": "Input: $0.2298 -> $1.41; output: $8.991 -> $7.087",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "da444684814ca31c",
+    "type": "price_change",
+    "model_id": "~z-ai/glm-flash-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-23T07:03:51.542624+00:00",
+    "details": "Input: $0.11 -> $0.075; output: $0.5 -> $0.25",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "dd3c8e089d0b26a4",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-23T07:03:51.542624+00:00",
+    "details": "Input: $0.65079 -> $0.888188; output: $1.5604 -> $1.5082",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "11f6d731901ead06",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-23T07:03:51.542624+00:00",
+    "details": "Input: $0.126 -> $0.25; output: $0.252 -> $0.8",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "09b14de9fff0837f",
     "type": "price_change",
     "model_id": "claude-opus-5-6",

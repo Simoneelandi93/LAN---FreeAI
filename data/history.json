@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "da83a591d2c7e34b",
+    "type": "new_model",
+    "model_id": "sciforium/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-23T07:03:51.542624+00:00",
+    "details": "$0.2 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0aeea23cccc03ae7",
     "type": "new_model",
     "model_id": "tencent/deepseek-v4.1-flash-1214",
