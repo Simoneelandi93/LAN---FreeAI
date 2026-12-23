@@ -295736,7 +295736,7 @@
       "litellm_key": "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot",
       "litellm_provider": "fireworks_ai",
       "model_name": "accounts/fireworks/routers/qwen4-max-spot",
-      "max_input_tokens": 262144,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 0,
       "input_cost_per_token": 7.5e-07,
       "output_cost_per_token": 2.25e-06,
