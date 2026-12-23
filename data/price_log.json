@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "eda538ae7e33fa92",
+    "type": "price_change",
+    "model_id": "kimi-k3.2-flash",
+    "provider": "OpenCode Go, Volcengine Ark Coding Plan",
+    "detected_at": "2026-12-23T18:04:14.611302+00:00",
+    "details": "Input: $0.3 -> $0; output: $1.2 -> $0",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "7abe613f775278a5",
     "type": "price_change",
     "model_id": "~moonshotai/kimi-pro-latest",

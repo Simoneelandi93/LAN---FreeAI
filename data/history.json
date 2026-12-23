@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "63decbe74a21163c",
+    "type": "new_model",
+    "model_id": "coze-2.2-turbo",
+    "provider": "Volcengine Ark Coding Plan",
+    "detected_at": "2026-12-23T18:04:14.611302+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "cdba313bb38cb22b",
+    "type": "new_model",
+    "model_id": "doubao-seed-2.2-turbo",
+    "provider": "Volcengine Ark Coding Plan",
+    "detected_at": "2026-12-23T18:04:14.611302+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "009f2f912a61d398",
     "type": "new_model",
     "model_id": "inference.net/qwen3.6-35b-a3b",
