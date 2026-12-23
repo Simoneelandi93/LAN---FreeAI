@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "62d98e9c6fac63ff",
+    "type": "new_model",
+    "model_id": "scaledown/toolcall-fast",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-23T19:03:06.008707+00:00",
+    "details": "$0.04 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8eb24f83ea16d490",
+    "type": "new_model",
+    "model_id": "abliteration-ai/arlen-1",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-23T19:03:06.008707+00:00",
+    "details": "$3 in / $10 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2365e9f48192600d",
+    "type": "new_model",
+    "model_id": "arlen-1",
+    "provider": "Venice AI",
+    "detected_at": "2026-12-23T19:03:06.008707+00:00",
+    "details": "$3.75 in / $12.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "63decbe74a21163c",
     "type": "new_model",
     "model_id": "coze-2.2-turbo",
