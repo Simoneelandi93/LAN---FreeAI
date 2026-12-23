@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "93fbab8de5f642d4",
+    "type": "price_change",
+    "model_id": "alibaba/qwen3.7-max",
+    "provider": "Cloudflare AI Gateway, LLM Gateway, SandBase, Vercel AI Gateway",
+    "detected_at": "2026-12-23T18:32:41.987787+00:00",
+    "details": "Input: $1.25 -> $2.5; output: $3.75 -> $7.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "998d7018a072c9d7",
+    "type": "price_change",
+    "model_id": "juice/juice-1",
+    "provider": "Kilo Gateway, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-23T18:32:41.987787+00:00",
+    "details": "Input: $3.2 -> $4; output: $17.6 -> $22",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "eda538ae7e33fa92",
     "type": "price_change",
     "model_id": "kimi-k3.2-flash",
