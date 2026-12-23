@@ -6860,7 +6860,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "venice/deepseek-v4-1-flash-1214",
@@ -8490,7 +8491,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "venice/openai-gpt-55",
@@ -38574,7 +38576,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "mistral/mistral-medium-2604",
@@ -38999,7 +39002,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "mistral/ministral-8b-2512",
@@ -42034,7 +42038,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "kenari/gpt-6-luna",
@@ -53294,7 +53299,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "llmgateway-providers/mistral/mistral-large-2512",
@@ -53524,7 +53530,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "llmgateway-providers/mistral/ministral-8b-2512",
@@ -90895,7 +90902,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "trustedrouter/mistralai/devstral-small-2507",
@@ -90975,7 +90983,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "trustedrouter/mistralai/ministral-8b-2512",
@@ -126042,7 +126051,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "abacus/gpt-6-luna",
@@ -127103,7 +127113,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "abacus/gpt-5.3-codex",
@@ -186821,7 +186832,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "openrouter/mistralai/mistral-large-2512",
@@ -187002,7 +187014,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "openrouter/mistralai/ministral-8b-2512",
@@ -208853,6 +208866,7 @@
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
     },
+    "llm_stats_id": "mistral-5-nano",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -209032,6 +209046,7 @@
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
     },
+    "llm_stats_id": "mistral-5-flash",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -276707,7 +276722,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "vercel/mistral/mistral-embed",
@@ -276855,7 +276871,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "vercel/mistral/mistral-small",
@@ -300116,7 +300133,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "edenai/command-a-03-2025",
@@ -304170,7 +304188,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "edenai/gpt-5.3-codex",
@@ -318104,7 +318123,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "concentrate/gpt-6-luna",
@@ -320774,7 +320794,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "concentrate/qwen3.8-2.4t-a95b",
@@ -368187,7 +368208,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "llmgateway/gpt-6-luna",
@@ -371467,7 +371489,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "llmgateway/gpt-5.3-codex",
@@ -401908,7 +401931,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-nano",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-nano"
   },
   {
     "id": "nano-gpt/mistralai/devstral-small-2505",
@@ -402115,7 +402139,8 @@
       "mode": "chat",
       "source": "https://docs.mistral.ai/models/mistral-5-flash",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "mistral-5-flash"
   },
   {
     "id": "nano-gpt/mistralai/ministral-8b-2512",
@@ -447704,6 +447729,7 @@
     "output_price_per_m": 0.3,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "mistral-5-flash",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -447749,6 +447775,7 @@
     "output_price_per_m": 0.15,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "mistral-5-nano",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
