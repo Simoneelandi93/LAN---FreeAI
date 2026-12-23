@@ -58864,7 +58864,25 @@
     "input_price_per_m": 3.75,
     "output_price_per_m": 12.5,
     "is_free": false,
-    "source_url": "https://models.dev/providers/venice/"
+    "source_url": "https://models.dev/providers/venice/",
+    "litellm": {
+      "litellm_key": "abliteration/arlen-1",
+      "litellm_provider": "abliteration",
+      "model_name": "arlen-1",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "input_cost_per_token": 3e-06,
+      "output_cost_per_token": 1e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.abliteration.ai/pricing",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "venice/aion-labs-aion-3-0",
@@ -172365,7 +172383,25 @@
     "input_price_per_m": 1,
     "output_price_per_m": 2,
     "is_free": false,
-    "source_url": "https://models.dev/providers/abliteration-ai/"
+    "source_url": "https://models.dev/providers/abliteration-ai/",
+    "litellm": {
+      "litellm_key": "abliteration/abliterated-model-large-flash-v2",
+      "litellm_provider": "abliteration",
+      "model_name": "abliterated-model-large-flash-v2",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input_cost_per_token": 1e-06,
+      "output_cost_per_token": 2e-06,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.abliteration.ai/pricing",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "abliteration-ai/abliterated-model-large-flash",
@@ -252941,7 +252977,7 @@
       "supports_function_calling": true,
       "supports_prompt_caching": false,
       "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_response_schema": true,
       "mode": "chat",
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-7.html",
       "supported_endpoints": [
@@ -254017,7 +254053,7 @@
       "supports_function_calling": true,
       "supports_prompt_caching": false,
       "supports_tool_choice": true,
-      "supports_response_schema": null,
+      "supports_response_schema": true,
       "mode": "chat",
       "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-xai-grok-4-7.html",
       "supported_endpoints": [
@@ -502117,7 +502153,25 @@
     "input_price_per_m": 1,
     "output_price_per_m": 2,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "litellm": {
+      "litellm_key": "abliteration/abliterated-model-large-flash-v2",
+      "litellm_provider": "abliteration",
+      "model_name": "abliterated-model-large-flash-v2",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 262144,
+      "input_cost_per_token": 1e-06,
+      "output_cost_per_token": 2e-06,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.abliteration.ai/pricing",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "nano-gpt/abliteration-ai/arlen-1",
@@ -502148,7 +502202,25 @@
     "input_price_per_m": 3,
     "output_price_per_m": 10,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "litellm": {
+      "litellm_key": "abliteration/arlen-1",
+      "litellm_provider": "abliteration",
+      "model_name": "arlen-1",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "input_cost_per_token": 3e-06,
+      "output_cost_per_token": 1e-05,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.abliteration.ai/pricing",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "nano-gpt/abliteration-ai/abliterated-model-large-flash",
