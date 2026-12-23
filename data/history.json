@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "009f2f912a61d398",
+    "type": "new_model",
+    "model_id": "inference.net/qwen3.6-35b-a3b",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-23T13:03:30.998729+00:00",
+    "details": "$0.1 in / $0.88 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "05b5819caa470ae4",
+    "type": "new_model",
+    "model_id": "inference.net/inkling-2-mini",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-23T13:03:30.998729+00:00",
+    "details": "$0.06 in / $0.24 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c1a9fe12bbd97874",
+    "type": "new_model",
+    "model_id": "inference.net/gemma-4-26b-a4b-it",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-23T13:03:30.998729+00:00",
+    "details": "$0.08 in / $0.24 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8c81052728959c20",
+    "type": "new_model",
+    "model_id": "consensusprotocol/deepseek-v4.1-flash-1214-uncensored",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-23T13:03:30.998729+00:00",
+    "details": "$0.25 in / $0.65 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "da83a591d2c7e34b",
     "type": "new_model",
     "model_id": "sciforium/deepseek-v4.1-flash-1017",
