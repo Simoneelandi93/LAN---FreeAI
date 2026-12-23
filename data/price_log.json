@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "09b14de9fff0837f",
+    "type": "price_change",
+    "model_id": "claude-opus-5-6",
+    "provider": "Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Venice AI",
+    "detected_at": "2026-12-23T04:32:31.450450+00:00",
+    "details": "Input: $4 -> $2.06; output: $20 -> $10.3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "a16e13627250e290",
+    "type": "price_change",
+    "model_id": "claude-sonnet-5-6",
+    "provider": "Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Venice AI",
+    "detected_at": "2026-12-23T04:32:31.450450+00:00",
+    "details": "Input: $2 -> $1.03; output: $10 -> $5.15",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "e0f77a47dd08b6fb",
     "type": "price_change",
     "model_id": "gpt-5.4-nano",
