@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "ac7399d527113ee2",
+    "type": "new_model",
+    "model_id": "orca/orcacyber-glm-5.4",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-24T01:03:31.431089+00:00",
+    "details": "$2.1 in / $6.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "62d98e9c6fac63ff",
     "type": "new_model",
     "model_id": "scaledown/toolcall-fast",
