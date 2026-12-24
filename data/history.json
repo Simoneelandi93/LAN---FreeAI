@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "0c7b35546668ff7c",
+    "type": "new_model",
+    "model_id": "eu.anthropic.claude-fable-5-2",
+    "provider": "Amazon Bedrock",
+    "detected_at": "2026-12-24T14:32:32.889660+00:00",
+    "details": "$8.8 in / $44 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "feb528526a484699",
     "type": "new_model",
     "model_id": "flexai/muse-glimmer-1.5",
