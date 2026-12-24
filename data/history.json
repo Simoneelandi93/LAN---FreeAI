@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "345f245004bacc25",
+    "type": "new_model",
+    "model_id": "hy4.1-flash",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-24T15:32:44.289849+00:00",
+    "details": "$0.321 in / $0.642 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0c7b35546668ff7c",
     "type": "new_model",
     "model_id": "eu.anthropic.claude-fable-5-2",
