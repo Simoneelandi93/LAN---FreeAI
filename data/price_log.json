@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "5433724aa7e9f7cf",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.1-FP8",
+    "provider": "GMI Cloud",
+    "detected_at": "2026-12-24T19:32:23.523704+00:00",
+    "details": "Input: $0.98 -> $1.4; output: $3.08 -> $4.4",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "eafd5688e1dc0574",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",

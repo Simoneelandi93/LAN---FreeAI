@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "da04e34ff374a8a0",
+    "type": "new_model",
+    "model_id": "gpt-6.3-astra-fast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-24T19:32:23.523704+00:00",
+    "details": "$16 in / $80 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6b66d6cb026cd079",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-1214-ultrafast",
+    "provider": "Token Harbor",
+    "detected_at": "2026-12-24T19:32:23.523704+00:00",
+    "details": "$0.375 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0e2e7090388ead41",
     "type": "new_model",
     "model_id": "uncensoredlabs/mistral-5-nano-abliterated",
