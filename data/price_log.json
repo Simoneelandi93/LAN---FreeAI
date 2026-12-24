@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "c103d6f45b80a339",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.4",
+    "provider": "Abacus, Baseten, Friendli, Hugging Face, Keln, Nebius Token Factory, Novita AI",
+    "detected_at": "2026-12-24T04:32:32.306286+00:00",
+    "details": "Input: $1.4 -> $1.2; output: $4.4 -> $4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "54023f7d4c443d80",
+    "type": "price_change",
+    "model_id": "Ergo",
+    "provider": "Cortecs, Ollama Cloud, Wafer",
+    "detected_at": "2026-12-24T04:32:32.306286+00:00",
+    "details": "Input: $1.02 -> $1; output: $3.06 -> $3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "d5e8108747e3c485",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",

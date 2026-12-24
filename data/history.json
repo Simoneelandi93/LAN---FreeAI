@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "a6569b9e2a625026",
+    "type": "new_model",
+    "model_id": "nemotron-3.5-super",
+    "provider": "Ollama Cloud",
+    "detected_at": "2026-12-24T04:32:32.306286+00:00",
+    "details": "$0.19 in / $0.63 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "ac7399d527113ee2",
     "type": "new_model",
     "model_id": "orca/orcacyber-glm-5.4",
