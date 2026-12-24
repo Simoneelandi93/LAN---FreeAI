@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "755db6e21da2fde9",
+    "type": "price_change",
+    "model_id": "zai-org/glm-5.4",
+    "provider": "Abacus, Baseten, Friendli, Hugging Face, Keln, Nebius Token Factory, Novita AI, ai&",
+    "detected_at": "2026-12-24T12:35:07.266629+00:00",
+    "details": "Input: $1.2 -> $0.84; output: $4 -> $2.8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "47c46455cb38d479",
     "type": "price_change",
     "model_id": "xiaomi/mimo-v2.6-pro",
