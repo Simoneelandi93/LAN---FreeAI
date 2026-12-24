@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "90dcb21cc072185f",
+    "type": "new_model",
+    "model_id": "tencent/hy4.1-flash",
+    "provider": "Kilo Gateway, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-24T07:04:00.480883+00:00",
+    "details": "$0.035 in / $0.1405 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "a6569b9e2a625026",
     "type": "new_model",
     "model_id": "nemotron-3.5-super",
