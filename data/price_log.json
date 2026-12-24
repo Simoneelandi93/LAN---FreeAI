@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "7ae47f32f9cd505a",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.3",
+    "provider": "Abacus, Arcee, Baseten, Chutes, CloudFerro Sherlock, CommandCode, CoreWeave, Crusoe, Deep Infra, Doubleword, Entrim, Friendli, Hetzner, Hugging Face, Inceptron, Inference APIs, LithosAI, Modal, Modular, Nebius Token Factory, Novita AI, RunInfra, Runcrate, SiliconFlow, SiliconFlow (China), Tenstorrent, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $0.0698 -> $0.34; output: $1.32 -> $0.8",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "adc152dee2ca36a9",
+    "type": "price_change",
+    "model_id": "~glm-latest",
+    "provider": "Eden AI, Privatemode, The Grid AI",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $1.3 -> $1.19; output: $4 -> $3.74",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "01c63b5bd0c1bf78",
+    "type": "price_change",
+    "model_id": "qwen3-30b-a3b-instruct-2507",
+    "provider": "Cortecs, Eden AI, Qiniu",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $0.095 -> $0.1; output: $0.287 -> $0.3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "617bf773bb94b7e8",
+    "type": "price_change",
+    "model_id": "muse-glimmer-1-5",
+    "provider": "Concentrate, DevPass (LLM Gateway), Venice AI",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $0.3 -> $0.291; output: $1.2 -> $1.164",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "c116919664dacca1",
+    "type": "price_change",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "provider": "Deep Infra, Hugging Face",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $0.3 -> $0.27; output: $1.2 -> $1.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "e2c3fca34442821b",
+    "type": "price_change",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-24T13:03:29.570120+00:00",
+    "details": "Input: $0.147 -> $0.148; output: $1.532 -> $1.534",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "755db6e21da2fde9",
     "type": "price_change",
     "model_id": "zai-org/glm-5.4",
