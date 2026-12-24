@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "383678557116c342",
+    "type": "new_model",
+    "model_id": "vercel/auto",
+    "provider": "Vercel AI Gateway",
+    "detected_at": "2026-12-24T08:33:01.119650+00:00",
+    "details": "Pricing unavailable",
+    "alerted": false
+  },
+  {
     "event_id": "90dcb21cc072185f",
     "type": "new_model",
     "model_id": "tencent/hy4.1-flash",
