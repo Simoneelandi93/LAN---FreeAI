@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "8f05f3111017be40",
+    "type": "new_model",
+    "model_id": "moonshotai/kimi-k3.2-flash",
+    "provider": "OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-25T18:04:23.349352+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "c40742d955c2ab70",
+    "type": "new_model",
+    "model_id": "mindlab/macaron-v1.1-venti-ultra",
+    "provider": "Alibaba",
+    "detected_at": "2026-12-25T18:04:23.349352+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b47bd10575653ce2",
+    "type": "new_model",
+    "model_id": "mindlab/macaron-v1.1-venti-max",
+    "provider": "Alibaba",
+    "detected_at": "2026-12-25T18:04:23.349352+00:00",
+    "details": "$4 in / $20 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "13367cbb0c6d1184",
     "type": "new_model",
     "model_id": "zai-org/GLM-5.3-Prime",
