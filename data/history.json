@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "433614457e44370c",
+    "type": "new_model",
+    "model_id": "thaumic-ai/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "2121dd8d6f529952",
+    "type": "new_model",
+    "model_id": "thaumic-ai/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "44e67a584bad13c1",
+    "type": "new_model",
+    "model_id": "entrim/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.18 in / $0.54 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "07283c844bf5eb89",
+    "type": "new_model",
+    "model_id": "entrim/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.18 in / $0.54 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e65b9a470b28ecb9",
+    "type": "new_model",
+    "model_id": "lyber/cyberseek-1214",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.33 in / $1.33 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "f5ffd21b0e62757a",
+    "type": "new_model",
+    "model_id": "lyber/hy4.1-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "$0.05 in / $0.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "928897ed6c5e2cca",
+    "type": "new_model",
+    "model_id": "krea-3",
+    "provider": "Kenari",
+    "detected_at": "2026-12-25T13:03:28.313112+00:00",
+    "details": "Pricing unavailable",
+    "alerted": false
+  },
+  {
     "event_id": "18daec19e8819f37",
     "type": "new_model",
     "model_id": "morph-glm54",
