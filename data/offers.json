@@ -1652,7 +1652,7 @@
     "source_url": "https://aihubmix.com",
     "base_url": "https://api.aihubmix.com/v1",
     "notes": "AIHubMix provides promotional zero-cost endpoints accessible via self-service sign-up without credit cards, subject to global limits. | access: api_key | verified: live-probe | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1703,7 +1703,7 @@
     "source_url": "https://antigravity.google/pricing",
     "base_url": "",
     "notes": "Free tier is available via Google account authentication without a payment instrument, supporting Gemini 4 Hydrogen as the default model. | access: login | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1720,7 +1720,7 @@
     "source_url": "https://support.bolt.new/account-and-subscription/tokens",
     "base_url": "",
     "notes": "Free tier includes up to 1,000,000 tokens per month with a 300,000 daily token cap, plus free hosting up to 10 GB bandwidth and 333,333 requests. No credit card required. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1737,7 +1737,7 @@
     "source_url": "https://www.braintrust.dev/pricing",
     "base_url": "https://api.braintrust.dev/v1/proxy",
     "notes": "The Starter plan provides 10 Braintrust credits per month, which can be used for built-in inference. Usage beyond this allowance requires enabling on-demand billing. | access: api_key | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1771,7 +1771,7 @@
     "source_url": "https://cursor.com/pricing",
     "base_url": "",
     "notes": "The free tier provides limited usage of Grok Build's own models. Third-party models are not available on the free tier. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1788,7 +1788,7 @@
     "source_url": "https://devin.ai/pricing",
     "base_url": "",
     "notes": "Devin Free tier offers a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. 2 concurrent sessions in Free mode per user. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1839,7 +1839,7 @@
     "source_url": "https://www.framer.com/pricing",
     "base_url": "",
     "notes": "500 AI credits are provided monthly for workspaces without active subscriptions. No credit card is required to sign up. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1856,7 +1856,7 @@
     "source_url": "https://github.com/features/copilot",
     "base_url": "",
     "notes": "Copilot Free is restricted to individual developers without organizational or enterprise access, limited to 2000 completions per month, and excludes Copilot Chat skills in IDEs. | access: login | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1890,7 +1890,7 @@
     "source_url": "https://huggingface.co/docs/hub/spaces-overview",
     "base_url": "",
     "notes": "Hugging Face Spaces provides free hosting for up to 2 Gradio Spaces with ZeroGPU compute access for personal accounts in good standing. | access: login | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1924,7 +1924,7 @@
     "source_url": "https://www.kaggle.com/docs/efficient-gpu-usage",
     "base_url": "",
     "notes": "Phone verification is required to unlock accelerators and internet access; no credit card required. | access: login | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1941,7 +1941,7 @@
     "source_url": "https://kilo.ai/gateway",
     "base_url": "https://api.kilo.ai/v1",
     "notes": "Kilo Gateway offers free models with standard rate limits. No credit card required. | access: api_key | verified: live-probe",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1975,7 +1975,7 @@
     "source_url": "https://kiro.dev/pricing",
     "base_url": "",
     "notes": "Free tier users are limited to 50 credits per month and have access to the specified free tier models. | access: login | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -1992,7 +1992,7 @@
     "source_url": "https://console.liquid.ai",
     "base_url": "https://console.liquid.ai",
     "notes": "Personal workspace starts with a one-time $2 trial credit, valid for 364 days with no card required initially. | access: api_key | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2009,7 +2009,7 @@
     "source_url": "https://docs.lovable.dev/introduction/credits-and-usage",
     "base_url": "",
     "notes": "Lovable provides a rate-limited free tier for developers with daily build and chat allowances, requiring no upfront credit card. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2026,7 +2026,7 @@
     "source_url": "https://portal.nousresearch.com/api-docs",
     "base_url": "https://inference-api.nousresearch.com/v1",
     "notes": "Nous Portal offers free models with 50 requests/minute and 500,000 tokens/minute. Free account registration required, no credit card required. | access: api_key | verified: live-probe",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2043,7 +2043,7 @@
     "source_url": "https://omni-hub-api.vercel.app/",
     "base_url": "https://omni-hub-api.vercel.app/v1",
     "notes": "Free zero-key OpenAI-compatible API. No signup or API key required. | access: bundled | verified: live-probe | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2060,7 +2060,7 @@
     "source_url": "https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a",
     "base_url": "https://opencsg.com/aigateway/v1",
     "notes": "One-time signup/trial credits, not a permanent free tier. Registration plus real-name verification grants a CNY 30 token voucher. Vouchers valid 3 months, no card required. | access: api_key | verified: live-probe | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2077,7 +2077,7 @@
     "source_url": "https://docs.qoder.com/account/pricing",
     "base_url": "",
     "notes": "Account login required, no credit card required. Includes a 14-day Pro trial with 300 credits for new users, followed by ongoing access to basic models with daily and monthly limits. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2094,7 +2094,7 @@
     "source_url": "https://docs.replit.com/help/pricing-and-plans",
     "base_url": "",
     "notes": "Starter plan is deprecated for new signups as of November 2026. Existing Starter builders keep a limited Free Mode allowance. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2111,7 +2111,7 @@
     "source_url": "https://www.requesty.ai/pricing",
     "base_url": "https://router.requesty.ai/v1",
     "notes": "Requesty offers free models with 200 requests/day per account. Email registration required, no credit card required. | access: api_key | verified: live-probe",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2161,8 +2161,8 @@
     "status": "active",
     "source_url": "https://synap402.com/ai/account.html",
     "base_url": "https://synap402.com/v1",
-    "notes": "Synap provides a no-card free tier for qwen3-coder-30b through an OpenAI-compatible API, granting 100,000 tokens and 50 requests per day upon Google or email sign-in. | access: api_key | verified: live-probe",
-    "checked_at": "2026-12-24",
+    "notes": "Synap provides a no-card free tier for qwen3-coder-30b through an OpenAI-compatible API, granting 100,000 tokens and 50 requests per day upon Google, GitHub or email sign-in. | access: api_key | verified: live-probe",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2179,7 +2179,7 @@
     "source_url": "https://www.trae.ai/pricing",
     "base_url": "",
     "notes": "Free tier provides auto-mode usage with a limited allowance and 5,000 monthly autocompletions. No payment method required. Documentation contains conflicting information on whether the allowance is one-time or monthly. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2196,7 +2196,7 @@
     "source_url": "https://v0.app/docs/pricing",
     "base_url": "",
     "notes": "New users receive a one-time $5 credit grant, and the Free plan includes a daily limit of 7 messages. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   },
   {
@@ -2213,7 +2213,7 @@
     "source_url": "https://docs.windsurf.com/windsurf/accounts/usage",
     "base_url": "",
     "notes": "Transitioned to a quota-based daily/weekly usage allowance system in March 2026. | access: bundled | verified: docs | quota: not published",
-    "checked_at": "2026-12-24",
+    "checked_at": "2026-12-25",
     "data_source": "freeinference"
   }
 ]
