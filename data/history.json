@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "13367cbb0c6d1184",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.3-Prime",
+    "provider": "Chutes",
+    "detected_at": "2026-12-25T15:32:17.551173+00:00",
+    "details": "$1.867 in / $5.867 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0b81fe6e25d2d3cd",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/hy4p1-flash",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-25T15:32:17.551173+00:00",
+    "details": "$0.07 in / $0.281 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fca270005c31e573",
+    "type": "new_model",
+    "model_id": "infer/gpt-5.6-luna:low-cost",
+    "provider": "Infer by Flow7",
+    "detected_at": "2026-12-25T15:32:17.551173+00:00",
+    "details": "$0.06 in / $0.27 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "433614457e44370c",
     "type": "new_model",
     "model_id": "thaumic-ai/deepseek-v4.1-flash-1214",
