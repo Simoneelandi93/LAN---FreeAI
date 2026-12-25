@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "2d61b98db21a48b1",
+    "type": "price_change",
+    "model_id": "gemini-3.8-flash",
+    "provider": "302.AI, AIGROW, AIHubMix, Abacus, Bumo Router, Concentrate, Cortecs, DevPass (LLM Gateway), DotHoosh, Eden AI, Ezkielyna, FrogBot, Gisoo, Google, Neon, OpenCode, Opper, Requesty, Respan, SAP AI Core, SayGM, SteadyRouter, Token Harbor, UplinkSwitch, Venice AI, Vertex, Vivgrid",
+    "detected_at": "2026-12-25T19:32:25.875303+00:00",
+    "details": "Input: $0.375 -> $0.162917; output: $1.875 -> $0.814584",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "67a863e604b29dc1",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.3",
