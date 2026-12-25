@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "67a863e604b29dc1",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.3",
+    "provider": "Abacus, Arcee, Baseten, Chutes, CloudFerro Sherlock, CommandCode, CoreWeave, Crusoe, Deep Infra, Doubleword, Entrim, Friendli, Hetzner, Hugging Face, Inceptron, Inference APIs, LithosAI, Modal, Modular, Nebius Token Factory, Novita AI, RunInfra, Runcrate, SiliconFlow, SiliconFlow (China), Tenstorrent, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.34 -> $0.0774; output: $0.8 -> $1.554",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "1a2c84f4ac612a18",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.013 -> $0.02; output: $0.21 -> $0.1",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "6d5127171425e656",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "Ambient, Arcee, Infersia, IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, Modular, NEAR AI Cloud, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.04368 -> $0.04; output: $0.25 -> $0.25",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "a313169d674918a5",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "provider": "AI/ML API, Arcee, CommandCode, CrossModel, IteraCompute, Kilo Gateway, Klavo AI, Logits, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Pareto Inference, SparrowCodes, Standard Compute, TensorX, Tokenify, TrustedRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.01055 -> $0.01055; output: $0.2532 -> $0.24",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "3aafb91490486836",
+    "type": "price_change",
+    "model_id": "Amazon-FMR/Ergo",
+    "provider": "Hugging Face, Keln, ai&",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.9 -> $0.9; output: $2.7 -> $2.1",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "135585ac233ec8b4",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "Input: $0.013 -> $0.02; output: $0.21 -> $0.1",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "513cb2851ddeacfb",
     "type": "price_change",
     "model_id": "gemini-3.1-pro-preview",

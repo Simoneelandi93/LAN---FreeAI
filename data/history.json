@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "64875697b5d8374f",
+    "type": "new_model",
+    "model_id": "inclusionai/ling-3.3-flash",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-25T18:32:43.916916+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "8f05f3111017be40",
     "type": "new_model",
     "model_id": "moonshotai/kimi-k3.2-flash",
