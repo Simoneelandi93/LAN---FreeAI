@@ -265352,7 +265352,25 @@
     "input_price_per_m": 0.07,
     "output_price_per_m": 0.281,
     "is_free": false,
-    "source_url": "https://models.dev/providers/fireworks-ai/"
+    "source_url": "https://models.dev/providers/fireworks-ai/",
+    "litellm": {
+      "litellm_key": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+      "litellm_provider": "fireworks_ai",
+      "model_name": "accounts/fireworks/models/hy4p1-flash",
+      "max_input_tokens": 524288,
+      "max_output_tokens": 0,
+      "input_cost_per_token": 7e-08,
+      "output_cost_per_token": 2.81e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "fireworks-ai/accounts/fireworks/models/deepseek-v4p1-flash",
