@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "56dbdaf843c74582",
+    "type": "price_change",
+    "model_id": "hy4.1-flash",
+    "provider": "Cortecs, Kenari",
+    "detected_at": "2026-12-25T04:32:53.533096+00:00",
+    "details": "Input: $0.321 -> $0.0694; output: $0.642 -> $0.2778",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "cebef40c3adc1cdc",
     "type": "price_change",
     "model_id": "z-ai/glm-5.3",
