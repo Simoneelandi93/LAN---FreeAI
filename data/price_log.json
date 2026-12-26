@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "7132cf2576b1d070",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.3",
+    "provider": "Abacus, Arcee, Baseten, Chutes, CloudFerro Sherlock, CommandCode, CoreWeave, Crusoe, Deep Infra, Doubleword, Entrim, Friendli, Hetzner, Hugging Face, Inceptron, Inference APIs, LithosAI, Modal, Modular, Nebius Token Factory, Novita AI, RunInfra, Runcrate, SiliconFlow, SiliconFlow (China), Tenstorrent, Together AI, TrustedTokens, ai&",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.0774 -> $0.34; output: $1.554 -> $0.8",
+    "direction": "mixed",
+    "in_direction": "increase",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "8d6245ab04954ac4",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.089 -> $0.069; output: $0.148 -> $0.116",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "231f022a0e7614c2",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.2",
+    "provider": "Arcee, Baseten, CommandCode, CoreWeave, Deep Infra, Friendli, HPC-AI, Hugging Face, Nebius Token Factory, Novita AI, SiliconFlow, SiliconFlow (China), Together AI, Venice AI, evroc",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.5625 -> $0.55; output: $1.8 -> $1.8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "08889debbd4cc097",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "Ambient, Arcee, Infersia, IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, Modular, NEAR AI Cloud, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.04 -> $0.04368; output: $0.25 -> $0.25",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "a1ac9e9b3965bdb6",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "provider": "AI/ML API, Arcee, CommandCode, CrossModel, IteraCompute, Kilo Gateway, Klavo AI, Logits, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Pareto Inference, SparrowCodes, Standard Compute, TensorX, Tokenify, TrustedRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.01055 -> $0.01055; output: $0.24 -> $0.2532",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "dae0c03e54b87585",
+    "type": "price_change",
+    "model_id": "zai-org/glm-5.4",
+    "provider": "Abacus, Baseten, Chutes, Deep Infra, Friendli, Hugging Face, Keln, Nebius Token Factory, Novita AI, ai&",
+    "detected_at": "2026-12-26T07:03:33.715973+00:00",
+    "details": "Input: $0.5 -> $0.84; output: $1.9 -> $2.8",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "4b2549f81cf88dc9",
     "type": "price_change",
     "model_id": "moonshotai/kimi-k3.1-pro:tee",
