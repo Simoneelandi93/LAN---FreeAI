@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "0017da4f65cd02b4",
+    "type": "new_model",
+    "model_id": "umans-glm-5.4",
+    "provider": "Umans AI, Umans AI Coding Plan",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "7a62b34a359222bb",
     "type": "new_model",
     "model_id": "mistralai/mistral-nemo:tee",

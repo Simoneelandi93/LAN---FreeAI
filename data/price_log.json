@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "f63617078a6cea8f",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-27b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SiliconFlow, SiliconFlow (China), TrustedRouter",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "Input: $0 -> $0.086; output: $0 -> $0.688",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "dcf8b9bb72f22b32",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-122b-a10b",
+    "provider": "Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, Novita AI, OpenRouter, OrcaRouter, SiliconFlow, TensorX, TrustedRouter",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "Input: $0 -> $0.115; output: $0 -> $0.917",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "da5f7a4eab42168e",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-35b-a3b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, Merge Gateway, Mixlayer, NanoGPT, Novita AI, OpenRouter, OrcaRouter, SiliconFlow, SiliconFlow (China), TrustedRouter",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "Input: $0 -> $0.057; output: $0 -> $0.459",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "324269e612fab3a6",
+    "type": "price_change",
+    "model_id": "qwen/qwen3.5-397b-a17b",
+    "provider": "Deep Infra, Hugging Face, Kilo Gateway, LLMTR, Merge Gateway, Mixlayer, NanoGPT, Novita AI, OpenRouter, OrcaRouter, Phala, SOKKAN Router, SiliconFlow, Thinking Machines, TokenGo, TrustedRouter",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "Input: $0 -> $0.172; output: $0 -> $1.032",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "92b254df69237bb6",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "provider": "Abacus, Baseten, Chutes, CoreWeave, Deep Infra, Doubleword, Hugging Face, Keln, Nebius Token Factory, SiliconFlow, ai&",
+    "detected_at": "2026-12-26T19:32:37.986399+00:00",
+    "details": "Input: $0 -> $0.85; output: $0 -> $2.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "30fb8fd9a4d321e6",
     "type": "price_change",
     "model_id": "tencent/hy3",
