@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "9e9ad4f21763af11",
+    "type": "new_model",
+    "model_id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T13:02:57.450309+00:00",
+    "details": "$0.04 in / $0.16 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "40ea5b2beba55652",
     "type": "new_model",
     "model_id": "tencent/Hy4.1-Flash-TEE",

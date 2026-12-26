@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "47b283ec9f46e37c",
+    "type": "price_change",
+    "model_id": "TEE/qwen3.8-27b-uncensored-fp8",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T13:02:57.450309+00:00",
+    "details": "Input: $0.06 -> $0.1; output: $1.5 -> $2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "4402740c5328c43b",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.2",
