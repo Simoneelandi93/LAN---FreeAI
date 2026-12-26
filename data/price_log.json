@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "30fb8fd9a4d321e6",
+    "type": "price_change",
+    "model_id": "tencent/hy3",
+    "provider": "Kilo Gateway, LLM Gateway, NanoGPT, Novita AI, OrcaRouter, SiliconFlow, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "Input: $0.066 -> $0.132; output: $0.26 -> $0.528",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9f3d9b9b07753ecb",
+    "type": "price_change",
+    "model_id": "~moonshotai/kimi-pro-latest:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "Input: $4 -> $2; output: $20 -> $10",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "47b283ec9f46e37c",
     "type": "price_change",
     "model_id": "TEE/qwen3.8-27b-uncensored-fp8",

@@ -1,5 +1,95 @@
 [
   {
+    "event_id": "7a62b34a359222bb",
+    "type": "new_model",
+    "model_id": "mistralai/mistral-nemo:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "96e29798163e8dbb",
+    "type": "new_model",
+    "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.1 in / $0.32 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "52e340e702f3d80e",
+    "type": "new_model",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.17 in / $0.65 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "28cefc3b1429589f",
+    "type": "new_model",
+    "model_id": "qwen/qwen3-coder-next:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.11 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "89612690b0634830",
+    "type": "new_model",
+    "model_id": "obliteratus/glm-5.4-obliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$1.2 in / $2.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8360f5053bdb2dd6",
+    "type": "new_free_model",
+    "model_id": "z-ai/glm-5.4-uncensored:free",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
+    "event_id": "e58e9142c7fb7882",
+    "type": "new_model",
+    "model_id": "TEE/hy4.1-flash",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "32c971510b5a3d7b",
+    "type": "new_model",
+    "model_id": "TEE/qwen3-coder-next",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.11 in / $0.8 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "33c8de309e180f40",
+    "type": "new_model",
+    "model_id": "TEE/qwen3-vl-30b-a3b-instruct",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.17 in / $0.65 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "21496c5a76443837",
+    "type": "new_model",
+    "model_id": "TEE/mistral-nemo-instruct-2407",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-26T18:32:49.484084+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9e9ad4f21763af11",
     "type": "new_model",
     "model_id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
