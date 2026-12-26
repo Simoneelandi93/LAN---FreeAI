@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "01ed9ff88ff4187e",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-26T01:03:46.318825+00:00",
+    "details": "Input: $0.069 -> $0.089; output: $0.115 -> $0.148",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "2575876b9e6394e7",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.4",
+    "provider": "Abacus, Baseten, Chutes, Deep Infra, Friendli, Hugging Face, Keln, Nebius Token Factory, Novita AI, ai&",
+    "detected_at": "2026-12-26T01:03:46.318825+00:00",
+    "details": "Input: $0.84 -> $0.5; output: $2.8 -> $1.9",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "2d61b98db21a48b1",
     "type": "price_change",
     "model_id": "gemini-3.8-flash",
