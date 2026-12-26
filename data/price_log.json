@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "4402740c5328c43b",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.2",
+    "provider": "Arcee, Baseten, CommandCode, CoreWeave, Deep Infra, Friendli, HPC-AI, Hugging Face, Nebius Token Factory, Novita AI, SiliconFlow, SiliconFlow (China), Together AI, Venice AI, evroc",
+    "detected_at": "2026-12-26T12:32:32.986072+00:00",
+    "details": "Input: $0.55 -> $0.5625; output: $1.8 -> $1.8",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "f7f8b80de0c205ea",
+    "type": "price_change",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "provider": "Deep Infra, Hugging Face",
+    "detected_at": "2026-12-26T12:32:32.986072+00:00",
+    "details": "Input: $0.25 -> $0.29; output: $1.1 -> $1.2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "7132cf2576b1d070",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.3",
