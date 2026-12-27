@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "6b06c05cccd67a94",
+    "type": "new_model",
+    "model_id": "meta/Muse-Glimmer-1.5-30B-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-27T04:32:28.380311+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5653d8ec42b6c51b",
+    "type": "new_model",
+    "model_id": "deepseek-ai/DeepSeek-V3.2-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-27T04:32:28.380311+00:00",
+    "details": "$0.26 in / $0.42 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "afb922ab7ac57084",
+    "type": "new_model",
+    "model_id": "mistralai/Mistral-Nemo-Instruct-2407-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-27T04:32:28.380311+00:00",
+    "details": "$0.03 in / $0.03 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "3912c30a022aca27",
+    "type": "new_model",
+    "model_id": "kimi/kimi-k3.2-flash",
+    "provider": "OrcaRouter",
+    "detected_at": "2026-12-27T04:32:28.380311+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "170ce9f186d1c5b5",
     "type": "new_model",
     "model_id": "openai/gpt-oss-120b:tee",

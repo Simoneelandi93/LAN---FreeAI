@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "9e04b01ff5f17584",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-27T04:32:28.380311+00:00",
+    "details": "Input: $0.55 -> $0.2; output: $1.4 -> $1.05",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "255170e1f1e1106e",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
