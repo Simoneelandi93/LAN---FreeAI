@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "6a146199fb8bc3a7",
+    "type": "new_model",
+    "model_id": "meta/muse-glimmer-1.5:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-27T07:03:30.197882+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0bc9902b4fc5cc34",
+    "type": "new_model",
+    "model_id": "coralbricks/deepseek-v4.1-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-27T07:03:30.197882+00:00",
+    "details": "$0.29 in / $0.99 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "6b06c05cccd67a94",
     "type": "new_model",
     "model_id": "meta/Muse-Glimmer-1.5-30B-TEE",
