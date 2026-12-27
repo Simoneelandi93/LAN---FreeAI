@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "76fb47d25b1cb27f",
+    "type": "new_model",
+    "model_id": "flexai/inkling-2-mini",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "$0.07275 in / $0.291 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "fb57cb8903518d98",
+    "type": "new_model",
+    "model_id": "TEE/qwen3-30b-a3b-instruct-2507",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "$0.1 in / $0.32 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "6a146199fb8bc3a7",
     "type": "new_model",
     "model_id": "meta/muse-glimmer-1.5:tee",

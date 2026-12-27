@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "b0eaedcb190b1d6a",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "provider": "IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, Standard Compute, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "Input: $0.06 -> $0.06; output: $0.15825 -> $0.18",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9716588a02c76bfc",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "Input: $0.098 -> $0.069; output: $0.164 -> $0.116",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "8eb8853581f54841",
+    "type": "price_change",
+    "model_id": "kimi-k3-1-pro-abliterated",
+    "provider": "DevPass (LLM Gateway), Kenari",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "Input: $1.67 -> $2.33; output: $5.56 -> $7.78",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "c7431425d960feec",
+    "type": "price_change",
+    "model_id": "ZHIPU/GLM-5.2",
+    "provider": "AI/ML API, Alibaba",
+    "detected_at": "2026-12-27T12:33:58.642875+00:00",
+    "details": "Input: $0.31 -> $0.19; output: $2.4 -> $4.4",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "f5d5219f5f3c1df1",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
