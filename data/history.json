@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "feace5a8d0440728",
+    "type": "new_model",
+    "model_id": "glm-5-4-abliterated",
+    "provider": "Kenari",
+    "detected_at": "2026-12-27T15:32:13.327822+00:00",
+    "details": "$1.56 in / $4.67 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "76fb47d25b1cb27f",
     "type": "new_model",
     "model_id": "flexai/inkling-2-mini",
