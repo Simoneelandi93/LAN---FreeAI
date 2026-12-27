@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "170ce9f186d1c5b5",
+    "type": "new_model",
+    "model_id": "openai/gpt-oss-120b:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-27T01:03:37.953281+00:00",
+    "details": "$0.09 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "45bcc9c556407391",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v3.2:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-27T01:03:37.953281+00:00",
+    "details": "$0.26 in / $0.42 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6757d2bcd538aee4",
+    "type": "new_model",
+    "model_id": "gemma-4-12b-it",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-27T01:03:37.953281+00:00",
+    "details": "$0.05 in / $0.25 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0017da4f65cd02b4",
     "type": "new_model",
     "model_id": "umans-glm-5.4",
