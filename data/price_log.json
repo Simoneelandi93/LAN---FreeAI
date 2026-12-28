@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "ec414a9a62596b19",
+    "type": "price_change",
+    "model_id": "zai-org/GLM-5.4",
+    "provider": "Abacus, Baseten, Chutes, Deep Infra, Friendli, Hugging Face, Keln, Nebius Token Factory, Novita AI, ai&",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.84 -> $0.84; output: $2.8 -> $2.4",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "117cf2f672f12789",
+    "type": "price_change",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "provider": "Kilo Gateway, NanoGPT, Nebius Token Factory, OpenRouter, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.025 -> $0.043255; output: $0.1 -> $0.151076",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "80ee1726c69f5c9f",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Fortytwo, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.03587 -> $0.02; output: $0.212055 -> $0.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "202a3b842978dc1b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4-flash-0731",
+    "provider": "IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, Standard Compute, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.06 -> $0.06; output: $0.18 -> $0.15825",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "9f6186fd31781644",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.126 -> $0.14; output: $0.252 -> $0.28",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "5ad7b961c7a37cab",
+    "type": "price_change",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-28T01:03:53.127789+00:00",
+    "details": "Input: $0.15 -> $0.02; output: $0.6 -> $0.1",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "096b5b99aee22d95",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
