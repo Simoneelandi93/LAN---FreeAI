@@ -2215,5 +2215,22 @@
     "notes": "Transitioned to a quota-based daily/weekly usage allowance system in March 2026. | access: bundled | verified: docs | quota: not published",
     "checked_at": "2026-12-27",
     "data_source": "freeinference"
+  },
+  {
+    "id": "system-duo",
+    "provider": "System Duo",
+    "title": "System Duo",
+    "offer_type": "permanent_quota",
+    "models_included": [],
+    "requires_card": false,
+    "quota_requests_day": 756000,
+    "quota_tokens_minute": 60000,
+    "quota_requests_minute": 20,
+    "status": "active",
+    "source_url": "https://app.vllm-sr.ai/",
+    "base_url": "https://app.vllm-sr.ai",
+    "notes": "System Duo is vLLM-SR's free decision-model API: a one-click API key with no account and no credit card, 20 RPM / 60K TPM / 756K RPD for research use. Mobius models speak the System One protocol at POST /v1/systemone or /v1/decisions. | access: api_key | verified: docs",
+    "checked_at": "2026-12-28",
+    "data_source": "freeinference"
   }
 ]
