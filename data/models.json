@@ -116774,7 +116774,6 @@
       "source": "",
       "supported_endpoints": [
         "/v1/chat/completions",
-        "/v1/batch",
         "/v1/responses"
       ]
     }
@@ -298232,8 +298231,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     }
   },
@@ -298287,8 +298285,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     }
   },
@@ -340023,8 +340020,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     },
     "offer": {
@@ -340193,8 +340189,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     },
     "offer": {
@@ -406082,7 +406077,6 @@
       "source": "",
       "supported_endpoints": [
         "/v1/chat/completions",
-        "/v1/batch",
         "/v1/responses"
       ]
     }
@@ -519141,8 +519135,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     }
   },
@@ -519195,8 +519188,7 @@
       "supported_endpoints": [
         "/v1/chat/completions",
         "/v1/responses",
-        "/v1/realtime",
-        "/v1/batch"
+        "/v1/realtime"
       ]
     }
   },
