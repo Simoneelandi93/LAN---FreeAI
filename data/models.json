@@ -2942,7 +2942,8 @@
     "input_price_per_m": 0.3,
     "output_price_per_m": 0.9,
     "is_free": false,
-    "source_url": "https://models.dev/providers/deepinfra/"
+    "source_url": "https://models.dev/providers/deepinfra/",
+    "llm_stats_id": "ling-3.3-flash"
   },
   {
     "id": "deepinfra/deepseek-ai/DeepSeek-V4.1-Flash",
@@ -4717,7 +4718,8 @@
     "input_price_per_m": 0.056,
     "output_price_per_m": 0.2248,
     "is_free": false,
-    "source_url": "https://models.dev/providers/deepinfra/"
+    "source_url": "https://models.dev/providers/deepinfra/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "deepinfra/thinkingmachines/Inkling-2-Mini",
@@ -11665,7 +11667,7 @@
         "/v1/chat/completions"
       ]
     },
-    "llm_stats_id": "hy4-flash"
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "tencent-tokenhub/deepseek-v4.1-flash-1017",
@@ -25253,7 +25255,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "vercel/moonshotai/kimi-k2.6",
@@ -32259,7 +32262,8 @@
     "input_price_per_m": 0.056,
     "output_price_per_m": 0.2248,
     "is_free": false,
-    "source_url": "https://models.dev/providers/vercel/"
+    "source_url": "https://models.dev/providers/vercel/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "vercel/tencent/hy4-flash",
@@ -55961,6 +55965,7 @@
     "output_price_per_m": 0.2248,
     "is_free": false,
     "source_url": "https://models.dev/providers/huggingface/",
+    "llm_stats_id": "hy4.1-flash",
     "offer": {
       "id": "huggingface",
       "provider": "Hugging Face Serverless Inference",
@@ -107634,7 +107639,7 @@
         "/v1/chat/completions"
       ]
     },
-    "llm_stats_id": "hy4-flash"
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "tencent-token-plan-intl/step-5",
@@ -137189,6 +137194,7 @@
         "/v1/chat/completions"
       ]
     },
+    "llm_stats_id": "kimi-k3.2-flash",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -146593,6 +146599,7 @@
     "output_price_per_m": 2.4,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "hy4.1-flash",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -146818,6 +146825,7 @@
     "output_price_per_m": 0.2248,
     "is_free": false,
     "source_url": "https://models.dev/providers/kilo/",
+    "llm_stats_id": "hy4.1-flash",
     "offer": {
       "id": "kilo",
       "provider": "Kilo Gateway",
@@ -189323,7 +189331,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "openrouter/moonshotai/kimi-k2.6",
@@ -194751,7 +194760,8 @@
     "input_price_per_m": 0.6,
     "output_price_per_m": 2.4,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "openrouter/tencent/hy4",
@@ -194863,7 +194873,8 @@
     "input_price_per_m": 0.035,
     "output_price_per_m": 0.1405,
     "is_free": false,
-    "source_url": "https://models.dev/providers/openrouter/"
+    "source_url": "https://models.dev/providers/openrouter/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "openrouter/tencent/hy4-flash",
@@ -217302,7 +217313,8 @@
     "input_price_per_m": 0.321,
     "output_price_per_m": 0.642,
     "is_free": false,
-    "source_url": "https://models.dev/providers/cortecs/"
+    "source_url": "https://models.dev/providers/cortecs/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "cortecs/claude-opus4-5",
@@ -219765,7 +219777,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/kimi-code-plan-global/"
+    "source_url": "https://models.dev/providers/kimi-code-plan-global/",
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "kimi-code-plan-global/kimi-for-coding",
@@ -253832,7 +253845,7 @@
         "/v1/chat/completions"
       ]
     },
-    "llm_stats_id": "hy4-flash"
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "tencent-token-plan/deepseek-v4.1-flash-1017",
@@ -266915,7 +266928,8 @@
     "input_price_per_m": 0.07,
     "output_price_per_m": 0.281,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway/"
+    "source_url": "https://models.dev/providers/llmgateway/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "llmgateway/deepseek-v4-flash-vision-exp",
@@ -299157,7 +299171,8 @@
     "input_price_per_m": 0,
     "output_price_per_m": 0,
     "is_free": false,
-    "source_url": "https://models.dev/providers/kimi-code-plan-cn/"
+    "source_url": "https://models.dev/providers/kimi-code-plan-cn/",
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "kimi-code-plan-cn/kimi-for-coding",
@@ -325760,7 +325775,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "venice/kimi-k3-fast-api",
@@ -386577,7 +386593,8 @@
     "input_price_per_m": 0.0694,
     "output_price_per_m": 0.2778,
     "is_free": false,
-    "source_url": "https://models.dev/providers/kenari/"
+    "source_url": "https://models.dev/providers/kenari/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "kenari/minimax-m3-1-flash",
@@ -412204,7 +412221,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "orcarouter/kimi/kimi-k2.6",
@@ -420681,7 +420699,8 @@
       "mode": "chat",
       "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
       "supported_endpoints": []
-    }
+    },
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "fireworks-ai/accounts/fireworks/models/ultramarine-1-flash",
@@ -424582,7 +424601,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "opencode/claude-sonnet-4-5",
@@ -438524,7 +438544,8 @@
     "input_price_per_m": 0.08,
     "output_price_per_m": 0.32,
     "is_free": false,
-    "source_url": "https://models.dev/providers/crossmodel/"
+    "source_url": "https://models.dev/providers/crossmodel/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "meragpt/restyler-1",
@@ -457427,7 +457448,8 @@
     "input_price_per_m": 0.3,
     "output_price_per_m": 0.9,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "ling-3.3-flash"
   },
   {
     "id": "nano-gpt/prime-intellect/intellect-4",
@@ -458579,7 +458601,8 @@
     "input_price_per_m": 0.15,
     "output_price_per_m": 0.6,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "nano-gpt/TEE/inkling-2-small",
@@ -463843,7 +463866,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "nano-gpt/moonshotai/kimi-k2.6",
@@ -470249,7 +470273,8 @@
     "input_price_per_m": 0.035,
     "output_price_per_m": 0.1405,
     "is_free": false,
-    "source_url": "https://models.dev/providers/nano-gpt/"
+    "source_url": "https://models.dev/providers/nano-gpt/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "nano-gpt/tencent/hy4-flash",
@@ -475481,7 +475506,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "volcengine-coding-plan/deepseek-v4.1-flash-economy",
@@ -484051,7 +484077,8 @@
       "supported_endpoints": [
         "/v1/chat/completions"
       ]
-    }
+    },
+    "llm_stats_id": "kimi-k3.2-flash"
   },
   {
     "id": "opencode-go/hy4-flash",
@@ -484103,7 +484130,7 @@
         "/v1/chat/completions"
       ]
     },
-    "llm_stats_id": "hy4-flash"
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "opencode-go/subq-savant-1.4",
@@ -491950,7 +491977,8 @@
     "input_price_per_m": 0.3165,
     "output_price_per_m": 0.9495,
     "is_free": false,
-    "source_url": "https://models.dev/providers/trustedrouter/"
+    "source_url": "https://models.dev/providers/trustedrouter/",
+    "llm_stats_id": "ling-3.3-flash"
   },
   {
     "id": "trustedrouter/sao10k/l3-lunaris-8b",
@@ -498390,7 +498418,8 @@
     "input_price_per_m": 0.07385,
     "output_price_per_m": 0.296455,
     "is_free": false,
-    "source_url": "https://models.dev/providers/trustedrouter/"
+    "source_url": "https://models.dev/providers/trustedrouter/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "trustedrouter/tencent/hy4-flash",
@@ -526767,7 +526796,8 @@
     "input_price_per_m": 0.07,
     "output_price_per_m": 0.281,
     "is_free": false,
-    "source_url": "https://models.dev/providers/llmgateway-providers/"
+    "source_url": "https://models.dev/providers/llmgateway-providers/",
+    "llm_stats_id": "hy4.1-flash"
   },
   {
     "id": "llmgateway-providers/tencent/glm-5.2",
