@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "d8a6ee54142c534c",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4.1-flash-abliterated-fast",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-28T07:05:20.201079+00:00",
+    "details": "$0.136 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "feace5a8d0440728",
     "type": "new_model",
     "model_id": "glm-5-4-abliterated",
