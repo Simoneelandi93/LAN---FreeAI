@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"b7b8f01398fbaed4fd8b8716d4bfc0d8\"",
-  "fetched_at": "2026-12-28T14:03:50.023778+00:00",
+  "etag": "W/\"a8351db505e92a38b433d0ea5b8bb0c1\"",
+  "fetched_at": "2026-12-28T15:32:39.701919+00:00",
   "payload": {
     "title": "Free Inference",
     "tagline": "Free AI & LLM inference you can build with: an API key, a CLI login, or inference bundled inside a coding tool or builder. Speech-to-text, voice synthesis, code, vision, and reasoning. The test is whether you can ship an artifact you keep — code, an app, an audio file, a site, a design, an agent, a skill. Chat-only free tiers are excluded on purpose.",
@@ -5619,20 +5619,20 @@
         "name": "Synap by Linkrra",
         "url": "https://synap402.com/ai/account.html",
         "free_type": "Rate-limited free",
-        "notes": "Synap provides a no-card free tier for qwen3-coder-30b through an OpenAI-compatible API, granting 100,000 tokens and 50 requests per day upon Google, GitHub or email sign-in.",
+        "notes": "Synap provides a no-card free tier for qwen3-coder-30b through an OpenAI-compatible API, granting 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests per day, upon Google, GitHub or email sign-in.",
         "timeout": "Not published",
         "verified": "2026-12-28",
         "models": [
           {
             "name": "qwen3-coder-30b",
-            "cost": "$0 (100,000 tokens/day account allowance)",
-            "context": "98.3K",
-            "context_tokens": 98300,
+            "cost": "$0 (30,000 tokens/day account allowance; 100,000 on the first day)",
+            "context": "131,072",
+            "context_tokens": 131072,
             "modality": "code",
             "rpm": "10",
             "tpm": "Not published",
-            "rpd": "50",
-            "tpd": "100000",
+            "rpd": "25 (50 on the first day)",
+            "tpd": "30,000 (100,000 on the first day)",
             "verified": "2026-12-28"
           }
         ],
@@ -5878,6 +5878,6 @@
       }
     ],
     "ga_measurement_id": "G-CFXWNKBD7G",
-    "data_version": "37131aa9bffb"
+    "data_version": "05e22028703c"
   }
 }
