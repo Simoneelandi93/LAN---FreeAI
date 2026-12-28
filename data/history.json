@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "d0d4c2cf3b2e2ca8",
+    "type": "new_model",
+    "model_id": "deepinfra/ling-3.3-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "904a30fb8d5c7489",
+    "type": "new_model",
+    "model_id": "ling-3.3-flash",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "$0.3 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "d8a6ee54142c534c",
     "type": "new_model",
     "model_id": "deepseek/deepseek-v4.1-flash-abliterated-fast",

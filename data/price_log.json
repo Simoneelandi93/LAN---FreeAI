@@ -1,5 +1,77 @@
 [
   {
+    "event_id": "b06ec1d101297072",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.049 -> $0.085; output: $0.082 -> $0.142",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "5e42386ed853046e",
+    "type": "price_change",
+    "model_id": "meta/muse-glimmer-1.5",
+    "provider": "Kilo Gateway, NanoGPT, OpenRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.29 -> $0.3; output: $1.2 -> $1.2",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
+    "event_id": "b75735245be5b0cc",
+    "type": "price_change",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "provider": "Deep Infra, Hugging Face",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.29 -> $0.27; output: $1.2 -> $1.08",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "a3c4acaa6caef98b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.1875 -> $0.375; output: $0.75 -> $1.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "c3d58542fe64847b",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.1875 -> $0.375; output: $0.75 -> $1.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "3ce29bd11c16d09e",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+    "provider": "Together AI",
+    "detected_at": "2026-12-28T13:04:29.790332+00:00",
+    "details": "Input: $0.06 -> $0.075; output: $0.24 -> $0.3",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "62fc2a591345891d",
     "type": "price_change",
     "model_id": "glm-5.3-flash-tee",
