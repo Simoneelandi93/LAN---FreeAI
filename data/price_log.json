@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "320acc6ccddbbbf9",
+    "type": "price_change",
+    "model_id": "antdigital/ling-3.2-air",
+    "provider": "Alibaba (China)",
+    "detected_at": "2026-12-28T18:04:21.290964+00:00",
+    "details": "Input: $0.299153 -> $0.074786; output: $0.897458 -> $0.224359",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "b06ec1d101297072",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
