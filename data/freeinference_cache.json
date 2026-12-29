@@ -1,10 +1,10 @@
 {
-  "etag": "W/\"a8351db505e92a38b433d0ea5b8bb0c1\"",
-  "fetched_at": "2026-12-28T15:32:39.701919+00:00",
+  "etag": "W/\"3bafd940823278794c19645407c56241\"",
+  "fetched_at": "2026-12-29T08:05:22.034906+00:00",
   "payload": {
     "title": "Free Inference",
     "tagline": "Free AI & LLM inference you can build with: an API key, a CLI login, or inference bundled inside a coding tool or builder. Speech-to-text, voice synthesis, code, vision, and reasoning. The test is whether you can ship an artifact you keep — code, an app, an audio file, a site, a design, an agent, a skill. Chat-only free tiers are excluded on purpose.",
-    "verified": "2026-12-28",
+    "verified": "2026-12-29",
     "website": "https://freeinference.dev",
     "repo": "https://github.com/surendranb/free-inference",
     "columns": [
@@ -4974,42 +4974,45 @@
         "name": "SambaNova Cloud",
         "url": "https://cloud.sambanova.ai/apis",
         "free_type": "Rate-limited free",
-        "notes": "SambaNova Cloud provides a free developer tier when no payment method is linked.",
+        "notes": "SambaNova Cloud's rate-limit documentation (fetched 2026-12-29) states SambaCloud applies the Developer Tier rate limits to every account, but calling the API requires a linked payment method and purchased credits. Requests from an account with no linked payment method or no credits left return HTTP 402 with the error code PAYMENT_METHOD_REQUIRED. There is no card-free free tier.",
         "timeout": "Not published",
-        "verified": "2026-12-28",
+        "verified": "2026-12-29",
         "models": [
           {
             "name": "gpt-oss-120b",
-            "cost": "$0 (free tier)",
+            "cost": "Purchased credits required",
             "context": "131072",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "20",
+            "rpm": "60",
             "tpm": "Not published",
-            "rpd": "20",
-            "tpd": "200000",
-            "verified": "2026-12-28"
+            "rpd": "12000",
+            "tpd": "20000000",
+            "verified": "2026-12-29"
           },
           {
             "name": "gemma-4-31B-it",
-            "cost": "$0 (free tier)",
+            "cost": "Purchased credits required",
             "context": "131072",
             "context_tokens": 131072,
             "modality": "vision",
-            "rpm": "20",
+            "rpm": "60",
             "tpm": "Not published",
-            "rpd": "20",
-            "tpd": "200000",
-            "verified": "2026-12-28"
+            "rpd": "12000",
+            "tpd": "20000000",
+            "verified": "2026-12-29"
           }
         ],
-        "verified_method": "live-probe",
+        "verified_method": "docs",
+        "docs_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
         "access_method": "api_key",
         "artifact": "code",
         "base_url": "https://api.sambanova.ai/v1",
         "channel": "api",
-        "card_required": false,
-        "status": "active",
+        "card_required": true,
+        "status": "deprecated",
+        "dead": true,
+        "status_reason": "SambaNova docs (2026-12-29): SambaCloud applies Developer Tier rate limits to every account, but calling the API requires a linked payment method and purchased credits; accounts without either return HTTP 402 PAYMENT_METHOD_REQUIRED.",
         "failure_streak": 0,
         "unverified_streak": 0
       },
@@ -5878,6 +5881,6 @@
       }
     ],
     "ga_measurement_id": "G-CFXWNKBD7G",
-    "data_version": "05e22028703c"
+    "data_version": "6a0a7c9f76ab"
   }
 }
