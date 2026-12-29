@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "2d60cc4be0f394dd",
+    "type": "price_change",
+    "model_id": "claude-sonnet-5-6",
+    "provider": "302.AI, AIGROW, AIHubMix, Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Token Harbor, Venice AI",
+    "detected_at": "2026-12-29T19:32:42.958922+00:00",
+    "details": "Input: $1.03 -> $1; output: $5.15 -> $5",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "21a00e17d92a5244",
+    "type": "price_change",
+    "model_id": "claude-opus-5-6",
+    "provider": "302.AI, AIGROW, AIHubMix, Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Token Harbor, Venice AI",
+    "detected_at": "2026-12-29T19:32:42.958922+00:00",
+    "details": "Input: $2.06 -> $2; output: $10.3 -> $10",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "fcd72f81bae4bcd9",
+    "type": "price_change",
+    "model_id": "gemini-helium",
+    "provider": "AIGROW, AIHubMix, Abacus, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, Google, Kenari, OpenCode, Venice AI, Vertex",
+    "detected_at": "2026-12-29T19:32:42.958922+00:00",
+    "details": "Input: $1.5 -> $0.75; output: $7.5 -> $3.75",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "feb35cb5c4c3fdae",
+    "type": "price_change",
+    "model_id": "subq-savant-1.5",
+    "provider": "OpenCode, OpenCode Go, SubQ, Token Harbor",
+    "detected_at": "2026-12-29T19:32:42.958922+00:00",
+    "details": "Input: $0.1 -> $0.05; output: $0.5 -> $0.25",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "2396cfe7109ce7b6",
     "type": "price_change",
     "model_id": "deepseek-ai/DeepSeek-V4-Pro",
