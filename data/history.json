@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "70871dd49029ed10",
+    "type": "new_model",
+    "model_id": "inference.net/deepseek-v4.1-flash-cyber-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T19:03:02.227964+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ee67b8829b666772",
+    "type": "new_model",
+    "model_id": "inference.net/deepseek-v4.1-flash-1214-cyber",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T19:03:02.227964+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "210794c3a028b441",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-cyber-latest",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-29T19:03:02.227964+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "4acb57ea9d8cd99c",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-1214-cyber",
+    "provider": "DevPass (LLM Gateway)",
+    "detected_at": "2026-12-29T19:03:02.227964+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "54c1a206f7f7ed90",
     "type": "new_model",
     "model_id": "kimi-k3-2-flash-261221",
