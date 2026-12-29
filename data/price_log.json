@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "de8e33663439afd0",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-29T13:03:10.652870+00:00",
+    "details": "Input: $0.063 -> $0.083; output: $0.106 -> $0.139",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "1be5ed1bd8a1a68d",
+    "type": "price_change",
+    "model_id": "kimi-k3-tee",
+    "provider": "SayGM",
+    "detected_at": "2026-12-29T13:03:10.652870+00:00",
+    "details": "Input: $2.9355 -> $2.930865; output: $14.6775 -> $14.654325",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "dc268ceb444a7e12",
+    "type": "price_change",
+    "model_id": "meta-models/Muse-Glimmer-1.5-30B",
+    "provider": "Deep Infra, Hugging Face",
+    "detected_at": "2026-12-29T13:03:10.652870+00:00",
+    "details": "Input: $0.27 -> $0.26; output: $1.08 -> $1.08",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "1dc44e4b70050ac2",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
