@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "edcd6ba6e016f5f2",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Chutes, Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "Input: $0.89 -> $0.85866; output: $1.5069 -> $1.5217",
+    "direction": "mixed",
+    "in_direction": "decrease",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "e8b1c90e98650f7d",
+    "type": "price_change",
+    "model_id": "deepseek-v4-1-flash-1214-unrestricted",
+    "provider": "Venice AI",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "Input: $0.15 -> $0.075; output: $0.6 -> $0.3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "4f0dd4eee31cc2c1",
+    "type": "price_change",
+    "model_id": "arlen-1",
+    "provider": "Venice AI, abliteration.ai",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "Input: $3 -> $1.875; output: $10 -> $6.25",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "6e25d4d053619083",
     "type": "price_change",
     "model_id": "glm-5.2-honey-ultra",

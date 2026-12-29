@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "23bccba9d7e11476",
+    "type": "new_model",
+    "model_id": "z-ai/glm-5.4-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$0.4 in / $2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b07b7a344620a655",
+    "type": "new_model",
+    "model_id": "TEE/muse-glimmer-1.5",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "24565b3d9b8c2640",
+    "type": "new_model",
+    "model_id": "prime-intellect/muse-glimmer-1.5",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b2804a5f8e380208",
+    "type": "new_model",
+    "model_id": "deepinfra/glm-5.4",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$1.19 in / $3.74 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "964857d509832adf",
+    "type": "new_model",
+    "model_id": "baidu/deepseek-v4.1-flash-1214",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "70d40a339ed11f08",
+    "type": "new_model",
+    "model_id": "baidu/deepseek-v4.1-flash-latest",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-29T01:09:06.289900+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "1f3eb3528bbc2bba",
     "type": "new_model",
     "model_id": "deepinfra/hy4.1-flash",
