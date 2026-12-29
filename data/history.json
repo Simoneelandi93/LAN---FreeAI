@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "54c1a206f7f7ed90",
+    "type": "new_model",
+    "model_id": "kimi-k3-2-flash-261221",
+    "provider": "Volcengine Ark",
+    "detected_at": "2026-12-29T15:32:42.247009+00:00",
+    "details": "$0.29888 in / $1.19553 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "23bccba9d7e11476",
     "type": "new_model",
     "model_id": "z-ai/glm-5.4-uncensored",
