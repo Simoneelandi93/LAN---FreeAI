@@ -1,5 +1,50 @@
 [
   {
+    "event_id": "a03a313c0ad64faf",
+    "type": "new_model",
+    "model_id": "oathbreaker-muse-glimmer-1.5",
+    "provider": "Oathbreaker AI",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "$0.16 in / $0.48 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "36642bef3f3c3a77",
+    "type": "new_model",
+    "model_id": "qwen4-35b-fast",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "7da561ba16f24284",
+    "type": "new_model",
+    "model_id": "qwen4-35b",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "$0.06 in / $0.36 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "504a87541a2f0cd4",
+    "type": "new_model",
+    "model_id": "qwen4-35b-flex",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "$0.039 in / $0.234 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d560df143868d33e",
+    "type": "new_model",
+    "model_id": "gemma-4-31b-flex",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "$0.0936 in / $0.273 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "c2f342a26dfe1931",
     "type": "new_model",
     "model_id": "openuncensored/deepseek-rsi",

@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "0836ef45573ea71f",
+    "type": "price_change",
+    "model_id": "qwen3-6-35b",
+    "provider": "Concentrate, LLMTR, Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "Input: $0.248 -> $0.06; output: $1.15 -> $0.36",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "785f959a6b6509f7",
+    "type": "price_change",
+    "model_id": "qwen3.6-35b-flex",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "Input: $0.1885 -> $0.039; output: $0.7475 -> $0.234",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "0f378917f627588a",
+    "type": "price_change",
+    "model_id": "qwen3.6-35b-fast",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "Input: $0.29 -> $0.06; output: $1.15 -> $0.36",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "f4ad94e71c494283",
+    "type": "price_change",
+    "model_id": "nw-small-flex",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "Input: $0.2925 -> $0.039; output: $2.08 -> $0.234",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "3dcc600ebe9c765a",
+    "type": "price_change",
+    "model_id": "nw-small",
+    "provider": "Neuralwatt",
+    "detected_at": "2026-12-30T19:32:12.093221+00:00",
+    "details": "Input: $0.45 -> $0.06; output: $3.2 -> $0.36",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "1003b52c160b9a92",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1017",
