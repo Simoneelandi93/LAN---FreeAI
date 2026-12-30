@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "eb91f358a6678dd3",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/kimi-k3p2-flash",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-30T15:32:23.045206+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "1d3a4d5966f94c8a",
     "type": "new_free_model",
     "model_id": "crux-alpha-free",
