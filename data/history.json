@@ -1,5 +1,23 @@
 [
   {
+    "event_id": "25c27fc4051928a0",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/ultramarine-1p5-flash",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-30T18:04:28.108130+00:00",
+    "details": "$0.3 in / $1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d2c62085ce433594",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-30T18:04:28.108130+00:00",
+    "details": "$0.2 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "eb91f358a6678dd3",
     "type": "new_model",
     "model_id": "accounts/fireworks/models/kimi-k3p2-flash",
