@@ -1,5 +1,59 @@
 [
   {
+    "event_id": "5d1bd86a79a8fbcf",
+    "type": "new_model",
+    "model_id": "zai-org/GLM-5.4-TEE",
+    "provider": "Chutes",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$1.4 in / $4.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "0e41e7ab18812222",
+    "type": "new_model",
+    "model_id": "logitshq/kimi-k3.1-pro-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$4 in / $15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "66ca915bfc8d5ce5",
+    "type": "new_model",
+    "model_id": "logitshq/deepseek-v4.1-flash-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$0.12 in / $0.45 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "6b5f4ffda47db4a2",
+    "type": "new_model",
+    "model_id": "bsc-lt/alia-40b-instruct",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$0.36 in / $0.72 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a936a422aef0dd96",
+    "type": "new_model",
+    "model_id": "salesforce-sovereign-intelligence/sov-omni-1-mini",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$0.2 in / $0.4 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "defc21ef86f8dc91",
+    "type": "new_model",
+    "model_id": "openuncensored/nemochonk-nano-95b-a7b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T01:03:46.867963+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f6108abfb2add124",
     "type": "new_model",
     "model_id": "oathbreaker-hy4.1-flash",
