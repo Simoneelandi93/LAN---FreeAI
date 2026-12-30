@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "c2f342a26dfe1931",
+    "type": "new_model",
+    "model_id": "openuncensored/deepseek-rsi",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.6 in / $2.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "e37c1a41aa0ff7be",
+    "type": "new_model",
+    "model_id": "openuncensored/inkling-2-mini-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.225 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "68ef4c878bba864c",
+    "type": "new_model",
+    "model_id": "openuncensored/deepseek-rsi:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.6 in / $2.25 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "583036553c1828ad",
+    "type": "new_model",
+    "model_id": "openuncensored/inkling-2-small-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.9 in / $3.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ac581a0ce2cecaa2",
+    "type": "new_model",
+    "model_id": "openuncensored/kimi-k3.1-pro-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$3.375 in / $6.75 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "132a00bd0e37f894",
+    "type": "new_model",
+    "model_id": "openuncensored/muse-glimmer-1.5-30b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.225 in / $0.9 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ee8ec1e8e94b7b9e",
+    "type": "new_model",
+    "model_id": "hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "$0.18 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "25c27fc4051928a0",
     "type": "new_model",
     "model_id": "accounts/fireworks/models/ultramarine-1p5-flash",

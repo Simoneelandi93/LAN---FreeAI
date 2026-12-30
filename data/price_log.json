@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "1003b52c160b9a92",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "Ambient, Arcee, Infersia, IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, Modular, NEAR AI Cloud, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "Input: $0.04 -> $0.04; output: $0.25 -> $0.11183",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "a1affcc57b0dc569",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "Input: $0.061 -> $0.087; output: $0.103 -> $0.146",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "19e8391ed1f4c72a",
+    "type": "price_change",
+    "model_id": "openuncensored/nemochonk-nano-95b-a7b-uncensored",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "Input: $0.15 -> $0.225; output: $0.6 -> $0.9",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "d57b0311b55f6e52",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "Input: $0.1 -> $0.1; output: $0.34 -> $0.35",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "05fee9027190268c",
+    "type": "price_change",
+    "model_id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "provider": "Hugging Face",
+    "detected_at": "2026-12-30T19:03:19.593905+00:00",
+    "details": "Input: $0.25 -> $0.07; output: $0.8 -> $0.14",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "4d0bfa6cf8305bb4",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
