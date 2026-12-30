@@ -1,6 +1,6 @@
 {
-  "etag": "W/\"e627546c7fb0acf995603a44ccc9b8ec\"",
-  "fetched_at": "2026-12-30T08:32:54.539584+00:00",
+  "etag": "W/\"91d2077461c2bcd941ab3944a1939d25\"",
+  "fetched_at": "2026-12-30T10:03:19.437985+00:00",
   "payload": {
     "title": "Free Inference",
     "tagline": "Free AI & LLM inference you can build with: an API key, a CLI login, or inference bundled inside a coding tool or builder. Speech-to-text, voice synthesis, code, vision, and reasoning. The test is whether you can ship an artifact you keep — code, an app, an audio file, a site, a design, an agent, a skill. Chat-only free tiers are excluded on purpose.",
@@ -450,7 +450,7 @@
         "card_required": false,
         "status": "stale",
         "failure_streak": 0,
-        "unverified_streak": 6,
+        "unverified_streak": 7,
         "status_reason": "Not verified for 3 nights in a row; last verified 2026-12-24."
       },
       {
@@ -1039,9 +1039,9 @@
             "context": "128k",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1051,33 +1051,33 @@
             "context": "256k",
             "context_tokens": 262144,
             "modality": "reasoning",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
           {
             "name": "Command A Translate",
             "cost": "$0",
-            "context": "8K",
+            "context": "8k",
             "context_tokens": 8192,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
           {
             "name": "Command A Vision",
             "cost": "$0",
-            "context": "128K",
+            "context": "128k",
             "context_tokens": 131072,
             "modality": "vision",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1087,9 +1087,9 @@
             "context": "256k",
             "context_tokens": 262144,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1099,9 +1099,9 @@
             "context": "128k",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1111,9 +1111,9 @@
             "context": "128k",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1123,9 +1123,9 @@
             "context": "128k",
             "context_tokens": 131072,
             "modality": "chat",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           },
@@ -1135,9 +1135,9 @@
             "context": "256k",
             "context_tokens": 262144,
             "modality": "code",
-            "rpm": "20 req / min",
+            "rpm": "20",
             "tpm": "Not published",
-            "rpd": "Not published",
+            "rpd": "1,000",
             "tpd": "Not published",
             "verified": "2026-12-30"
           }
@@ -1238,7 +1238,7 @@
           },
           {
             "name": "flux",
-            "cost": "$0 (trial credits)",
+            "cost": "$0 (tiral credits)",
             "context": "Not published",
             "context_tokens": null,
             "modality": "stt",
@@ -4837,7 +4837,7 @@
         "access_method": "bundled",
         "artifact": "app/website",
         "channel": "web",
-        "card_required": true,
+        "card_required": false,
         "status": "active",
         "failure_streak": 0,
         "unverified_streak": 0
@@ -5819,6 +5819,6 @@
       }
     ],
     "ga_measurement_id": "G-CFXWNKBD7G",
-    "data_version": "6b486d238840"
+    "data_version": "13d34d5609aa"
   }
 }
