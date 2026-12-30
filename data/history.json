@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "1d3a4d5966f94c8a",
+    "type": "new_free_model",
+    "model_id": "crux-alpha-free",
+    "provider": "OpenCode",
+    "detected_at": "2026-12-30T14:03:35.775902+00:00",
+    "details": "$0 in / $0 out per 1M",
+    "alerted": true
+  },
+  {
     "event_id": "907dd9cb5a522a38",
     "type": "new_model",
     "model_id": "deepseek-v4.1-flash-abliterated-latest",
