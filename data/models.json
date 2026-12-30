@@ -322258,6 +322258,24 @@
     "output_price_per_m": 0.5,
     "is_free": false,
     "source_url": "https://models.dev/providers/fireworks-ai/",
+    "litellm": {
+      "litellm_key": "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl",
+      "litellm_provider": "fireworks_ai",
+      "model_name": "accounts/fireworks/models/nemotron-3p5-super-vl",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 0,
+      "input_cost_per_token": 2e-07,
+      "output_cost_per_token": 5e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supported_endpoints": []
+    },
     "llm_stats_id": "nemotron-3.5-super-vl-120b-a12b"
   },
   {
@@ -322690,7 +322708,25 @@
     "input_price_per_m": 0.3,
     "output_price_per_m": 1,
     "is_free": false,
-    "source_url": "https://models.dev/providers/fireworks-ai/"
+    "source_url": "https://models.dev/providers/fireworks-ai/",
+    "litellm": {
+      "litellm_key": "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash",
+      "litellm_provider": "fireworks_ai",
+      "model_name": "accounts/fireworks/models/ultramarine-1p5-flash",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 0,
+      "input_cost_per_token": 3e-07,
+      "output_cost_per_token": 1e-06,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://docs.fireworks.ai/serverless/pricing.md",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4",
@@ -322871,6 +322907,24 @@
     "output_price_per_m": 1.2,
     "is_free": false,
     "source_url": "https://models.dev/providers/fireworks-ai/",
+    "litellm": {
+      "litellm_key": "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash",
+      "litellm_provider": "fireworks_ai",
+      "model_name": "accounts/fireworks/models/kimi-k3p2-flash",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 0,
+      "input_cost_per_token": 3e-07,
+      "output_cost_per_token": 1.2e-06,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supported_endpoints": []
+    },
     "llm_stats_id": "kimi-k3.2-flash"
   },
   {
