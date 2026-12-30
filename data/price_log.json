@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "4d0bfa6cf8305bb4",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2026-12-30T13:03:14.890721+00:00",
+    "details": "Input: $0.079 -> $0.061; output: $0.132 -> $0.103",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "f405348fc2b7cd06",
+    "type": "price_change",
+    "model_id": "deepseek-ai/DeepSeek-V4-Pro",
+    "provider": "Chutes, Deep Infra, GMI Cloud, Hugging Face, Inference APIs, SiliconFlow, SiliconFlow (China)",
+    "detected_at": "2026-12-30T13:03:14.890721+00:00",
+    "details": "Input: $0.89 -> $0.957; output: $1.5069 -> $1.914",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "359fe26c9a905d54",
+    "type": "price_change",
+    "model_id": "orion-pro",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-30T13:03:14.890721+00:00",
+    "details": "Input: $0.148 -> $0.148; output: $1.534 -> $1.536",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "f22352daee72cc92",
+    "type": "price_change",
+    "model_id": "orion-plus-27.1",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-30T13:03:14.890721+00:00",
+    "details": "Input: $0.056 -> $0.056; output: $0.333 -> $0.334",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "0020672b1fdd99e1",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
