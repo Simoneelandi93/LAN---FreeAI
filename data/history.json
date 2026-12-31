@@ -1,5 +1,41 @@
 [
   {
+    "event_id": "7ad25fc667359890",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/kimi-k3p1-pro-flex",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-31T16:32:11.011277+00:00",
+    "details": "$1 in / $5 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9ec50365c8214028",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-31T16:32:11.011277+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "d4c49ee77024a537",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-31T16:32:11.011277+00:00",
+    "details": "$0.15 in / $0.6 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "5d9ea7705a2c21ab",
+    "type": "new_model",
+    "model_id": "bienenelfe-1.1",
+    "provider": "Cortecs",
+    "detected_at": "2026-12-31T16:32:11.011277+00:00",
+    "details": "$0.161 in / $0.589 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "bb420254449fe18c",
     "type": "new_model",
     "model_id": "accounts/fireworks/routers/kimi-k3p2-flash-us",
