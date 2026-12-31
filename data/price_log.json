@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "777fea504931499c",
+    "type": "price_change",
+    "model_id": "deepseek-v4.1-flash-1214-abliterated",
+    "provider": "DevPass (LLM Gateway), Kenari",
+    "detected_at": "2026-12-31T06:40:35.637090+00:00",
+    "details": "Input: $0.25 -> $0.1806; output: $0.65 -> $0.65",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "same",
+    "alerted": false
+  },
+  {
     "event_id": "9885b35ec086071f",
     "type": "price_change",
     "model_id": "zai-org/GLM-5.4",
