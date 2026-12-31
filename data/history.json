@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "bb420254449fe18c",
+    "type": "new_model",
+    "model_id": "accounts/fireworks/routers/kimi-k3p2-flash-us",
+    "provider": "Fireworks AI",
+    "detected_at": "2026-12-31T15:32:05.170359+00:00",
+    "details": "$0.375 in / $1.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "9a1721e6867061c7",
     "type": "new_model",
     "model_id": "qwen4-35b-a3b-value",
