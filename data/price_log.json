@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "02de3db4e314ffd2",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "provider": "Ambient, Arcee, Infersia, IteraCompute, Kilo Gateway, Klavo AI, Lyceum, Merge Gateway, Modular, NEAR AI Cloud, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2026-12-31T19:02:44.665572+00:00",
+    "details": "Input: $0.04 -> $0.04; output: $0.1055 -> $0.11183",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "274363188541454a",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-31T19:02:44.665572+00:00",
+    "details": "Input: $0.061 -> $0.043; output: $0.221 -> $0.156",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "5868b172904f68d7",
+    "type": "price_change",
+    "model_id": "mrfakename/deepseek-v4.1-flash-1214-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-31T19:02:44.665572+00:00",
+    "details": "Input: $0.315 -> $0.1575; output: $1.26 -> $0.63",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "484bd4c7bdb6ca33",
+    "type": "price_change",
+    "model_id": "mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-31T19:02:44.665572+00:00",
+    "details": "Input: $0.315 -> $0.1575; output: $1.26 -> $0.63",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "2a63859bad17f8f4",
+    "type": "price_change",
+    "model_id": "~z-ai/glm-latest:tee",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2026-12-31T19:02:44.665572+00:00",
+    "details": "Input: $1.8 -> $1.4; output: $5.75 -> $4.4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "aa2cc9f0253b01ed",
     "type": "price_change",
     "model_id": "deepseek-v4.1-flash-value",
