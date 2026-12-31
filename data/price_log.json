@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "ffb4c5c1a02b76a5",
+    "type": "price_change",
+    "model_id": "claude-haiku-5-5",
+    "provider": "302.AI, AIGROW, AIHubMix, APIKO, Abacus, Anthropic, Azure, Azure Cognitive Services, Bumo Router, CommandCode, Concentrate, Cortecs, DevPass (LLM Gateway), DotHoosh, Eden AI, FrogBot, Gisoo, GitHub Copilot, Kenari, Kunavo, Neon, OpenCode, OpenCode Go, Outer Labs, ProxyStacks Relay, Requesty, Respan, RuAPI, SayGM, SteadyRouter, Synthorai, Token Harbor, Venice AI, Vivgrid",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "Input: $0.04 -> $0.022; output: $0.2 -> $0.1102",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "d02e43508367ab16",
+    "type": "price_change",
+    "model_id": "claude-sonnet-5-6",
+    "provider": "302.AI, AIGROW, AIHubMix, APIKO, Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Token Harbor, Venice AI",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "Input: $1 -> $0.86; output: $5 -> $4.3",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "3b3ffa483b237270",
+    "type": "price_change",
+    "model_id": "gpt-6.2-sol",
+    "provider": "302.AI, AIGROW, AIHubMix, APIKO, Abacus, Azure, Azure Cognitive Services, Concentrate, Cortecs, DevPass (LLM Gateway), Eden AI, GitHub Copilot, Kenari, Kunavo, OpenAI, OpenCode, Requesty, Respan, SayGM, SteadyRouter, Token Harbor, Vivgrid",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "Input: $0.5 -> $0.1125; output: $2.5 -> $0.5625",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "92a848f62a2f34b3",
+    "type": "price_change",
+    "model_id": "claude-opus-5-6",
+    "provider": "302.AI, AIGROW, AIHubMix, APIKO, Abacus, Anthropic, Azure, Azure Cognitive Services, Concentrate, DevPass (LLM Gateway), Eden AI, GitHub Copilot, OpenCode, Requesty, SayGM, Token Harbor, Venice AI",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "Input: $2 -> $1.6; output: $10 -> $8",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
+    "event_id": "c20bed823678826b",
+    "type": "price_change",
+    "model_id": "gpt-6.3-astra",
+    "provider": "302.AI, AIGROW, AIHubMix, APIKO, Abacus, Azure, Azure Cognitive Services, Concentrate, Cortecs, DevPass (LLM Gateway), Eden AI, GitHub Copilot, Kenari, OpenAI, OpenCode, Requesty, SayGM, Token Harbor",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "Input: $2 -> $0.8; output: $10 -> $4",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "02de3db4e314ffd2",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1017",

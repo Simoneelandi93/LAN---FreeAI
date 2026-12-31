@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "91dc4f7712bd7946",
+    "type": "new_model",
+    "model_id": "gemini-4-helium",
+    "provider": "APIKO",
+    "detected_at": "2026-12-31T19:32:28.704169+00:00",
+    "details": "$0.98 in / $4.9 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "aaf3f2cad888e231",
     "type": "new_model",
     "model_id": "bytedance/doubao-seed-2.1-pro",
