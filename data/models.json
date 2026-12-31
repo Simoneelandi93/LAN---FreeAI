@@ -448347,7 +448347,25 @@
     "input_price_per_m": 0.16,
     "output_price_per_m": 0.48,
     "is_free": false,
-    "source_url": "https://models.dev/providers/oathbreaker/"
+    "source_url": "https://models.dev/providers/oathbreaker/",
+    "litellm": {
+      "litellm_key": "oathbreaker/oathbreaker-muse-glimmer-1.5",
+      "litellm_provider": "oathbreaker",
+      "model_name": "oathbreaker-muse-glimmer-1.5",
+      "max_input_tokens": 131072,
+      "max_output_tokens": 20480,
+      "input_cost_per_token": 1.6e-07,
+      "output_cost_per_token": 4.8e-07,
+      "supports_reasoning": true,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_tool_choice": true,
+      "supports_response_schema": true,
+      "mode": "chat",
+      "source": "https://oathbreaker.ai/models/muse-glimmer-1-5-abliterated",
+      "supported_endpoints": []
+    }
   },
   {
     "id": "dothoosh/gpt-6-astra",
