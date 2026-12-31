@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "aa2cc9f0253b01ed",
+    "type": "price_change",
+    "model_id": "deepseek-v4.1-flash-value",
+    "provider": "CoralBricks",
+    "detected_at": "2026-12-31T14:32:27.431481+00:00",
+    "details": "Input: $0.005 -> $0.005; output: $0.57 -> $0.22",
+    "direction": "decrease",
+    "in_direction": "same",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "0eeef93fed73d5eb",
     "type": "price_change",
     "model_id": "openai/gpt-5-mini",
