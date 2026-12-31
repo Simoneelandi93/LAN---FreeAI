@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "968e1a4dfd5f9cfe",
+    "type": "new_model",
+    "model_id": "qwen/qwen4-35b-a3b-fp8-abliterated",
+    "provider": "NanoGPT",
+    "detected_at": "2026-12-31T13:32:43.749231+00:00",
+    "details": "$0.147 in / $0.8925 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "02491b014310f188",
     "type": "new_model",
     "model_id": "vertex/claude-haiku-4-5@europe-west1",
