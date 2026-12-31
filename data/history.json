@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "a741e70b95b4ffee",
+    "type": "new_model",
+    "model_id": "fireworks/nemotron-3.5-super-vl",
+    "provider": "LLM Gateway",
+    "detected_at": "2026-12-31T02:04:55.256442+00:00",
+    "details": "$0.2 in / $0.5 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "a03a313c0ad64faf",
     "type": "new_model",
     "model_id": "oathbreaker-muse-glimmer-1.5",
