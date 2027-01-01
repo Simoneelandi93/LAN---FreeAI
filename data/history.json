@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "0a0503992e25c719",
+    "type": "new_model",
+    "model_id": "fireworks/kimi-k3.2-flash",
+    "provider": "LLM Gateway",
+    "detected_at": "2027-01-01T01:04:07.033687+00:00",
+    "details": "$0.3 in / $1.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "07271648f96a3014",
     "type": "new_model",
     "model_id": "us.moonshotai.kimi-k3.2-flash",
