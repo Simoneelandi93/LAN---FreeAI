@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "2ec7e210ba07c742",
+    "type": "new_model",
+    "model_id": "deepseek-v4.1-flash-abliterated-fast",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.6 in / $1.99 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "9bba5c7dcc58d5c2",
+    "type": "new_model",
+    "model_id": "glm-5.4-value",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.28 in / $0.88 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "98eb2982513268e7",
+    "type": "new_model",
+    "model_id": "glm-5.4-abliterated-value",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.4 in / $1.26 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1e7a60430febbc0d",
+    "type": "new_model",
+    "model_id": "qwen4-35b-a3b-abliterated",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.04 in / $0.15 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "ccb03eec7b8b5aef",
+    "type": "new_model",
+    "model_id": "qwen4-35b-a3b-abliterated-value",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.03 in / $0.1125 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1a58183b22cb7076",
+    "type": "new_model",
+    "model_id": "qwen4-35b-a3b-fast",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.105 in / $0.63 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "8fa7c39a3cfbe784",
+    "type": "new_model",
+    "model_id": "qwen4-35b-a3b-abliterated-fast",
+    "provider": "CoralBricks",
+    "detected_at": "2027-01-01T04:32:39.895603+00:00",
+    "details": "$0.07 in / $0.2625 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "0a0503992e25c719",
     "type": "new_model",
     "model_id": "fireworks/kimi-k3.2-flash",
