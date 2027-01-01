@@ -1,5 +1,68 @@
 [
   {
+    "event_id": "f0039cbeef87efe3",
+    "type": "model_became_free",
+    "model_id": "Hy4.1-flash",
+    "provider": "AMD Token Factory (China), Cortecs, DevPass (LLM Gateway), Kenari",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "Was $0.0694/0.2778 per 1M, now free",
+    "alerted": true
+  },
+  {
+    "event_id": "980b8241aa5f123a",
+    "type": "new_model",
+    "model_id": "qwen/qwen3-vl-235b",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.21 in / $0.924 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "bf28bd3375d7da5f",
+    "type": "new_model",
+    "model_id": "deepseek/deepseek-v4-flash-vision",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.462 in / $1.386 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "aef17bc3cc4b44aa",
+    "type": "new_model",
+    "model_id": "meta-llama/llama-3.3-70b",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.105 in / $0.336 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "1f1e604c3881f1ba",
+    "type": "new_model",
+    "model_id": "mistral/codestral",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.315 in / $0.945 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "46ab6ccf9245a666",
+    "type": "new_model",
+    "model_id": "mistral/mistral-small-4",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.1575 in / $0.63 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "b8a1aa3985c92d8f",
+    "type": "new_model",
+    "model_id": "nvidia/nemotron-3-ultra",
+    "provider": "SparrowCodes",
+    "detected_at": "2027-01-01T19:32:11.358405+00:00",
+    "details": "$0.2625 in / $2.1 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "2554097b67353726",
     "type": "new_model",
     "model_id": "river/river-1-base",
