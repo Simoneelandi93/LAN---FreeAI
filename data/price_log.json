@@ -1,5 +1,17 @@
 [
   {
+    "event_id": "4ed919894fbaa41a",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Fortytwo, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, Modular, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2027-01-01T13:03:21.231248+00:00",
+    "details": "Input: $0.05275 -> $0.05275; output: $0.0844 -> $0.184625",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "05b4f00199de8162",
     "type": "price_change",
     "model_id": "google/gemma-4-31b-it",
