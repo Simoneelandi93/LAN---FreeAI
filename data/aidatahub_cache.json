@@ -1,7 +1,27 @@
 {
-  "etag": "W/\"1acf838fdd6790cb795c6199bd47c727\"",
-  "fetched_at": "2027-01-01T15:03:08.698504+00:00",
+  "etag": "W/\"60463c662d2e65e89a0a8f1e7fd8af09\"",
+  "fetched_at": "2027-01-01T15:32:38.592022+00:00",
   "events": [
+    {
+      "id": "openrouter:river/river-1-base:listing",
+      "modelKey": "river:river1base",
+      "modelId": "river-1-base",
+      "name": "River-1 Base",
+      "provider": "River",
+      "type": "listing",
+      "releasedAt": null,
+      "listedAt": "2027-01-01",
+      "availability": "openrouter",
+      "summary": "Listed on OpenRouter. This catalog listing does not establish the original release date.",
+      "sourceId": "openrouter",
+      "sourceUrl": "https://openrouter.ai/river/river-1-base",
+      "evidence": "OpenRouter model ID: river/river-1-base",
+      "firstSeenAt": "2027-01-01T15:24:00.784Z",
+      "publishedAt": "2027-01-01T15:24:00.784Z",
+      "updatedAt": "2027-01-01T15:24:00.784Z",
+      "revision": 1,
+      "baseline": false
+    },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash:listing",
       "modelKey": "moonshotai:kimik32flash",
