@@ -1,5 +1,53 @@
 [
   {
+    "event_id": "4160af0dc86ad55a",
+    "type": "price_change",
+    "model_id": "google/gemma-4-31b-it",
+    "provider": "AI/ML API, Abacus, Berget.AI, CoreWeave, Crusoe, Deep Infra, Doubleword, FastRouter, Friendli, Hugging Face, Infomaniak, Keln, Kilo Gateway, Merge Gateway, Modular, NanoGPT, OpenRouter, OrcaRouter, Phala, SiliconFlow, TrustedRouter, Venice AI, Vercel AI Gateway, ai&, stepping stone AG",
+    "detected_at": "2027-01-01T07:03:58.292553+00:00",
+    "details": "Input: $0.059 -> $0.079; output: $0.098 -> $0.132",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "06bf5dcb31857768",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "provider": "AI/ML API, Arcee, CommandCode, CrossModel, IteraCompute, Kilo Gateway, Klavo AI, Logits, Lyceum, Merge Gateway, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Pareto Inference, Prime Inference, SparrowCodes, Standard Compute, TensorX, Tokenify, TrustedRouter, Vercel AI Gateway, ZenMux",
+    "detected_at": "2027-01-01T07:03:58.292553+00:00",
+    "details": "Input: $0.05 -> $0.05275; output: $0.24 -> $0.2532",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "1d07a443601319a3",
+    "type": "price_change",
+    "model_id": "corvex-ai/deepseek-v4.1-flash-1017",
+    "provider": "LLM Gateway",
+    "detected_at": "2027-01-01T07:03:58.292553+00:00",
+    "details": "Input: $0.076 -> $0.285; output: $0.285 -> $1.14",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "286d55528dc6107b",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2027-01-01T07:03:58.292553+00:00",
+    "details": "Input: $0.06375 -> $0.049; output: $0.19125 -> $0.177",
+    "direction": "decrease",
+    "in_direction": "decrease",
+    "out_direction": "decrease",
+    "alerted": false
+  },
+  {
     "event_id": "31dc3a13634bee6b",
     "type": "price_change",
     "model_id": "glm-latest",
