@@ -1,5 +1,29 @@
 [
   {
+    "event_id": "aaf078ed637d687f",
+    "type": "price_change",
+    "model_id": "auto/google/gemini-3.8-flash",
+    "provider": "LowRouter",
+    "detected_at": "2027-01-02T17:02:44.132548+00:00",
+    "details": "Input: $0.75 -> $1.5; output: $3.75 -> $7.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "df1b0c37b8d2a5f0",
+    "type": "price_change",
+    "model_id": "auto/google/gemini-3.6-flash",
+    "provider": "LowRouter",
+    "detected_at": "2027-01-02T17:02:44.132548+00:00",
+    "details": "Input: $0.75 -> $1.5; output: $3.75 -> $7.5",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "6d548e1cff222a0e",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
