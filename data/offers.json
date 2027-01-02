@@ -1719,7 +1719,7 @@
     "status": "active",
     "source_url": "https://support.bolt.new/account-and-subscription/tokens",
     "base_url": "",
-    "notes": "Free tier includes up to 1,000,000 tokens per month with a 300,000 daily token cap, plus free hosting up to 10 GB bandwidth and 333,333 requests. No credit card required. | access: bundled | verified: docs | quota: not published",
+    "notes": "Free plan includes up to 1,000,000 tokens per month with a 300,000 daily token cap, plus free hosting up to 10 GB bandwidth and 333,333 requests. No credit card required. | access: bundled | verified: docs | quota: not published",
     "checked_at": "2027-01-02",
     "data_source": "freeinference"
   },
@@ -1787,7 +1787,7 @@
     "status": "active",
     "source_url": "https://devin.ai/pricing",
     "base_url": "",
-    "notes": "Free tier includes light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. 2 concurrent sessions in Free mode per user. | access: bundled | verified: docs | quota: not published",
+    "notes": "Light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. 2 concurrent sessions in Free mode per user. | access: bundled | verified: docs | quota: not published",
     "checked_at": "2027-01-02",
     "data_source": "freeinference"
   },
@@ -1815,13 +1815,13 @@
     "offer_type": "permanent_quota",
     "models_included": [],
     "requires_card": false,
-    "quota_requests_day": 150,
+    "quota_requests_day": null,
     "quota_tokens_minute": null,
     "quota_requests_minute": null,
     "status": "active",
     "source_url": "https://www.figma.com/pricing/",
     "base_url": "",
-    "notes": "Starter tier provides 150 AI credits/day and up to 500/month. No credit card required. | access: bundled | verified: docs",
+    "notes": "Starter tier provides 150 AI credits/day and up to 500/month. Code layers is marked as not included on Starter. No credit card required. | access: bundled | verified: docs | quota: not published",
     "checked_at": "2027-01-02",
     "data_source": "freeinference"
   },
