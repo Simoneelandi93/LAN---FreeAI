@@ -1,5 +1,32 @@
 [
   {
+    "event_id": "b167f7bdd6c000dc",
+    "type": "new_model",
+    "model_id": "synth-2.6-flash-r",
+    "provider": "NanoGPT",
+    "detected_at": "2027-01-02T01:03:38.391387+00:00",
+    "details": "$0.03 in / $0.1 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a1742183fdf5d623",
+    "type": "new_model",
+    "model_id": "daily-co/phonellm-mini-alpha-2",
+    "provider": "NanoGPT",
+    "detected_at": "2027-01-02T01:03:38.391387+00:00",
+    "details": "$0.060005 in / $0.24 out per 1M",
+    "alerted": false
+  },
+  {
+    "event_id": "a74438f1ca6745c4",
+    "type": "new_model",
+    "model_id": "ibm-granite/granite-4.0-h-micro",
+    "provider": "NanoGPT",
+    "detected_at": "2027-01-02T01:03:38.391387+00:00",
+    "details": "$0.017 in / $0.112 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "f0039cbeef87efe3",
     "type": "model_became_free",
     "model_id": "Hy4.1-flash",
