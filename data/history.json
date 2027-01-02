@@ -1,5 +1,14 @@
 [
   {
+    "event_id": "615c6f3b4ba9b031",
+    "type": "new_model",
+    "model_id": "upstage/solar-mini4",
+    "provider": "Kilo Gateway, OpenRouter",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "$0.05 in / $0.2 out per 1M",
+    "alerted": false
+  },
+  {
     "event_id": "b167f7bdd6c000dc",
     "type": "new_model",
     "model_id": "synth-2.6-flash-r",

@@ -1,5 +1,65 @@
 [
   {
+    "event_id": "686d1d385671ad8f",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "provider": "AI/ML API, Ambient, CoreWeave, Deep Infra, Frequency, Hugging Face, Kilo Gateway, Merge Gateway, NanoGPT, OpenRouter, OrcaRouter, SiliconFlow, TrustedRouter, TrustedTokens, Venice AI, Vercel AI Gateway, evroc",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "Input: $0.024 -> $0.032878; output: $0.086 -> $0.0943",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "149a46d636f64de3",
+    "type": "price_change",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "provider": "Cloudflare AI Gateway, Fortytwo, Kilo Gateway, LLM Gateway, Lyceum, Merge Gateway, Modular, NanoGPT, Novita AI, Ofox, OpenRouter, OrcaRouter, Phala, Prime Inference, TensorX, TrustedRouter, Vercel AI Gateway",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "Input: $0.05275 -> $0.05275; output: $0.13926 -> $0.201505",
+    "direction": "increase",
+    "in_direction": "same",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "9ed56843194dc1c8",
+    "type": "price_change",
+    "model_id": "mistral-5-nano",
+    "provider": "Abacus, Concentrate, DevPass (LLM Gateway), Eden AI, Kenari, Mistral, Venice AI",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "Input: $0.042 -> $0.084; output: $0.12 -> $0.24",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "ef4fe71eab229989",
+    "type": "price_change",
+    "model_id": "mistral-5-flash",
+    "provider": "Abacus, Concentrate, DevPass (LLM Gateway), Eden AI, Mistral, Venice AI",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "Input: $0.084 -> $0.168; output: $0.24 -> $0.48",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
+    "event_id": "b72e8673720f7a28",
+    "type": "price_change",
+    "model_id": "google/gemma-4-26b-a4b-it:thinking",
+    "provider": "NanoGPT",
+    "detected_at": "2027-01-02T06:37:12.218867+00:00",
+    "details": "Input: $0.024 -> $0.05625; output: $0.086 -> $0.16875",
+    "direction": "increase",
+    "in_direction": "increase",
+    "out_direction": "increase",
+    "alerted": false
+  },
+  {
     "event_id": "7071e36f4fa81c23",
     "type": "price_change",
     "model_id": "deepseek/deepseek-v4.1-flash",
